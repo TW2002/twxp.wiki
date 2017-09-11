@@ -3,4 +3,4 @@
 
 ## What is TWXProxy?
 
-**TWXProxy** is a [TradeWars 2002 (TW2002)](http://www.eisonline.com) helper written in Borland Delphi 5.
+**TWXProxy** is a [TradeWars 2002 (TW2002)](http://www.eisonline.com) helper originally written by Remco Mulder.
