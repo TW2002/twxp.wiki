@@ -2,5 +2,7 @@
 
 **[[Getting Started]]**
 
+**[[Features]]**
+
 **[[Scripting Reference]]**
 
