@@ -13,10 +13,10 @@ Script Commands
 
 Many of these commands exist only for internal use or backwards compatibility.
 
-   add
-   addMenu
-   and
-   branch
++ add
++ addMenu
++ and
++ branch
    clearAllAvoids
    clearAvoid
    clientMessage
