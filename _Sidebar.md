@@ -1,3 +1,6 @@
-[[Home|]]
-[[Getting Started]]
-[[Scripting Reference]]
+**[[Home]]**
+
+**[[Getting Started]]**
+
+**[[Scripting Reference]]**
+
