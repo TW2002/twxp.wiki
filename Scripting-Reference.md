@@ -13,7 +13,7 @@ Script Commands
 
 Many of these commands exist only for internal use or backwards compatibility.
 
-+ add
++ [[Add|Add]]
 + addMenu
 + and
 + branch
