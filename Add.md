@@ -19,14 +19,25 @@ Example:
 calculate exactly how many trips we're making
 and how much we're carrying on our last trip
 
-`setVar $trips $quantity`
-`divide $trips $holds`
-`setVar $x $trips`
-`multiply $x $holds`
-`setVar $lastTrip $quantity`
-`subtract $lastTrip $x`
-`if ($lastTrip = 0)`
-  `setVar $lastTrip $holds`
-`else`
-  `add $trips 1`
-`end`
+> setVar $trips $quantity
+
+> divide $trips $holds
+
+> setVar $x $trips
+
+> multiply $x $holds
+
+> setVar $lastTrip $quantity
+
+> subtract $lastTrip $x
+
+> if ($lastTrip = 0)
+
+>   setVar $lastTrip $holds
+
+> else
+
+>   add $trips 1
+
+> end
+
