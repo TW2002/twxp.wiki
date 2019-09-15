@@ -1,4 +1,4 @@
-<h3>Notification Icons</h3>
+<h1>Notification Icons</h1>
 
 Now you can now change the Icon for each database:
 
@@ -6,11 +6,10 @@ Now you can now change the Icon for each database:
 
 This makes it a lot easier to keep your games straight when running multiple copies of TWXP at the same time! Just click on the icon in the database setup daialog and change it to one of the Icons provided, or browse to select any icon on your system.
 
-<h2>New Commands Added in 2.06</h2>
+<h1>Commands Added in 2.06</h1>
 
-<h1>Deaf Client support</h1>
-[getDeafClients|getDeafClients]
-[setDeafClients]
+* [getDeafClients](getDeafClients)
+* [setDeafClients]()
 
 *Global Varables*
 [saveGlobal]
