@@ -8,7 +8,7 @@ This makes it a lot easier to keep your games straight when running multiple cop
 
 **New Commands Added in 2.06**
 
-*Deaf Client support*
+****Deaf Client support***
 [getDeafClients|getDeafClients]
 [setDeafClients]
 
