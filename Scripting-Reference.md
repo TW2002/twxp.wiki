@@ -14,8 +14,8 @@ Script Commands
 Many of these commands exist only for internal use or backwards compatibility.
 
 + [[Add|Add]]
-+ addMenu
-+ and
++ [[addMenu]]
++ [[and|AND]]
 + branch
    clearAllAvoids
    clearAvoid
