@@ -1,4 +1,4 @@
-TWX Proxy Script Reference v2.04
+TWX Proxy Script Reference v2.06
 
 
 
