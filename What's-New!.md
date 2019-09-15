@@ -1,4 +1,4 @@
-<h1>Notification Icons</h1>
+# Notification Icons
 
 Now you can now change the Icon for each database:
 
@@ -6,34 +6,45 @@ Now you can now change the Icon for each database:
 
 This makes it a lot easier to keep your games straight when running multiple copies of TWXP at the same time! Just click on the icon in the database setup daialog and change it to one of the Icons provided, or browse to select any icon on your system.
 
-<h1>Commands Added in 2.06</h1>
+# Library Commands
 
-* [getDeafClients](getDeafClients)
-* [setDeafClients]()
+Need an efficient way to do common tasks without all that mucking around in #include files?
 
-*Global Varables*
-[saveGlobal]
-[loadGlobal]
-[clearGlobals]
+Library commands are scripts that can optionally be pre-loaded and are ready for use by any script. 
+Since they not actually part of your script, library commands do not increase the size of your compiled 
+script, and do not require complex variable formatting like include files. Pre-loading Library commands 
+makes them a fast and efficient way to get work done, since they are loaded before your script even runs.
+Weather you just need to read QuickStats, catalog ships and planets, or kill the player that just hit 
+your grid, library commands are your answer.
 
-*Library Commands*
-[updateQuickStats]
++  [[catalogShips|Not Implimented]]
++  [[catalogPlanets|Not Implimented]]
++  [[getCurrentShip|Not Implimented]]
++  [[getPrompt|Not Implimented]]
++  [[getStatus|Not Implimented]]
++  [[getQuickStats]]
+
+# Commands Added in 2.06
+
++  [[clearGlobals]]
++  [[getDeafClients]]
++  [[saveGlobal]]
++  [[setDeafClients]]
++  [[loadGlobal]]
 
 new [System Variables] to hold QuickStats data.
 
-<H3>Commands Added in 2.05</H3>
+# Commands Added in 2.05
 
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_501">cutLengths</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_502">format</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_503">getDirList</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_504">getWordCount</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_505">MakeDir</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_506">padLeft</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_507">padRight</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_508">RemoveDir</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_509">setMenuKey</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_510">splitText</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_511">trim</A><BR>
-&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_512">truncate</A><BR>
-
-<H3>Commands Added in 2.04 and earlier</H3>
++  [[cutLengths]]
++  [[format]]
++  [[getDirList]]
++  [[getWordCount]]
++  [[MakeDir]]
++  [[padLeft]]
++  [[padRight]]
++  [[RemoveDir]]
++  [[setMenuKey]]
++  [[splitText]]
++  [[trim]]
++  [[truncate]]
