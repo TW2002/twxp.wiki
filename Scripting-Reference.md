@@ -4,7 +4,7 @@ Welcome to the TWX Proxy script reference. This document is designed specially f
 
 # Contents
 
-* [[Script Commands]]
++ [[Script Commands]]
 + [[Script Macros]]
 + [[System Values]]
 + [[Terminal Menu Reference]]
