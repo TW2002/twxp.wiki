@@ -2,7 +2,7 @@
 
 Many of these commands exist only for internal use or backwards compatibility.
 
-+  [[add]]
++  [[add]] - Adds a value to a variable.
 +  [[addMenu]]
 +  [[and]]
 +  [[branch]]
