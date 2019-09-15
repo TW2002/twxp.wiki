@@ -13,5 +13,7 @@ display on the screen or send over SubSpace.
 Example:
 
 updateQuickStats Silent
+
 send "'*" CURRENTQUICKSTATS "*"
+
 echo "ShipClass : " CURRENTSHIPCLASS
