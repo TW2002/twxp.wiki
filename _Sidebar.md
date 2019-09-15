@@ -4,5 +4,7 @@
 
 **[[Features]]**
 
+**[[What's New!]]**
+
 **[[Scripting Reference]]**
 
