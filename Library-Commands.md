@@ -12,5 +12,5 @@ your grid, library commands are your answer.
 +  [[getCurrentShip|Not Implimented]] - Not Implimented Yet :(
 +  [[getPrompt|Not Implimented]] - Not Implimented Yet :(
 +  [[getStatus|Not Implimented]] - Not Implimented Yet :(
-+  [[getQuickStats]] 
++  [[getQuickStats]] - Updates stats from the '/' command.
 +  [[gridKill|Not Implimented]] - You wish :)
