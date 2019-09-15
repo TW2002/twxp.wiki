@@ -109,7 +109,6 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[systemScript]]
 +  [[trim]]
 +  [[truncate]]
-+  [[updateQuickStats]]
 +  [[upperCase]]
 +  [[waitFor]]
 +  [[window]]
