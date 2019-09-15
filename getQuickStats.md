@@ -12,8 +12,7 @@ display on the screen or send over SubSpace.
 
 Example:
 
+```delphi
 updateQuickStats Silent
-
 send "'*" CURRENTQUICKSTATS "*"
-
 echo "ShipClass : " CURRENTSHIPCLASS
