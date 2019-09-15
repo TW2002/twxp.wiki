@@ -1,0 +1,38 @@
+## What is new in TWX Proxy 2.06?
+
+**Notification Icons** 
+
+![image](https://user-images.githubusercontent.com/3355654/64917121-92b2eb00-d752-11e9-8317-1d24663fb87d.png)
+
+**New Commands Added in 2.06*
+
+*Deaf Client support*
+[getDeafClients]
+[setDeafClients]
+
+*Global Varables*
+[saveGlobal]
+[loadGlobal]
+[clearGlobals]
+
+*Library Commands*
+[updateQuickStats]
+
+new [System Variables] to hold QuickStats data.
+
+<H3>Commands Added in 2.05</H3>
+
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_501">cutLengths</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_502">format</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_503">getDirList</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_504">getWordCount</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_505">MakeDir</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_506">padLeft</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_507">padRight</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_508">RemoveDir</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_509">setMenuKey</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_510">splitText</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_511">trim</A><BR>
+&nbsp;&nbsp;&nbsp;<A HREF="script.html#CMD_512">truncate</A><BR>
+
+<H3>Commands Added in 2.04 and earlier</H3>
