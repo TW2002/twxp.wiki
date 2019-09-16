@@ -18,9 +18,9 @@ The system values can be accessed from anywhere in a script simply by using thei
 +   ANSI_8- Returns the ANSI code for the colour dark grey.
 +   ANSI_9 - Returns the ANSI code for the colour light blue.
 +   CONNECTED - Returns TRUE (1) if TWX Proxy is connected to the remote server, or FALSE (0) if it is not.
-=   CURRENTANSILINE - Returns the current line that is processing, complete with any ANSI codes in it.
-=   CURRENTLINE - Returns the current line that is processing, complete with any ANSI codes in it.
-+   CURRENTSECTOR = Returns the current sector as last seen at the Command prompt or Computer Command prompt.
++   CURRENTANSILINE - Returns the current line that is processing, complete with any ANSI codes in it.
++   CURRENTLINE - Returns the current line that is processing, complete with any ANSI codes in it.
++   CURRENTSECTOR = Returns the current sector as last seen at the Command prompt.
 +   DATE - Returns the current date in system format.
 +   FALSE - Returns "0".
 +   GAME - Returns the game letter as stored in the currently selected database.
@@ -38,23 +38,23 @@ The system values can be accessed from anywhere in a script simply by using thei
 +   PORT.FUEL[sector] - Returns the amount of onhand fuel in a port in a specified sector
 +   PORT.NAME[sector] - Returns the name of the port in the specified sector.
 +   PORT.ORG[sector] - Returns the amount of onhand organics in a port in a specified sector.
-+   PORT.PERCENTEQUIP[sector] - Returns the onhand percentage of the maximum available equipment on a port
-+   PORT.PERCENTFUEL[sector] - Returns the onhand percentage of the maximum available fuel on a port
-+   PORT.PERCENTORG[sector] - Returns the onhand percentage of the maximum available organics on a port
++   PORT.PERCENTEQUIP[sector] - Returns the onhand percentage of the equipment on a port
++   PORT.PERCENTFUEL[sector] - Returns the onhand percentage of the fuel on a port
++   PORT.PERCENTORG[sector] - Returns the onhand percentage of the organics on a port
 +   PORT.UPDATED - Returns the date and timestamp that a port was last updated in the database.
 +   RAWPACKET - Returns the unaltered data received in the last transmission from the server.
 +   RYLOS - Returns the sector in which the Class 0 - Rylos was last sighted.
 +   SECTOR.ANOMOLY[sector] - Included for backward comparability (Incorrectly Spelled).
 +   SECTOR.ANOMALY[sector] - Returns 1 (TRUE) if a sector was last recorded with an anomaly.
-+   SECTOR.BACKDOORCOUNT[sector] - Returns the number of one-way warps (backdoors) leading into a specific sector.
-+   SECTOR.BACKDOORS[sector][index] - Returns a particular one-way warp (backdoor) into a specific sector.
++   SECTOR.BACKDOORCOUNT[sector] - Returns the number of backdoors leading into a specific sector.
++   SECTOR.BACKDOORS[sector][index] - Returns a particular backdoor into a specific sector.
 +   SECTOR.BEACON - Returns the name of the Beacon in the sector, if present.
 +   SECTOR.CONSTELLATION - Returns the name of the nebulae of which the sector is a part.
-+   SECTOR.DENSITY[sector] - Returns the density reading for a specific sector as stored in the TWX Proxy Database.
-+   [[SECTOR.EXPLORED[sector]]] - Returns the explored status of a specific sector (YES, DENSITY, CALC, or NO).
++   SECTOR.DENSITY[sector] - Returns the density reading for a specific sector.
++   [[SECTOR.EXPLORED]][sector] - Returns the explored status of a specific sector.
 +   SECTOR.FIGS.OWNER[sector] - Returns the name of the owner of a group of fighters in a specific sector
 +   SECTOR.FIGS.QUANTITY[sector]- Returns the number of fighters in a specific sector
-+   SECTOR.FIGS.TYPE - Returns the type of fighter present in the sector: Offensive, Defensive, or Toll.
++   SECTOR.FIGS.TYPE - Returns the type of fighter present: Offensive, Defensive, or Toll.
 +   SECTOR.LIMPETS.OWNER[sector] - Returns the owner of the limpet mines in a specific sector.
 +   SECTOR.LIMPETS.QUANTITY[sector] - Returns the number of limpet mines in a specific sector.
 +   SECTOR.MINES.OWNER[sector] - Returns the owner of armid mines in a specific sector.
@@ -66,13 +66,13 @@ The system values can be accessed from anywhere in a script simply by using thei
 +   SECTOR.SHIPS[sector][index] - Returns the name of a specific ship within a specific sector
 +   SECTOR.TRADERCOUNT[sector] - Returns the number of traders in a specific sector.
 +   SECTOR.TRADERS[sector][index] - Returns the name of a specific trader within a specific sector.
-+   SECTOR.UPDATED[sector] - Returns the date and timestamp that a sector was last updated in the database.
++   SECTOR.UPDATED[sector] - Returns the date and timestamp that a sector was last updated.
 +   SECTOR.WARPCOUNT[sector] - Returns the number of warps leading out of a specific sector.
 +   SECTOR.WARPINCOUNT[sector] - Returns the number of warps leading into a specific sector.
 +   SECTOR.WARPSIN[sector][index] - Returns a particular warp leading into a specific sector.
 +   SECTOR.WARPS[sector][index] - Returns a particular warp leading out of a specific sector.
 +   SECTORS - Returns the number of sectors in the currently selected database.
-=   STARDOCK - Returns the sector in which the game's stardock was last sighted.
++   STARDOCK - Returns the sector in which the game's stardock was last sighted.
 +   TIME - Returns the current time in system format.
 +   TRUE - Returns "1".
 
@@ -89,7 +89,7 @@ The following system variables were added in 2.06 for QuickStats information. Th
 +   CURRENTCOLHOLDS - Returns the number of Holds containing Colonists in the current ship.
 +   CURRENTEMPTYHOLDS - Returns the number of Empty holds in the current ship.
 +   CURRENTPHOTONS - Returns the current number of Photons available.
-=   CURRENTARMIDS - Returns the current number of Armid Mines available.
++   CURRENTARMIDS - Returns the current number of Armid Mines available.
 +   CURRENTLIMPETS - Returns the current number of Limpet Mines available.
 +   CURRENTGENTORPS - Returns the current number of Genesis Torpedoes available.
 +   CURRENTTWARPTYPE - Returns the current number of Photons available.
