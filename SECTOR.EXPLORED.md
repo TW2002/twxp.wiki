@@ -1,4 +1,4 @@
-A [[System Variable|System Variables]] that Returns the explored status of a specific sector as stored in the TWX Proxy Database.  
+A [[System Variable|System Variables]] that Returns the explored status of a specific sector as stored in the Database.  
 
 This can be any one of the following:
 + "YES" : The sector has been seen with a holoscanner, a probe, or in person.
