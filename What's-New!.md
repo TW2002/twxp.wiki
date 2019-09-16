@@ -27,25 +27,25 @@ your grid, library commands are your answer.
 
 # Commands Added in 2.06
 
-+  [[clearGlobals]]
-+  [[getDeafClients]]
-+  [[saveGlobal]]
-+  [[setDeafClients]]
-+  [[loadGlobal]]
++  [[clearGlobals]] - Clears all global variables from memory.
++  [[getDeafClients]] - Retrieves the status of any deaf clients.
++  [[saveGlobal]] - Saves a variable to a global array.
++  [[setDeafClients]] - Sets the deaf status on all clients.
++  [[loadGlobal]] - Loads a variable from a global array.
 
-new [System Variables] to hold QuickStats data.
+New [[System Variables]] to hold QuickStats data.
 
 # Commands Added in 2.05
 
-+  [[cutLengths]]
-+  [[format]]
-+  [[getDirList]]
-+  [[getWordCount]]
-+  [[MakeDir]]
-+  [[padLeft]]
-+  [[padRight]]
-+  [[RemoveDir]]
-+  [[setMenuKey]]
-+  [[splitText]]
-+  [[trim]]
-+  [[truncate]]
++  [[cutLengths]] - Cuts the lengths of an array of strings.
++  [[format]] - Formats a string for display.
++  [[getDirList]] - Gets a list of files from a directory.
++  [[getWordCount]] - Counts the words in a string.
++  [[MakeDir]] - Creates a directory.
++  [[padLeft]] - Add spaces to the left of a variable.
++  [[padRight]] - Add spaces to the right of a variable.
++  [[RemoveDir]] - Removes a directory.
++  [[setMenuKey]] - Sets the menu key used to activate TWX.
++  [[splitText]] - Splits a string into an array of words.
++  [[trim]] - Removes leading and trailing spaces from a string.
++  [[truncate]] - Calculates the integral part of a specified decimal number.
