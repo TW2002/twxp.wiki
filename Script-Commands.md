@@ -57,7 +57,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[killWindow]] - Unloads a script window.
 +  [[listActiveScripts]] - Populates a user-specified array with a list of currently active scripts.
 +  [[listAvoids]] - Populates a user-specified array with the list of internal Avoided sectors.
-+  [[listSectorParameters]] - Populates an array with the list of Sector Parameters for the specified sector.
++  [[listSectorParameters]] - Populates an array with the list of Sector Parameters for a sector.
 +  [[load]] -Loads a script from a file.
 +  [[loadGlobal]] - Loads a variable from a global array without all that mucking around in INI files.
 +  [[loadVar]] - Loads a variable from the config file associated with the current Database.
@@ -71,7 +71,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[padLeft]] - Add spaces to the left of a variable.
 +  [[padRight]] - Add spaces to the right of a variable.
 +  [[pause]] - Pauses the script's execution, allowing it to wait for its triggers to activate.
-+  [[processIn]] - Emulates incoming text from the remote server, activating matching Text and TextLine triggers.
++  [[processIn]] - Emulates incoming text from the remote server, activating TextLine triggers.
 +  [[processOut]] - Resumes processing out outgoing data that was trapped by a TextOutTrigger.
 +  [[read]] - Reads a line of a text from a text file.
 +  [[readToArray]] - Reads a text file directly into a TWX array.
@@ -82,7 +82,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[return]] - Return from a subroutine.
 +  [[round]] - Rounds a variable to the specified precision.
 +  [[saveGlobal]] - Saves a variable to a global array without all that mucking around in INI files.
-+  [[saveVar]] - Saves a variable to a file automatically associated with the currently selected TWX Database.
++  [[saveVar]] - Saves a variable to a file associated with the currently selected Database.
 +  [[send]] -  Sends text to the remote server.
 +  [[setArray]] - Declares a static array.
 +  [[setAvoid]] - Adds an Avoid to TWX's internal Avoid list.
@@ -96,8 +96,8 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[setPrecision]] - Sets the maximum precision for decimal calculations.
 +  [[setProgVar]] - Sets a program variable.
 +  [[setSectorParameter]] - Sets a permanent variable in the TWX Database, assigning it to a sector.
-+  [[setTextLineTrigger]] - Creates a text trigger that activates when specific text is received from the Server.
-+  [[setTextOutTrigger]] - Creates a text trigger that activates when specific text is received from a Client.
++  [[setTextLineTrigger]] - Creates a trigger that activates when specific text is received from the Server.
++  [[setTextOutTrigger]] - Creates a trigger that activates when specific text is received from a Client.
 +  [[setTextTrigger]] - Creates a text trigger that activates when specific text is received.
 +  [[setVar]] - Sets the value of a variable.
 +  [[setWindowContents]] - Sets the display content of a script window.
