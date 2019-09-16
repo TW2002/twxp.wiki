@@ -25,7 +25,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[getDate]] - Retrieves the date and stores it in a variable.
 +  [[getDeafClients]] - Rtreieves the status of any deaf clients.
 +  [[getDirList]] - Gets a list of files from a directory.
-+  [[getDistance]] - Internally calculates the distance between two sectors through the use of the TWX Proxy Database.
++  [[getDistance]] - Internally calculates the distance between two sectors.
 +  [[getFileList]] - Populates a specified array with any files that match a specified Mask (like *.ts).
 +  [[getInput]] - Gets a line of text from the user.
 +  [[getLength]] - Retrieves the length of a block of text.
@@ -35,14 +35,14 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[getRnd]] - Generate a random number within a specified range.
 +  [[getScriptVersion]] - Reports the version of the compiler used for a compiled script. (*.cts)
 +  [[getSector]] - Retrieve the details of a specific sector from the TWX Proxy Database.
-+  [[getSectorParameter]] - Retrieves a permanent user specified variable that has been assigned to a sector.
++  [[getSectorParameter]] - Retrieves a permanent user specified variable assigned to a sector.
 +  [[getText]] - Copies a value out of a line of text by using sub strings.
-+  [[getTime]] - Retrieves the current system time, or a formatted value containing the time and/or date.
-+  [[getTimer]] - Retrieves the Time Stamp Counter (RDTSC), which is the number of CPU ticks since power on.
++  [[getTime]] - Retrieves the current system time, or a formatted date/time value.
++  [[getTimer]] - Retrieves the number of CPU ticks since power on.
 +  [[getWord]] - Copies a specific word out of a line of text.
 +  [[getWordCount]] - Counts the words in a string.
 +  [[getWordPos]] - Finds the location of a value within a block of text.
-+  [[gosub]] - Temporarily jumps to a block of code (or subroutine) with the ability to return to where it came from.
++  [[gosub]] - Temporarily jumps to a subroutine with the ability to return to where it came from.
 +  [[goto]] - Jumps to a different area within the script.
 +  [[halt]] - Immediately and unconditionally terminates the script.
 +  [[isEqual]] - Compares two values to see if they are equal.
