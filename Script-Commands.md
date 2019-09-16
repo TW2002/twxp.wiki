@@ -79,38 +79,38 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[rename]] - Renames a file.
 +  [[replaceText]] - Replaces a value, or set of values within a variable.
 +  [[reqRecording]] - Ensures that data recording is turned ON.
-+  [[return]]
-+  [[round]]
-+  [[saveGlobal]]
-+  [[saveVar]]
-+  [[send]]
-+  [[setArray]]
-+  [[setAvoid]]
-+  [[setDeafClients]]
-+  [[setDelayTrigger]]
-+  [[setEventTrigger]]
-+  [[setMenuHelp]]
-+  [[setMenuKey]]
-+  [[setMenuOptions]]
-+  [[setMenuValue]]
-+  [[setPrecision]]
-+  [[setProgVar]]
-+  [[setSectorParameter]]
-+  [[setTextLineTrigger]]
-+  [[setTextOutTrigger]]
-+  [[setTextTrigger]]
-+  [[setVar]]
-+  [[setWindowContents]]
-+  [[sound]]
-+  [[splitText]]
-+  [[stop]]
-+  [[stripText]]
-+  [[subtract]]
-+  [[systemScript]]
-+  [[trim]]
++  [[return]] - Return from a subroutine.
++  [[round]] - Rounds a variable to the specified precision.
++  [[saveGlobal]] - Saves a variable to a global array without all that mucking around in INI files.
++  [[saveVar]] - Saves a variable to a file automatically associated with the currently selected TWX Database.
++  [[send]] -  Sends text to the remote server.
++  [[setArray]] - Declares a static array.
++  [[setAvoid]] - Adds an Avoid to TWX's internal Avoid list.
++  [[setDeafClients]] - Sets the deaf status on all clients.
++  [[setDelayTrigger]] - Creates a trigger that will automatically activate after a specified time period.
++  [[setEventTrigger]] - Creates a trigger that will activate on a certain program event.
++  [[setMenuHelp]] - Sets the help display of an existing menu.
++  [[setMenuKey]] - Sets the menu key used to activate TWX.
++  [[setMenuOptions]] - Configures standard options accessible from a menu.
++  [[setMenuValue]] - Sets the display value of an existing menu.
++  [[setPrecision]] - Sets the maximum precision for decimal calculations.
++  [[setProgVar]] - Sets a program variable.
++  [[setSectorParameter]] - Sets a permanent variable in the TWX Database, assigning it to a sector.
++  [[setTextLineTrigger]] - Creates a text trigger that activates when specific text is received from the Server.
++  [[setTextOutTrigger]] - Creates a text trigger that activates when specific text is received from a Client.
++  [[setTextTrigger]] - Creates a text trigger that activates when specific text is received.
++  [[setVar]] - Sets the value of a variable.
++  [[setWindowContents]] - Sets the display content of a script window.
++  [[sound]] - Plays a sound (.WAV) file.
++  [[splitText]] - Splits a string into an array of words.
++  [[stop]] - Terminates an active script.
++  [[stripText]] - Removes a character or sub-string from a variable.
++  [[subtract]] - Subtracts a value from a variable.
++  [[systemScript]] - Sets the script to become a "systemScript", allowing it to run in the background .
++  [[trim]] - Removes leading and trailing spaces from a string.
 +  [[truncate]]
-+  [[upperCase]]
-+  [[waitFor]]
-+  [[window]]
-+  [[write]]
-+  [[xor]]
++  [[upperCase]] - Converts all text within a variable to upper case.
++  [[waitFor]] - Pauses script execution, waiting for specified text from server connection.
++  [[window]] - Creates a script window to display information while the script is running.
++  [[write]] - Appends a line of text to a text file.
++  [[xor]] - Performs a logical 'XOR' on a variable.
