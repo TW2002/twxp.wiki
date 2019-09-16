@@ -17,9 +17,9 @@ The system values can be accessed from anywhere in a script simply by using thei
 +   ANSI_7 - Returns the ANSI code for the colour grey.
 +   ANSI_8- Returns the ANSI code for the colour dark grey.
 +   ANSI_9 - Returns the ANSI code for the colour light blue.
-+   CONNECTED - Returns TRUE (1) if TWX Proxy is connected to the remote server, or FALSE (0) if it is not.
-+   CURRENTANSILINE - Returns the current line that is processing, complete with any ANSI codes in it.
-+   CURRENTLINE - Returns the current line that is processing, complete with any ANSI codes in it.
++   CONNECTED - Returns TRUE (1) if TWX Proxy is connected to the remote server.
++   CURRENTANSILINE - Returns the current line that is processing, complete with ANSI codes.
++   CURRENTLINE - Returns the current line that is processing, without ANSI codes.
 +   CURRENTSECTOR = Returns the current sector as last seen at the Command prompt.
 +   DATE - Returns the current date in system format.
 +   FALSE - Returns "0".
@@ -46,14 +46,14 @@ The system values can be accessed from anywhere in a script simply by using thei
 +   RYLOS - Returns the sector in which the Class 0 - Rylos was last sighted.
 +   SECTOR.ANOMOLY[sector] - Included for backward comparability (Incorrectly Spelled).
 +   SECTOR.ANOMALY[sector] - Returns 1 (TRUE) if a sector was last recorded with an anomaly.
-+   SECTOR.BACKDOORCOUNT[sector] - Returns the number of backdoors leading into a specific sector.
++   SECTOR.BACKDOORCOUNT[sector] - Returns the number of backdoors leading into a sector.
 +   SECTOR.BACKDOORS[sector][index] - Returns a particular backdoor into a specific sector.
 +   SECTOR.BEACON - Returns the name of the Beacon in the sector, if present.
 +   SECTOR.CONSTELLATION - Returns the name of the nebulae of which the sector is a part.
 +   SECTOR.DENSITY[sector] - Returns the density reading for a specific sector.
 +   [[SECTOR.EXPLORED]][sector] - Returns the explored status of a specific sector.
-+   SECTOR.FIGS.OWNER[sector] - Returns the name of the owner of a group of fighters in a specific sector
-+   SECTOR.FIGS.QUANTITY[sector]- Returns the number of fighters in a specific sector
++   SECTOR.FIGS.OWNER[sector] - Returns the name of the owner of the fighters in a specific sector.
++   SECTOR.FIGS.QUANTITY[sector]- Returns the number of fighters in a specific sector.
 +   SECTOR.FIGS.TYPE - Returns the type of fighter present: Offensive, Defensive, or Toll.
 +   SECTOR.LIMPETS.OWNER[sector] - Returns the owner of the limpet mines in a specific sector.
 +   SECTOR.LIMPETS.QUANTITY[sector] - Returns the number of limpet mines in a specific sector.
