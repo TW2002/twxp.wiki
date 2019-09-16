@@ -1,6 +1,3 @@
-getDeafClients
-
-
 Purpose: Rtreieves the status of any deaf clients.
 
 Syntax: getDeafClients var
