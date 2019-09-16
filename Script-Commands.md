@@ -96,8 +96,8 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[setPrecision]] - Sets the maximum precision for decimal calculations.
 +  [[setProgVar]] - Sets a program variable.
 +  [[setSectorParameter]] - Sets a permanent variable in the TWX Database, assigning it to a sector.
-+  [[setTextLineTrigger]] - Creates a trigger that activates when specific text is received from the Server.
-+  [[setTextOutTrigger]] - Creates a trigger that activates when specific text is received from a Client.
++  [[setTextLineTrigger]] - Creates a trigger that activates when specific text is received from Server.
++  [[setTextOutTrigger]] - Creates a trigger that activates when specific text is received from Client.
 +  [[setTextTrigger]] - Creates a text trigger that activates when specific text is received.
 +  [[setVar]] - Sets the value of a variable.
 +  [[setWindowContents]] - Sets the display content of a script window.
