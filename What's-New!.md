@@ -17,12 +17,13 @@ makes them a fast and efficient way to get work done, since they are loaded befo
 Weather you just need to read QuickStats, catalog ships and planets, or kill the player that just hit 
 your grid, library commands are your answer.
 
-+  [[catalogShips|Not Implimented]]
-+  [[catalogPlanets|Not Implimented]]
-+  [[getCurrentShip|Not Implimented]]
-+  [[getPrompt|Not Implimented]]
-+  [[getStatus|Not Implimented]]
-+  [[getQuickStats]]
++  [[catalogShips|Not Implimented]] - Not Implimented Yet :(
++  [[catalogPlanets|Not Implimented]] - Not Implimented Yet :(
++  [[getCurrentShip|Not Implimented]] - Not Implimented Yet :(
++  [[getPrompt|Not Implimented]] - Not Implimented Yet :(
++  [[getStatus|Not Implimented]] - Not Implimented Yet :(
++  [[getQuickStats]] - Updates stats from the '/' command.
++  [[gridKill|Not Implimented]] - You wish :)
 
 # Commands Added in 2.06
 
