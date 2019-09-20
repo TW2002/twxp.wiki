@@ -12,6 +12,8 @@
 
 **[[Public Script Reference]]**
 
+**[[Using Bots]]**
+
 **[[Mombot Reference]]**
 
 **[[Zedbot Reference]]**
