@@ -12,6 +12,8 @@
 + [[RESOURCE]]
 + [[GRID]]
 + [[GENERAL]]
+
+** Daemons **
 + [[chat]]
 + [[comms]]
 + [[ephaggle]]
@@ -20,4 +22,5 @@
 + [[stats]]
 + [[viewscreen]]
 + [[watcher]]
+
 
