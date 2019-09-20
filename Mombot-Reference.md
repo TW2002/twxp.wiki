@@ -5,15 +5,15 @@
 + [[Help System]]
 
 **Command Categories**
-+ [[OFFENSE]]
-+ [[DEFENSE]]
-+ [[DATA]]
-+ [[CASHING]]
-+ [[RESOURCE]]
-+ [[GRID]]
-+ [[GENERAL]]
++ [[Offense]]
++ [[Defense]]
++ [[Data]]
++ [[Cashing]]
++ [[Resource]]
++ [[Grid]]
++ [[General]]
 
-** Daemons **
+**Daemons**
 + [[chat]]
 + [[comms]]
 + [[ephaggle]]
