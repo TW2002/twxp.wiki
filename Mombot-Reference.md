@@ -1,7 +1,7 @@
 **Mind ()ver Matter Bot**
 
-+ [[General Settings]]
 + [[Using Hotkeys]]
++ [[Preferences]]
 + [[Help System]]
 
 **Command Categories**
