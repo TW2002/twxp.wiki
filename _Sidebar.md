@@ -10,7 +10,7 @@
 
 **[[Pack 1 / 2 Reference]]**
 
-**[[Public Scripts Reference]]**
+**[[Public Script Reference]]**
 
 **[[Mombot Reference]]**
 
