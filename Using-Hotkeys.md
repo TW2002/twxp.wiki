@@ -17,7 +17,7 @@
 + F Preferences           TAB-~        
 + G LS Dock Shopper       TAB-B
 
-**Custome Hot Keys**
+**Custom Hot Keys**
 + H Custom Hotkey 1        Undefined
 + I Custom Hotkey 2        Undefined
 + J Custom Hotkey 3        Undefined
