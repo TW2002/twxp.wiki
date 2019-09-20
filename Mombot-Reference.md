@@ -3,6 +3,7 @@
 + [[Using Hotkeys]]
 + [[Preferences]]
 + [[Help System]]
++ [[Credits]]
 
 **Command Categories**
 + [[Offense]]
