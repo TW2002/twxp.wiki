@@ -1,4 +1,4 @@
-- corp [join/drop] [corp number] [password]                
+ - corp [join/drop] [corp number] [password]                
       join        - Will join Corporation                          
       drop        - Will Drop current corporation                  
       corp number - The corp number to join                        
