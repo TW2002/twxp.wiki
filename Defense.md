@@ -1,8 +1,8 @@
-*Commands*
+**Commands**
 + [[CALL]]
 + [[EVAC]]
 + [[MACRO_KIT]]
        
-*Modes*
+**Modes**
 + [[IG]]
 + [[SAVEME]]
