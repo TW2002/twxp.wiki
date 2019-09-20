@@ -12,8 +12,6 @@
 + [[RESOURCE]]
 + [[GRID]]
 + [[GENERAL]]
-
-**Daemons**
 + [[chat]]
 + [[comms]]
 + [[ephaggle]]
