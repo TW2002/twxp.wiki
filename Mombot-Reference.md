@@ -4,7 +4,7 @@
 + [[Using Hotkeys]]
 + [[Help System]]
 
-Command Categories:
+**Command Categories**
 + [[OFFENSE]]
 + [[DEFENSE]]
 + [[DATA]]
@@ -13,7 +13,7 @@ Command Categories:
 + [[GRID]]
 + [[GENERAL]]
 
-Daemons:
+**Daemons**
 + [[chat]]
 + [[comms]]
 + [[ephaggle]]
