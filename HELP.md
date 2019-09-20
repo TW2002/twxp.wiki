@@ -1,4 +1,4 @@
-- Displays help information for the specified topic.
+-- Displays help information for the specified topic.
 
 For Example:
 Help - will display categories, hotkeys and daemons
