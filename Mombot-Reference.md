@@ -1,6 +1,4 @@
-  ----------------Mind ()ver Matter Bot ---------------
-
-                      Version: 3.57p
+**Mind ()ver Matter Bot**
 
 + [[General Settings]]
 + [[Using Hotkeys]]
