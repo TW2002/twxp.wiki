@@ -14,14 +14,14 @@
 + [[General]]
 
 **Daemons**
-+ [[chat]]
-+ [[comms]]
-+ [[ephaggle]]
-+ [[ignore]]
-+ [[online]]
-+ [[stats]]
++ [[Chat]]
++ [[Comms]]
++ [[Ephaggle]]
++ [[Ignore]]
++ [[Online]]
++ [[Stats]]
 + [[viewscreen]]
-+ [[watcher]]
++ [[Watcher]]
 
 
-  If your bot doesn't seem to have the correct game info, try using the '[[refresh]]' command.
+*If your bot doesn't seem to have the correct game info, try using the '[[refresh]]' command.*
