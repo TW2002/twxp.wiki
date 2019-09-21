@@ -35,3 +35,12 @@ include "source\module_includes\bot\banner\bot"
 include "source\module_includes\bot\checkstartingprompt\bot"
 
 </code></pre>
+
+This will automatically write a new help file with the contents of the array as the file contents.  It auto formats and removed most problem characters. 
+
+In addition, the helpfile include will also bring in switchboard, which is used to standardize output from the bot.  
+<pre><code>
+setvar $switchboard~message "Output this string*"
+gosub :switchboard~switchboard
+</code></pre>
+This will autoformat the subspace message and/or echo to ansi depending on whether the bot is set to silent or not.
