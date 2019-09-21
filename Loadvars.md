@@ -4,7 +4,6 @@ The most often used variables are loaded in this routine.  If one is missing, yo
 
 The list of variables loaded are:
 <pre><code>
-:loadVars
 	$bot~mode
 	$bot~command 
 	$SWITCHBOARD~bot_name
