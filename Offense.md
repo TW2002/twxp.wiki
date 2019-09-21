@@ -1,5 +1,5 @@
 **Commands**
-+ [[CAP]]
++ [[CAP]] - Ship Capture Command
 + [[HKILL]]
 + [[KILL]]
 + [[PE]]
