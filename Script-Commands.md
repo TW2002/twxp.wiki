@@ -49,7 +49,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[isGreater]] - Compares two values to see if the first is greater than the second.
 +  [[isGreaterEqual]] - Compares two values to see if the first is greater than or equal to the second.
 +  [[isLesser]] - Compares two values to see if the first is less than the second.
-+  [[isLesserEqual]] - Compares two values to see if the first is less than or equal to the second.
++  [[isLesserEqual]] - Compares two values to see if the first is less than or equal the second.
 +  [[isNotEqual]] - Compares two values to see if they are not equal.
 +  [[isNumber]] - Tests a value to see if it is a valid number.
 +  [[killAllTriggers]] - Terminates all triggers in the script and its included subroutines.
@@ -87,7 +87,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[setArray]] - Declares a static array.
 +  [[setAvoid]] - Adds an Avoid to TWX's internal Avoid list.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
-+  [[setDelayTrigger]] - Creates a trigger that will automatically activate after a specified time period.
++  [[setDelayTrigger]] - Creates a trigger that will activate after a specified time period.
 +  [[setEventTrigger]] - Creates a trigger that will activate on a certain program event.
 +  [[setMenuHelp]] - Sets the help display of an existing menu.
 +  [[setMenuKey]] - Sets the menu key used to activate TWX.
@@ -95,7 +95,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[setMenuValue]] - Sets the display value of an existing menu.
 +  [[setPrecision]] - Sets the maximum precision for decimal calculations.
 +  [[setProgVar]] - Sets a program variable.
-+  [[setSectorParameter]] - Sets a permanent variable in the TWX Database, assigning it to a sector.
++  [[setSectorParameter]] - Sets a permanent variable, assigning it to a sector.
 +  [[setTextLineTrigger]] - Creates a trigger that activates when specific text is received from Server.
 +  [[setTextOutTrigger]] - Creates a trigger that activates when specific text is received from Client.
 +  [[setTextTrigger]] - Creates a text trigger that activates when specific text is received.
