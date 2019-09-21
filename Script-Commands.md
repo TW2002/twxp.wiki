@@ -20,7 +20,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[format]] - Formats a string for display.
 +  [[getAllCourses]] - Populates an array with coarse plots from a specified sector.
 +  [[getCharCode]] - Retrieves an ASCII character code from a single-character value.
-+  [[getConsoleInput]] - Get input from a connected terminal without sending it to the remote server.
++  [[getConsoleInput]] - Get input from a connected terminal without sending it.
 +  [[getCourse]] - Internally calculates a warp course using warp data in the TWX Proxy database.
 +  [[getDate]] - Retrieves the date and stores it in a variable.
 +  [[getDeafClients]] - Rtreieves the status of any deaf clients.
@@ -96,9 +96,9 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[setPrecision]] - Sets the maximum precision for decimal calculations.
 +  [[setProgVar]] - Sets a program variable.
 +  [[setSectorParameter]] - Sets a permanent variable, assigning it to a sector.
-+  [[setTextLineTrigger]] - Creates a trigger that activates when specific text is received from Server.
-+  [[setTextOutTrigger]] - Creates a trigger that activates when specific text is received from Client.
-+  [[setTextTrigger]] - Creates a text trigger that activates when specific text is received.
++  [[setTextLineTrigger]] - Creates a trigger activated when specific text is received from Server.
++  [[setTextOutTrigger]] - Creates a trigger activated when specific text is received from Client.
++  [[setTextTrigger]] - Creates a text trigger activated when specific text is received.
 +  [[setVar]] - Sets the value of a variable.
 +  [[setWindowContents]] - Sets the display content of a script window.
 +  [[sound]] - Plays a sound (.WAV) file.
@@ -106,7 +106,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[stop]] - Terminates an active script.
 +  [[stripText]] - Removes a character or sub-string from a variable.
 +  [[subtract]] - Subtracts a value from a variable.
-+  [[systemScript]] - Sets the script to become a "systemScript", allowing it to run in the background .
++  [[systemScript]] - Sets the script as a "systemScript", allowing it to run in the background .
 +  [[trim]] - Removes leading and trailing spaces from a string.
 +  [[truncate]] - Calculates the integral part of a specified decimal number.
 +  [[upperCase]] - Converts all text within a variable to upper case.
