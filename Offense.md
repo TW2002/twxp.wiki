@@ -7,18 +7,18 @@
 + [[PEL]] - Photon, Enter, Land
 + [[PELK]] - Photon, Enter, Land, Kill
 + [[PEX]] - Photon, Enter, Export
-+ [[PXE]]
-+ [[PXED]]
-+ [[PXEDX]]
-+ [[PXEL]]
-+ [[PXELK]]
-+ [[PXEX]]           
++ [[PXE]] - Photon, Export, Enter 
++ [[PXED]] - Photon, Export, Enter, Defend
++ [[PXEDX]] - Photon, Export, Enter, Land
++ [[PXEL]] - Photon, Export, Enter, Land
++ [[PXELK]] - Photon, Export, Enter, Land, Kill 
++ [[PXEX]] - Photon, Export, Enter, Export           
 
 **Modes**
-+ [[BOTON]]
-+ [[CITCAP]]
-+ [[CITKILL]]
-+ [[DOCKKILL]]
-+ [[FOTON]]
-+ [[PDROP]]
-+ [[PLOCK]]
++ [[BOTON]] - Bwarp Photon
++ [[CITCAP]] - Citadel Based Ship Capture Command
++ [[CITKILL]] - Citadel Based Kill Mode
++ [[DOCKKILL]] - Scans for targets and autokills in sector.
++ [[FOTON]] - Multipurpose Photon Mode
++ [[PDROP]] - Planet Based 'Drop' Mode
++ [[PLOCK]] - Pre-Lock, Planet Drop Mode
