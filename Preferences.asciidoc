@@ -21,3 +21,118 @@ The preference menu can be accessed by pressing TAB-~
 
            [<]Trader List                    Game Stats[>]
 
+
+
+      Stardock Prices                 Game Statistics
+ Atomic Detonators       15000      Server Max Commands     Unlimited
+ Marker Beacons          100        Gold Enabled            Yes
+ Corbomite Devices       1000       MBBS Mode               No
+ Cloaking Devices        25000      Multiple Photons?       No
+ SubSpace Ether Probes   3000
+ Planet Scanners         30000      Colonists Per Day       65535
+ Limpet Tracking Mines   30000      Planet Trade            60%
+ Space Mines             1000       Steal Factor            15
+ Photon Missiles         40000      Rob Factor              3
+ Holographic Scan        25000      Days To Bust Clear      1
+ Density Scan            2000
+ Mine Disruptors         6000       Port Maximum            65530
+ Genesis Torpedoes       20000      Port Production Rate    125%
+ TransWarp I             50000      Max Port Regen Per Day  100%
+ TransWarp II            80000
+ Psychic Probes          10000      Nav Haz Loss Per Day    3%
+ Limpet Removal          5000       Radiation Lifetime      2
+
+           [<]Preferences                Hot Keys[>]
+
+
+                  Custom Hotkey Definitions
+<1> Auto Kill             TAB-K        <H> Custom Hotkey 1        Undefined
+<2> Auto Capture          TAB-C        <I> Custom Hotkey 2        Undefined
+<3> Auto Refurb           TAB-R        <J> Custom Hotkey 3        Undefined
+<4> Surround              TAB-S        <K> Custom Hotkey 4        Undefined
+<5> Holo-Torp             TAB-H        <L> Custom Hotkey 5        Undefined
+<6> Transwarp Drive       TAB-T        <M> Custom Hotkey 6        Undefined
+<7> Planet Macros         TAB-P        <N> Custom Hotkey 7        Undefined
+<8> Quick Script Loading  TAB-Q        <O> Custom Hotkey 8        Undefined
+<9> Dny Holo Kill         TAB-L        <P> Custom Hotkey 9        Undefined
+<0> Stop Current Mode     TAB-TAB      <R> Custom Hotkey 10       Undefined
+<A> Dock Macros           TAB-D        <S> Custom Hotkey 11       Undefined
+<B> Exit Enter            TAB-X        <T> Custom Hotkey 12       Undefined
+<C> Mow                   TAB-M        <U> Custom Hotkey 13       Undefined
+<D> Fast Foton            TAB-F        <V> Custom Hotkey 14       Undefined
+<E> Clear Sector          TAB-Z        <W> Custom Hotkey 15       Undefined
+<F> Preferences           TAB-~        <X> Custom Hotkey 16       Undefined
+<G> LS Dock Shopper       TAB-B
+
+           [<]Game Stats                    Ship Info[>]
+
+                      Known Ship Information
+
+    Type                      Def  Off  TPW  D-Bonus?   Shields   Fighters
+   ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+<0> *** Escape Pod ***        0.8  0.8   6     No        50         50
+<1> Star Dragon               1.0  1.0   3     No        1000       5000
+<2> Courage of Sullust        2.3  2.2   1     No        1000       2000
+<3> Gol Storm                 1.3  1.3   2     No        2000       8000
+<4> Death's Head              1.8  1.9   4     No        3000       25000
+<5> Lady Luck                 1.9  1.9   3     No        15000      85000
+<6> Home One                  1.0  1.0   5     No        5000       2000
+<7> Resolve                   0.8  0.8   2     No        5000       1500
+<8> Red Shadow                1.5  0.8   1     Yes       500        1250
+<9> Black Ice                 1.5  1.5   3     Yes       15000      100000
+   ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+  <+> More Ships
+
+           [<]Hot Keys                 Planet Types[>]
+
+            Planet Type Information  (Max Colos Per Product Type)
+
+    Type                       Min Fuel  Max Fuel  Min Org  Max Org  Min Equ  Max Equ  Keeper?
+   ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+<0>   Class I, Hapes            5000     40000     5000      40000     5000      40000    Yes
+<1>   Class B-D, Dantooine      50000    50000     50000     50000     50000     50000    No
+<2>   Class H, Tynna            50000    50000     50000     50000     50000     50000    No
+<3>   Class I, Ithor            5000     50000     5000      50000     5000      50000    Yes
+<4>   Class C-EJ, Talus         50000    50000     50000     50000     50000     50000    No
+<5>   Class H-KEJ, Sullust      1000     50000     0         0         0         0        Yes
+<6>   Class U-GJ, Galaan        1000     10000     1000      10000     1000      10000    Yes
+<7>   Class l-UHOJ, Mon Calamar 50000    50000     50000     50000     50000     50000    No
+<8>   Class B-DEI, Athega       50000    50000     50000     50000     50000     50000    No
+<9>   Class l-CEAOI, Jomark     50000    50000     50000     50000     50000     50000    No
+   ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+  <+> More Planets
+
+           [<]Hot Keys                 Planet List[>]
+
+
+
+                         Known Planet List
+             (Planets in database (Not in bubble))
+
+   ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+    Sector  : 22 in uncharted space.
+    Ports   : Oomaru Primus, Class 4 (SSB)
+    Planets : <<<< (I) Camelopardus  >>>> (Shielded)
+    Fighters: 1 (belong to your Corp) [Defensive]
+    Warps to sector(s) :  [7900] - [8776] - 9069 - 10801
+
+    Sector  : 31 in uncharted space.
+    Ports   : Zamine Primus, Class 2 (BSB)
+    Planets : <<<< (I) Camelopardus  >>>> (Shielded)
+    Fighters: 1 (belong to your Corp) [Defensive]
+    Warps to sector(s) :  [1490]
+
+    Sector  : 37 in uncharted space.
+    Ports   : Iolcus Annex, Class 3 (SBB)
+    Planets : <<<< (I) Camelopardus  >>>> (Shielded)
+    Fighters: 1 (belong to your Corp) [Defensive]
+    Warps to sector(s) :  4779 - 9273 - 17345
+
+   ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+  <+> More Planets
+
+           [<]Planet Types                 Trader List[>]
