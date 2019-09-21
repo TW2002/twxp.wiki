@@ -108,7 +108,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[subtract]] - Subtracts a value from a variable.
 +  [[systemScript]] - Sets the script to become a "systemScript", allowing it to run in the background .
 +  [[trim]] - Removes leading and trailing spaces from a string.
-+  [[truncate]]
++  [[truncate]] - Calculates the integral part of a specified decimal number.
 +  [[upperCase]] - Converts all text within a variable to upper case.
 +  [[waitFor]] - Pauses script execution, waiting for specified text from server connection.
 +  [[window]] - Creates a script window to display information while the script is running.
