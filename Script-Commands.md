@@ -47,7 +47,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[halt]] - Immediately and unconditionally terminates the script.
 +  [[isEqual]] - Compares two values to see if they are equal.
 +  [[isGreater]] - Compares two values to see if the first is greater than the second.
-+  [[isGreaterEqual]] - Compares two values to see if the first is greater than or equal to the second.
++  [[isGreaterEqual]] - Compares two values if the first is greater than or equal to the second.
 +  [[isLesser]] - Compares two values to see if the first is less than the second.
 +  [[isLesserEqual]] - Compares two values to see if the first is less than or equal the second.
 +  [[isNotEqual]] - Compares two values to see if they are not equal.
