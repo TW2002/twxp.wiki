@@ -1,0 +1,1 @@
+Comms is a script that logs any chat to a popup window and a file.  Viewscreen actually has made this script much less useful.
