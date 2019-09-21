@@ -1,10 +1,10 @@
 **Commands**
-+ [[ARMIDS]]
-+ [[AVOIDS]]
++ [[ARMIDS]] - Refreshes Deployed Armid List
++ [[AVOIDS]] - Set, clear, or display avoids
 + [[BUSTS]]
-+ [[CIM]]
++ [[CIM]] - Computer Interrogation Mode: Port Report
 + [[CLEARBUSTS]]
-+ [[CORP_INFO]]
++ [[CORPINFO]]
 + [[COURSE]]
 + [[DISP]]
 + [[DSCAN]]
