@@ -4,6 +4,7 @@
 + [[Preferences]]
 + [[Help System]]
 + [[Credits]]
++ [[Mombot scripting help]]
 
 **Command Categories**
 + [[Offense]]
@@ -15,14 +16,14 @@
 + [[General]]
 
 **Daemons**
-+ [[Chat]]
-+ [[Comms]]
-+ [[Ephaggle]]
-+ [[Ignore]]
-+ [[Online]]
-+ [[Stats]]
++ [[chat]]
++ [[comms]]
++ [[ephaggle]]
++ [[ignore]]
++ [[online]]
++ [[stats]]
 + [[viewscreen]]
-+ [[Watcher]]
++ [[watcher]]
 
 
 *If your bot doesn't seem to have the correct game info, try using the '[[refresh]]' command.*
