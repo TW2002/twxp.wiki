@@ -1,0 +1,1 @@
+Ignore is a script to keep fighter hits from showing up on screen.  For annoying aliens.
