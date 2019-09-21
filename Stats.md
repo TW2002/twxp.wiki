@@ -1,0 +1,1 @@
+Stats updates a popup window with player statistics.  
