@@ -1,13 +1,12 @@
 **Commands**
 + [[CAP]] - Ship Capture Command
-+ [[HKILL]]
-+ [[KILL]]
-+ [[PE]]
-+ [[PE]]
-+ [[PED]]
-+ [[PEL]]
-+ [[PELK]]
-+ [[PEX]]
++ [[HKILL]] - Holo Kill 
++ [[KILL]] -  Current Sector Kill Command
++ [[PE]] - Photon, Enter
++ [[PED]] - Photon, Enter, Defend 
++ [[PEL]] - Photon, Enter, Land
++ [[PELK]] - Photon, Enter, Land, Kill
++ [[PEX]] - Photon, Enter, Export
 + [[PXE]]
 + [[PXED]]
 + [[PXEDX]]
