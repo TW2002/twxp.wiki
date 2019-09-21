@@ -4,28 +4,28 @@
 + [[BUSTS]]
 + [[CIM]] - Computer Interrogation Mode: Port Report
 + [[CLEARBUSTS]]
-+ [[CORPINFO]]
-+ [[COURSE]]
-+ [[DISP]]
-+ [[DSCAN]]
-+ [[FIGS]]
-+ [[FIND]]
-+ [[GETVAR]]
-+ [[HOLO]]
-+ [[LIMPS]]
-+ [[OVERLOAD]]
-+ [[PARAM]]
-+ [[PING]]
-+ [[PLIST]]
-+ [[PSCAN]]
-+ [[SECTOR]]
++ [[CORPINFO]] - Scans Corporate Assets and displays results over
++ [[COURSE]] - Display Warp Course From 'A' to 'B'
++ [[DISP]] - Displays current sector
++ [[DSCAN]] - Displays Density scans
++ [[FIGS]] - Refreshes deployed Fighter List
++ [[FIND]] - Search TWX-DBase for Fighter/Port data
++ [[GETVAR]] - Reads Bots Local Vairables
++ [[HOLO]] - Displays Long Range scans
++ [[LIMPS]] - Refreshes Deployed Limpet List
++ [[OVERLOAD]] - Checks all planet lists and reports overloaded sectors.
++ [[PARAM]] - Displays sector parameters saved in game.
++ [[PING]] - Determine current server ping times.
++ [[PLIST]] - Displays Sector planet scan
++ [[PSCAN]] - Sends Planet Data
++ [[SECTOR]] - displays a sector as seen from database 
 + [[SETPARAM]]
 + [[SETPARMS]]
-+ [[SETVAR]]
-+ [[SLIST]]
-+ [[STATUS]]
++ [[SETVAR]] - Set Bots Local Vairables
++ [[SLIST]]SLIST - Scans Active-Ships and sends output
++ [[STATUS]] - Reports information about bot
 + [[TIME]]
 
 **Modes**
 + [[SENTINEL]]
-+ [[ZTM]]
++ [[ZTM]] - Zero Turn Mapping
