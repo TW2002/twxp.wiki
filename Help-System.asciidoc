@@ -1,6 +1,6 @@
 In the newest version of the bot, the commands write out their own help file.  For scripters who want to make their own script modules that do this, there is a nice couple of helper functions for this.  Here is a template to follow for any new scripts:
 
-`	gosub :BOT~loadVars
+	gosub :BOT~loadVars
 	loadvar $GAME~ptradesetting
 
 
@@ -34,4 +34,3 @@ include "source\module_includes\bot\helpfile\bot"
 include "source\module_includes\bot\banner\bot"
 include "source\module_includes\bot\checkstartingprompt\bot"
 
-`
