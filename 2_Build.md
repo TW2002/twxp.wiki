@@ -1,6 +1,6 @@
 **Purpose:** Completely automates all base building (trading, planet busting, colonising, upgrades, base location searching).
 
-**rigger point**: Sector command prompt
+**Trigger point**: Sector command prompt
 
 **Features:**
 ```
