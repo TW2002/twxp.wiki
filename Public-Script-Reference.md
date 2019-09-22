@@ -12,5 +12,4 @@ The vast majority of these scripts were released before the Anniversary Edition 
 - [[Rammer]]
 - [[SupG]]
 - [[Vid Kid]]
-- [[Xanos]]
 - [[Misc]]
