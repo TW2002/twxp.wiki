@@ -2,7 +2,7 @@ TradeWars Bots provide powerful automation of game play and are almost required 
 
 TWX 2.6 has [[new features|What's New!]] for improved [[bot support]], including a new [[SwitchBot]] command that allows one bot to easily load another bot. You can also quickly load bots directly from the notification icon pop-up menu.
 
-There have been a lot of private bots that were not released to the public, including Kraaken bot and other perma-corp specific bots. Xide's x-bot and SupG's bot are included with the public scripts distributed with the new TWX Proxy installer, but both bots were written before the anniversary edition and there is not documentation on how to run them.
+There have been a lot of private bots that were not released to the public, including Kraaken bot and other perma-corp specific bots. Xide's x-bot, oz's bot, and SupG's bot are included with the public scripts distributed with the new TWX Proxy installer, but both bots were written before the anniversary edition and there is not documentation on how to run them.
 
 There are currently two public bots to choose from:
 
