@@ -8,7 +8,7 @@
 
 **[[Scripting Reference]]**
 
-**[[Pack 1 / 2 Reference]]**
+**[[Pack 1 / 2 Reference|Pack 1 and 2 Reference]]**
 
 **[[Public Script Reference]]**
 
