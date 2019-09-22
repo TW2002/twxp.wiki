@@ -34,7 +34,7 @@ your grid, library commands are your answer.
 +  [[SwitchBot]] - Kills previous bot, and loads the specified or next bot.
 +  [[loadGlobal]] - Loads a variable from a global array.
 
-New [[System Variables]] to hold [[QuickStats]] data.
+New [[System Variables]] to hold [[QuickStats|getQuickStats]] data.
 
 # Commands Added in 2.05
 
