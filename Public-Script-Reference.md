@@ -1,0 +1,16 @@
+The vast majority of these scripts were release before the Anniversary Edition of TWGS, so they may not be fully compatible with v2.xx game servers. Many of these scripts are obsolete, because improved versions are included in Mombot and/or Zedbot. I will try to document them as well as I can, but use at your own risk!
+
+- [[Alexio]]
+- [[Ender]]
+- [[ElderProphit]]
+- [[Cherokee]]
+- [[Dynarri]]
+- [[Kaus]]
+- [[Lonestar]]
+- [[Parrothead]]
+- [[Promethies]]
+- [[Rammer]]
+- [[SupG]]
+- [[Vid Kid]]
+- [[Xanos]]
+- [[Misc]]
