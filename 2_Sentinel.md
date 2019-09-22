@@ -35,5 +35,4 @@ reports on changes that occur within your explored area.
 
 The information shown by this script should not be underestimated.  USO 2002 (United States
 Open TW Tournament) gave an excellent example of how powerful CLV or highscore tracing can
-be.  Almost every act of importance has some effect on a player's alignment or experience
-- and almost all of these changes can be traced back to their cause.
+be.  Almost every act of importance has some effect on a player's alignment or experience, and almost all of these changes can be traced back to their cause.
