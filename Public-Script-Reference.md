@@ -2,8 +2,8 @@ The vast majority of these scripts were released before the Anniversary Edition 
 
 - [[Alexio]]
 - [[Cherokee]]
-- [[Ender]]
 - [[Dynarri]]
+- [[Ender]]
 - [[ElderProphit]]
 - [[Kaus]]
 - [[Lonestar]]
