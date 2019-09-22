@@ -1,4 +1,4 @@
-The vast majority of these scripts were release before the Anniversary Edition of TWGS, so they may not be fully compatible with v2.xx game servers. Many of these scripts are obsolete, because improved versions are included in Mombot and/or Zedbot. I will try to document them as well as I can, but use at your own risk!
+The vast majority of these scripts were released before the Anniversary Edition of TWGS, so they may not be fully compatible with v2.xx game servers. Many of these scripts are obsolete, because improved versions are included in Mombot and/or Zedbot. I will try to document them as well as I can, but use at your own risk!
 
 - [[Alexio]]
 - [[Ender]]
