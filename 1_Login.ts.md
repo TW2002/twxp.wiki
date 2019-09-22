@@ -5,7 +5,7 @@
     LOGINNAME - Your login name (to the TWGS system)
     PASSWORD - The password to your game account
     GAME - The letter of the game on the system
-
+```
 **Trigger Point:** On server connection.
 
 **Other:** Useful to put this script in the 'Connection accepted'
