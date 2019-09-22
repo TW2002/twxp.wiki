@@ -18,6 +18,7 @@ Script Packs 1 and 2 were originally written by Xide for registered TWX users, a
 +   [[1_ZTMFast.ts]] - A much faster, but less accurate ZTM script.
 
 
+
 **Script Pack 2**
 +   [[2_Build]] - Completely automates all base building.
 +   [[2_Colonisation]] - Colonises a planet in a large variety of ways.
