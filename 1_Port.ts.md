@@ -1,4 +1,4 @@
-****Port pair trading script
+**Purpose:** Port pair trading script
 
 **Description:** Trades between two sectors with ports, buying and selling products between them. Haggles with a variable markup/markdown. First docking is at the CURRENT sector of the player.
 
