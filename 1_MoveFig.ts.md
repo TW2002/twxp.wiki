@@ -6,4 +6,4 @@
 
 **Warnings         :** If transporting between multiple hops, be sure the warp lane between the sectors is clear and no additional prompts will be given.  This script will express warp.
 
-*Other:** Moderately complex script as it does warp calculations to check the distance between planets.
+**Other:** Moderately complex script as it does warp calculations to check the distance between planets.
