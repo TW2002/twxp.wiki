@@ -8,10 +8,10 @@
 - Can be run from anywhere
 - Ability to broadcast changes on sub-space radio
 - Ability to log changes to a file, showing their date and time
-- Monitoring of a particular corp in the game, will notify if fighters belonging to this corp
-are attacked (identified through alignment changes)
-- "Inactivity mode" allows the script to run in the background, activating if an inactivity
-warning is received
+- Monitoring of a particular corp in the game, will notify if fighters 
+  belonging to this corp are attacked (identified through alignment changes)
+- "Inactivity mode" allows the script to run in the background, activating 
+  if an inactivity warning is received
 ```
 **Usage:** You can run this script from anywhere that has access to the global game commands.  Unfortunately,
 to make use of CLV checks you will need to be either in a planet citadel or at the sector
