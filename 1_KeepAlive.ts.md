@@ -1,0 +1,5 @@
+**Purpose:** Keepalive script
+
+**Description:** A VERY simple script which sends a "" every 60 seconds to keep the connection alive.
+
+**Warnings:** Will send the "#" character every 60 sectors, weather the program is connected or not.  This character can sometimes disrupt things such as login and password prompts, etc.  I advise you only use it when your not at the console doing things.
