@@ -1,7 +1,5 @@
 **Purpose:** Performs SDT, SST or RTR between a near limitless number of ships.
 
-File name: 2_Evil.ts
-
 **Trigger point:** Sector command prompt
 
 **Features:**
@@ -18,11 +16,7 @@ File name: 2_Evil.ts
 - Automatic and intelligent port upgrades
 - Automatic and efficient sell-offs and port/planet onhand equipment tracking
 ```
-
-
-**sage:**
-
-Run this script from the command prompt in any one of the ships you are working from.  This
+**Usage:** Run this script from the command prompt in any one of the ships you are working from.  This
 script will make its first steal from the ship you start it in, then continue through the
 list of ships in order from first to last.
 
@@ -43,23 +37,15 @@ factor.
 You will need to be in control of any fighters in the sectors you are working - if enemy fighters
 are placed, the script will hang.
 
-
-
-**Warnings:**
-
-Make sure all ships are within transport range of eachother.
+**Warnings:** Make sure all ships are within transport range of eachother.
 
 Do not run this script at ports you have active busts at - this will fake bust you.
 
 Make sure you have your steal and rob factors set correctly.  Setting them too high will cause
 you to bust far more than you otherwise should.
 
-
-
-**Notes:**
-
-RTR (Rob-Transport-Rob) is an old-fashioned but effective way of making money as an evil player.
-Unfortunately, it is very dependant on your experience.  The 4 turn cycle is as follows:
+**Notes:** RTR (Rob-Transport-Rob) is an old-fashioned but effective way of making money as an evil player.
+Unfortunately, it is very dependent on your experience.  The 4 turn cycle is as follows:
 ```
 1. Rob credits from port A
 2. Transport to ship B
