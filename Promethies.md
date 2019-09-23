@@ -26,6 +26,13 @@ pro_BaseMove.cts
 pro_Bubble.cts
 -Purpose:
 =Description: 
+ProBubble is user configurable (min/max bubble size) script used to find bubbles in a game and then provide a list of sectors in the bubbles.
+
+A 20k game will require approx 2 minutes dependent on processor speed.
+
+You MUST have an accurate ZTM (proZTM4 works well) for the script to be accurate.
+
+As always, any feedback on the script (good or bad) is appreciated. Leave me a message on classicTW.com.
 -Usage:
 -Features:
 -Notes:
