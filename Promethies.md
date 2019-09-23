@@ -40,8 +40,15 @@ pro_cannondamage.cts
 -Example:
 
 pro_ecolonizer5.cts
--Purpose:
+-Purpose: A red/blue colonizing script
 =Description: 
+A red/blue colonizing script that uses twarp, bwarp/twarp back or ewarp/twarp back modes. Colonize a single planet or select specific planets in a sector to fill (start at sector prompt for all).
+
+A window shows progress on cols moved, ore used, ore remaining from source, and time (thx dizturbed).
+
+All jumps are fuse protected and blue options are only available when alignment allows fed jumps direct. A BTTW mode is available to bypass all safeties in regard to fusing to speed the script up. If BTTW is used, the monitoring window will close but all quantities are still monitored.
+
+A help command to explain the menu options is available.
 -Usage:
 -Features:
 -Notes:
