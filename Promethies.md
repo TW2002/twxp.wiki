@@ -81,6 +81,14 @@ pro_gameassets.cts
 pro_GameInfo_4.cts
 -Purpose:
 =Description: 
+A script for the sysOp to document their game information and allow a copy/paste of the output in the classictw.com and TWCentral.com forums.
+
+The script outputs HTML files using CSS formatting to provide the Op pages to post on their own website.
+
+Options allow for all game documentation to be placed on the same page or create seperate pages for each game. Information on the game can be a summary or full output that includes all ships and planets in the game.
+Release Notes:
+You can create all of the files internal to the game with the attached script provided your path is:
+"C:\Program Files\Epic Interactive Strategy\TWGS\Game\TW25\ANSI\" with ANSI after each dir like TWxx (you may have to manually create the dir). The script will also provide HTML and forum formatting to post game info.
 -Usage:
 -Features:
 -Notes:
