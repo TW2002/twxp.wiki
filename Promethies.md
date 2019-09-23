@@ -1,6 +1,4 @@
-```pascal
-fhjkdjfkd ("hjkdjs");
-
+```
 
 pro_AdjacentSpeedBuy.ts
 =Description: Speedbuy from adjacent sectors. Select the products you want and the amount and it will speedbuy fuel, organics, and equipment w/o having to reset the script. Adjacent ports are shown by type and the port select will display quantities of product on-hand for selling.
