@@ -33,6 +33,22 @@ Kaus_SS_Crawler.cts
 Kaus_TerraFarmer.cts
 -Purpose:
 =Description: 
+Terra Farmer
+
+*Features
+-Timed Colonization: set at 3.5 minutes
+-Timed Custom Colonization: Set your own delay
+-Aggressive: Bubbles over terra till colonists match hold ratio
+-Random ore addon: Add random amounts of ore to each cycle to prevent probing of all Xsectors
+-Blindtwarp Safe
+-Minimum Turns Counter
+-Turn Conservation
+*x2 Ore: Will pick up twice the amount of ore needed and Twarp there back skip a pickup and repeat
+*Bwarp: Base Planet Transporter Warp. Will use the Transporter on specified planet to warp to terra and Twarp back
+*Bwarp/X2Ore: Combo of both the above
+-Antispoof (Getword/Currentansi line)
+Release Notes:
+Updated to fix issue with ALL KEYS in CN9 I was previous unaware of. (Thank you RajuAbju/Singular at TWClassic)
 -Usage:
 -Features:
 -Notes:
