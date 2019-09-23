@@ -168,6 +168,35 @@ pro_Ping.cts
 pro_Ping.ts
 -Purpose:
 =Description: 
+A ping script that uses a 10 ping send to get the min/max/average pings. The script turns off messages and then restores them when the script completes. Comments about your ping are provided. ;)
+Release Notes:
+Formatting change and additional header information. Also optional file save of results that allows formattng as either pure text or classictw.com forum color text. A 5 second delay that runs a default "no file save" allows bot use.
+
+--------------------------------
+ProPing v1.6
+Game: TWGameworld
+Ran on: 09/27/08 @ 4:57:55 PM
+--------------------------------
+ping : 187 ms
+ping : 203 ms
+ping : 188 ms
+ping : 187 ms
+ping : 188 ms
+ping : 172 ms
+ping : 204 ms
+ping : 172 ms
+ping : 172 ms
+ping : 234 ms
+--------------------------------
+Min: 172Max: 234 Average: 190
+High/Low Removed Average: 187
+Min:Max Split: 62
+--------------------------------
+Minimal Lag Detected
+
+--------------------------------
+Patience Hell! Time to SD someone!
+--------------------------------
 -Usage:
 -Features:
 -Notes:
