@@ -149,6 +149,18 @@ ck_ship_stats.cts
 ck_SST+JET.cts
 -Purpose:
 =Description: 
+This is Cherokee's original
+SST & Jet
+With a few mods by :
+Vid Kid / CareTaker
+To make playing RED easier,
+You only answer 1 question.
+What is Your other ship # ?
+Release Notes:
+updated to make playing RED as easy as possible.
+Will always jet for exp.
+Seen no reason not to , it doesn't cost extra turns.
+note : fill in TWX setup : password
 -Usage:
 -Features:
 -Notes:
