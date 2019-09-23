@@ -354,6 +354,18 @@ misc__kl_no_aln_upgrade.ts
 mob_shipscrubberv18.ts
 -Purpose:
 =Description: 
+ShipScrubber v1 is a very basic and straight forward script that will scrub any OWNED ships at dock or class0 port for limpets. It doesn't have alot of elaborate checks so basically have enough cash, be at a class0 or SD, and if at SD/class0 be fed safe or know your not going to get kilt:)
+
+**Tip**
+Use m()m ">moveship [sector]" to get your ships to specific sector. Run ShipScrubber v1 and return your ships home.
+
+I DO NOT take any responsibility if somehow it misses something or has a bug that leads to you being found and eventually invaded. If you see an issue post and Ill fix, but don't come to me saying that Im the reason you got found:)
+Release Notes:
+Updated shipscrubber...
+
+-Nothing major, added a port check before even checking for ships.
+-Rearranged script and fixed my While/If routines (Thanks EP!).
+-Added more comments for those who would like to examine for their use.
 -Usage:
 -Features:
 -Notes:
