@@ -7,7 +7,6 @@
 + [[PGRID]] - Planet-Grid an Adjacent Sector. Warps into sector, Kills Figs and Calls Saveme
 + [[PLIMP]] - Deploys Personal limpets into the sector.
 + [[PMINE]] - Deploy Personal Mines
-+ [[PORT]]
 + [[SURROUND]] - Surrounds sector with fighters, armids, or limpets.
 + [[XENTER]] - exit/xenter {number} {refill}
 
