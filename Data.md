@@ -1,9 +1,9 @@
 **Commands**
 + [[ARMIDS]] - Refreshes Deployed Armid List
 + [[AVOIDS]] - Set, clear, or display avoids
-+ [[BUSTS]]
++ [[BUSTS]] - Will list all busts in database.
 + [[CIM]] - Computer Interrogation Mode: Port Report
-+ [[CLEARBUSTS]]
++ [[CLEARBUSTS]] - Will clear all busts in database.
 + [[CORPINFO]] - Scans Corporate Assets and displays results over
 + [[COURSE]] - Display Warp Course From 'A' to 'B'
 + [[DISP]] - Displays current sector
