@@ -1,4 +1,5 @@
-  sentinel {cim} {clv} {cycletime}
+```  
+sentinel {cim} {clv} {cycletime}
   Sentinel - Originally written by Xide
   Options:
      - {cim}    - does cim hunting - Default off
