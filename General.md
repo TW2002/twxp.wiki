@@ -8,13 +8,13 @@
 + [[LAND]] - Lands on planet in the sector.
 + [[MAC]] - Runs a macro.
 + [[NMAC]] - Sends a Macro n-Cycles.
-+ [[PHOTON]]
-+ [[PORT]]
++ [[PHOTON]] - Fires photon into adjacent sector.>help 
++ [[PORT]] - Port helper - build/create/destroy/kill/upgrade/max
 + [[PWARP]] - Planetary Warp to a Target Sector.
 + [[QSET]] - Quasar Cannon Setter.
-+ [[REBOOT]]
++ [[REBOOT]] - Reloads Mombot.>
 + [[RELOG]] - Toggle On or Off Bot's Relog.
-+ [[SUBSPACE]]
++ [[SUBSPACE]] - Sets the subspace channel.
 + [[SWITCHBOT]] - Switch to the specified bot or the next bot in the config.
 + [[TOPOFF]] - Fills a ship with fighters using the sector figs.
 + [[TOW]] - Locks a Tow onto target empty ship.
