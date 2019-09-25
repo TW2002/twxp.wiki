@@ -6,7 +6,7 @@
 + [[TRICON]] - Will Play Tricon until Win or Rounds Hit
 
 **Modes**
-+ [[BBB]]
++ [[BBB]] - Buys minimum Ore/Org/Equip for experience.
 + [[FURB]] - Buys and delivers a Ship to a Corpy to attack
 + [[MERCH]] - Visits all ports in grid and sells organics
 + [[SDT]] - Steal Dump Transport
