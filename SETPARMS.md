@@ -1,4 +1,4 @@
-'''
+```
 Set sector parameters
       setparam [parameter] [value] {sector}
 
