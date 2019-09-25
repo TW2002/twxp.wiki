@@ -19,13 +19,13 @@
 + [[PLIST]] - Displays Sector planet scan
 + [[PSCAN]] - Sends Planet Data
 + [[SECTOR]] - displays a sector as seen from database 
-+ [[SETPARAM]]
-+ [[SETPARMS]]
-+ [[SETVAR]] - Set Bots Local Vairables
-+ [[SLIST]]SLIST - Scans Active-Ships and sends output
++ [[SETPARAM]] - Set sector parameters
++ [[SETPARMS]] - Set sector parameters
++ [[SETVAR]] - Set Bots Local Variables
++ [[SLIST]] - Scans Active-Ships and sends output
 + [[STATUS]] - Reports information about bot
-+ [[TIME]]
++ [[TIME]] - Displays systems local time
 
 **Modes**
-+ [[SENTINEL]]
++ [[SENTINEL]] - does cim hunting and checks clv for changes
 + [[ZTM]] - Zero Turn Mapping
