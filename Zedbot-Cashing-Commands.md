@@ -1,10 +1,10 @@
-+ [[Autofurb|Zedbot Furbing]] - 
-+ [[Autorefurb|Zedbot Furbing]] - 
-+ [[Bank|Zedbot Bank]] - 
-+ [[Bustup|Zedbot Bustup]] - 
-+ [[Buy|Zedbot Buy]] - 
-+ [[DC|Zedbot DepositCash]] - 
-+ [[Furb|Zedbot Furbing]] - 
++ [[Autofurb|Zedbot Furbing]] - Auto attack incoming towed ships for holds.
++ [[Autorefurb|Zedbot Furbing]] - Turns on the Auto Refurber.
++ [[Bank|Zedbot Bank]] - Handle transactions at the Galactic Bank.
++ [[Bustup|Zedbot Bustup]] - Bust planets at Stardock to get experience.
++ [[Buy|Zedbot Buy]] - Buy down the port.
++ [[DC|Zedbot DepositCash]] - Deposit credits at Citadel.
++ [[Furb|Zedbot Furbing]] - Buy and deliver a furb ship.
 + [[Matrix|Zedbot Matrix]] - 
 + [[Max|Zedbot Max]] - 
 + [[Mega|Zedbot Mega]] - 
