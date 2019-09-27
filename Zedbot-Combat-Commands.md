@@ -33,4 +33,4 @@
 + [[Surround|Zedbot Surround]] - Surround sector with figs/mines/limps.
 + [[Topoff|Zedbot Topoff]] - Top up ship fighters from sector.
 + [[TP|Zedbot TwarpPhoton]] - Twarp Photon.
-+ [[|Zedbot Waver]] - Wave on an adjacent and retreat.
++ [[Wave|Zedbot Waver]] - Wave on an adjacent and retreat.
