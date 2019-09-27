@@ -6,7 +6,7 @@ Z-Bot Authorized Command List - 19 commands total.
 + [[CLEAN]]:(+) FAST defig ALL adjacents.
 + [[FIGGER]]:(+) Turns the AUTO Refigger ON and OFF.
 + [[FP]]:(+) FAST Photon Attack.
-+ HERALDHITS:(+) Herald fig hits and adjacents over SS.
++ [[HERALDHITS]]:(+) Herald fig hits and adjacents over SS.
 + [[HTX]]:(+) Hook -> TWarp -> Xport -> Photon !
 + [[INIT]]:(+) Initialise the TARGETING SYSTEM.
 + [[NAIL]]:(+) Kill a fast target at a busy STARDOCK.
