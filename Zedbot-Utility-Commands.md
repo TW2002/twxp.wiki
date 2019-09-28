@@ -67,4 +67,4 @@
 + [[Ver|Zedbot Ver]] - Display the Z-Bot VERSION on SS.
 + [[X|Zedbot Xport]] - Xport to the specified ship number.
 + [[Xfer|Zedbot Xfer]] - Transfer figs/shields/mines to a corpy.
-+ [[Zmac|Zedbot Zmac] - Run a macro of move commands a number of times.
++ [[Zmac|Zedbot Zmac]] - Run a macro of move commands a number of times.
