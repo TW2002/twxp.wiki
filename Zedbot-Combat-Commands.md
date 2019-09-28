@@ -1,9 +1,10 @@
 + [[Call|Zedbot Call]] - Call Saveme. Summon a planet to sector.
 + [[Cap|Zedbot Cap]] - Capture an enemy ship.
-+ (+)[[CCS|Zedbot CCS]] - Cascaded Cannon Setter.
++ [[CCS|Zedbot CCS]] (+) Cascaded Cannon Setter.
 + [[Charge|Zedbot Charge]] - Mow without laying figs or mines. (FAST)
 + [[Citcap|Zedbot Citcap]] - Attack and refurb from a citadel.
 + [[Citkill|Zedbot Citkill]] - Attack and refurb from a citadel.
++ [[Clean|Zedbot Clean]] (+)  FAST defig ALL adjacents.
 + [[Clear|Zedbot Clear]] - Clear adjacent s of mines/limps.
 + [[Climp|Zedbot Climp]] - Drop 1 corp limp in sector.
 + [[Climps|Zedbot Climps]] - Drop max corp limps in sector.
