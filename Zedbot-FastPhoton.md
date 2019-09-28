@@ -1,3 +1,4 @@
+```
 FAST Photon ATTACK.
 Responds to fig hits, mine and limp hits.
 Uses the TARGETING ARRAY for speed.
