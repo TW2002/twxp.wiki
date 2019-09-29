@@ -5,7 +5,7 @@
 + [[Defig|Zedbot Defig]] - Remove fig from adjacent. (FAST)
 + [[Delimp|Zedbot Delimp]] - Clear limps in current sector.
 + [[Disr|Zedbot Disr]] - Disrupt adjacent enemy armid mines.
-+ [[EE|Zedbot Exit]] - Do an EXIT/ENTER.
++ [[EE|Zedbot EE]] - Do an EXIT/ENTER.
 + [[FIGGER|Zedbot Figger]]:(+) Turns the AUTO Refigger ON and OFF.
 + [[M|Zedbot Mow]] - Mow to a sector.
 + [[Plimp|Zedbot Plimp]] - Drop 1 personal limp in sector.
