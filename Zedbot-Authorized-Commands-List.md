@@ -2,17 +2,17 @@
 ***
 Z-Bot Authorized Command List - 19 commands total.
 ***
-+ [[CCS|Zedbot CSS]]:(+) Cascaded Cannon Setter.
-+ [[CLEAN|Zedbot ]]:(+) FAST defig ALL adjacents.
-+ [[FIGGER|Zedbot ]]:(+) Turns the AUTO Refigger ON and OFF.
-+ [[FP|Zedbot ]]:(+) FAST Photon Attack.
-+ [[HERALDHITS|Zedbot ]]:(+) Herald fig hits and adjacents over SS.
-+ [[HTX|Zedbot ]]:(+) Hook -> TWarp -> Xport -> Photon !
-+ [[INIT|Zedbot ]]:(+) Initialise the TARGETING SYSTEM.
-+ [[NAIL|Zedbot ]]:(+) Kill a fast target at a busy STARDOCK.
-+ [[PLOW|Zedbot ]]:(+) Charge and call for a planet.
-+ [[PR|Zedbot ]]:(+) Turns the PHOTON RESPONDER ON and OFF.
-+ [[SR|Zedbot ]]:(+) Set the Sector Responder mode - kill/cap/off.
++ [[CCS|Zedbot CCS]]:(+) Cascaded Cannon Setter.
++ [[CLEAN|Zedbot Clean]]:(+) FAST defig ALL adjacents.
++ [[FIGGER|Zedbot Figger]]:(+) Turns the AUTO Refigger ON and OFF.
++ [[FP|Zedbot FastPhoton]]:(+) FAST Photon Attack.
++ [[HERALDHITS|Zedbot HeraldHits]]:(+) Herald fig hits and adjacents over SS.
++ [[HTX|Zedbot HTX]]:(+) Hook -> TWarp -> Xport -> Photon !
++ [[INIT|Zedbot Init]]:(+) Initialise the TARGETING SYSTEM.
++ [[NAIL|Zedbot Nail]]:(+) Kill a fast target at a busy STARDOCK.
++ [[PLOW|Zedbot Plow]]:(+) Charge and call for a planet.
++ [[PR|Zedbot PhotonResponder]]:(+) Turns the PHOTON RESPONDER ON and OFF.
++ [[SR|Zedbot SectorResponder]]:(+) Set the Sector Responder mode - kill/cap/off.
 ***
 + [[z-charger|Zedbot Charger]]:(+) Charges to you destination.
 + [[z-clearbusts|Zedbot ClearBusts]]:(+) Clears Busts according to a list provided by Swath.
