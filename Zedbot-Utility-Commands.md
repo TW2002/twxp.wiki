@@ -18,13 +18,13 @@
 + [[Dash|Zedbot Dash]] - Displays a dashboard of active features.
 + [[Delimp|Zedbot Delimp]] - Clear limps in current sector.
 + [[Dropall|Zedbot Dropall]] - Drop all figs on ship into sector.
-+ [[Empty|Zedbot Empty] - Empty ship figs onto planet.
++ [[Empty|Zedbot Empty]] - Empty ship figs onto planet.
 + [[EE|Zedbot Exit]] - Do an EXIT/ENTER (Fast).
 + [[FCR|Zedbot RedComResponder]] - Automatic FedCom Responder.
 + [[Fedwatch|Zedbot Fedwatch]] - Alert when someone comes into sector.
 + [[FS|Zedbot FedSpace]] - TWARP to fedspace (RED or BLUE).
 + [[Gamesettings|Zedbot Gamesettings]] - Retrieve the game settings and save to a file.
-+ [[Getlist|Zedbot Getlist] - Receive the GAMENAME_jumplist.txt file over SS.
++ [[Getlist|Zedbot Getlist]] - Receive the GAMENAME_jumplist.txt file over SS.
 + [[Help|Zedbot Help]] - Display help.
 + [[HeraldTurns|Zedbot HeraldTurns]] - Toggle ON/OFF Turn Heralding.
 + [[Hook|Zedbot Hook]] - Hook tow onto a manned ship.
