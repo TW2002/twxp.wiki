@@ -1,5 +1,8 @@
 ```
-Sets the bust parameter in a given sector.
-If no sector is given it uses the current sector.
+Sets the next sector in the jumplist.
+The given sector must be in the list.
+Set it to 0 to make it reset to the first in the list.
 
-Usage: > setbust {SECTOR}
+Used with the J option of the move hotkeys.
+
+Usage: > setnext [SECTOR NUMBER]
