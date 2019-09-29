@@ -6,6 +6,7 @@
 + [[Delimp|Zedbot Delimp]] - Clear limps in current sector.
 + [[Disr|Zedbot Disr]] - Disrupt adjacent enemy armid mines.
 + [[EE|Zedbot Exit]] - Do an EXIT/ENTER.
++ [[FIGGER|Zedbot Figger]]:(+) Turns the AUTO Refigger ON and OFF.
 + [[M|Zedbot Mow]] - Mow to a sector.
 + [[Plimp|Zedbot Plimp]] - Drop 1 personal limp in sector.
 + [[Plimps|Zedbot Plimps]] - Drop max personal limps in sector.
