@@ -1,4 +1,4 @@
-+ [[Autofurb|Zedbot Furbing]] - Auto attack incoming towed ships for holds.
++ [[Autofurb|Zedbot AutoFurb]] - Auto attack incoming towed ships for holds.
 + [[Autorefurb|Zedbot Furbing]] - Turns on the Auto Refurber.
 + [[Bank|Zedbot Bank]] - Handle transactions at the Galactic Bank.
 + [[Bustup|Zedbot Bustup]] - Bust planets at Stardock to get experience.
