@@ -1,6 +1,10 @@
 ```
-Sets the bot to attack a towed ship when it arrives in sector.
-Throws 20 figs at the first target offered.
-Reports it's ON/OFF status when used without a parameter.
+Turns the AutoRefurb ON or OFF.
+When ON, the AutoRefurb will respond to corpy busts with a
+furb command.
+The Furb Ship and Furb Holds need to be preset in Bot Options.
+Use the /DC parameter to turn on automatic decashing.
 
-Usage: > autofurb {on|off}
+Note: Start from the CITADEL, COMMAND or STARDOCK prompt.
+
+Usage: > autorefurb {on|off} {/dc}
