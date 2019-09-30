@@ -20,7 +20,7 @@
 + [[Dropall|Zedbot Dropall]] - Drop all figs on ship into sector.
 + [[Empty|Zedbot Empty]] - Empty ship figs onto planet.
 + [[EE|Zedbot EE]] - Do an EXIT/ENTER (Fast).
-+ [[FCR|Zedbot RedComResponder]] - Automatic FedCom Responder.
++ [[FCR|Zedbot FedComResponder]] - Automatic FedCom Responder.
 + [[Fedwatch|Zedbot Fedwatch]] - Alert when someone comes into sector.
 + [[FS|Zedbot FedSpace]] - TWARP to fedspace (RED or BLUE).
 + [[Gamesettings|Zedbot Gamesettings]] - Retrieve the game settings and save to a file.
