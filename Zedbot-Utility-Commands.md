@@ -39,8 +39,8 @@
 + [[Nmac|Zedbot Nmac]] - Run a macro a number of times.
 + [[P|Zedbot Pwarp]] - Pwarp planet.
 + [[Page|Zedbot Page]] - Page the bot owner.
-+ [[Pfigs|Zedbot Pfigs] - Change sector figs to personal.
-+ [[Pinfo|Zedbot Pinfo] - Display planet info on SS.
++ [[Pfigs|Zedbot Pfigs]] - Change sector figs to personal.
++ [[Pinfo|Zedbot Pinfo]] - Display planet info on SS.
 + [[Planet|Zedbot Planet]] - Set the Main Planet Number.
 + [[Pretax|Zedbot Pretax]] - Pretax and unlock ship.
 + [[Prompt|Zedbot Prompt]] - Change to the specified prompt.
