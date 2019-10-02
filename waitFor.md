@@ -8,7 +8,7 @@ Notes: If a trigger activates while this command is active, the command is immed
 
 There is no reason why this command should be used instead of a trigger, except for the fact that it is easier to manage.
 
---- Micro --- I think you might not get what you are expecting if you use this command, in particular, the CURRENT_LINE system variable will  not contain the line that triggered the command. I recommend using [[setTextTrigger]] or [[Script Macros]] WaitOn instead. The macros literally creates a text trigger. Please read Shadows Comments blow for further information.
+--- Micro --- I think you might not get what you are expecting if you use this command, in particular, the CURRENT_LINE system variable will  not contain the line that triggered the command. I recommend using [[setTextTrigger]] or [[Script Macros]] WaitOn instead. The macro literally creates a text trigger. Please read Shadows Comments blow for further information.
 
 Example:
 ```
