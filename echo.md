@@ -34,7 +34,7 @@ They are actually compiled very differently.
 
 Line (a) is translated into the following system commands (this output is from my decompiler debug function):
 
-Code:
+```
 <S0> <L1> ---START COMMAND---
 <S0> <L1> COMMAND: MERGETEXT
 <S0> <L1> PARAM_VAR: $TESTCOUNT
@@ -71,11 +71,11 @@ Code:
 <S0> <L1> PARAM_VAR: $$1
 <S0> <L1> FOUND VAR: $$1 = "Output test " & $TESTNUM & " of " & $TESTCOUNT & "*"
 <S0> <L1> ---END COMMAND---
-
+```
 
 Line (b) looks like this:
 
-Code:
+```
 <S0> <L3> ---START COMMAND---
 <S0> <L3> COMMAND: ECHO
 <S0> <L3> PARAM_CONST: "Output test "
@@ -84,16 +84,20 @@ Code:
 <S0> <L3> PARAM_VAR: $TESTCOUNT
 <S0> <L3> PARAM_CONST: "*"
 <S0> <L3> ---END COMMAND---
-
+```
 
 So to summarize, using (a) requires the twx program to execute the following internal commands:
 
+```
 MERGETEXT $TESTCOUNT "*" $$7
 MERGETEXT " of " $$7 $$5
 MERGETEXT $TEXTNUM $$5 $$3
 MERGETEXT "Output test " $$3 $$1
 ECHO $$1
+```
 
 While (b) results in the following command:
 
+```
 ECHO "Output test " $testnum " of " $testcount "*"
+```
