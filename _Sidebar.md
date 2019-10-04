@@ -12,6 +12,8 @@
 
 **[[Public Script Reference]]**
 
+**[[Visual Studio Code Extension]]**
+
 **[[Using Bots]]**
 
 **[[Mombot Reference]]**
