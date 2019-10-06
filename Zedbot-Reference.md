@@ -5,6 +5,7 @@
 + Advanced, fully featured [[MOVEMENT SYSTEM|Zedbot Movement System]].
 + Over 175 internal commands PLUS 19 commands previously limited to [[AUTHORIZED USERS|Zedbot Authorized Commands List]].
 + Tons of [[Unique Features]] and you can [[CONFIGURE and PERSONALISE]] your bot to the EXTREME!
++ Free and [Open Source](https://github.com/MicroBlaster/ZedBot)!
 
 **Command Reference**
 + [[Combat|Zedbot Combat Commands]]
