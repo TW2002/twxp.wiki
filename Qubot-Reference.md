@@ -6,7 +6,7 @@
 + Extensive [[Help System|Qubot Help System]] simular to the one in Zedbot.
 + Fully featured [[Navigation System|Qubot Navigation System]] with unlimited navpoints.
 + All of your [[Mombot Commands|Mombot Reference]] are available and enhanced. 
-+ Tons of unique features scripts all Free and [Open Source](https://github.com/MicroBlaster/Qubot)!
++ Tons of unique features and scripts all Free and [Open Source](https://github.com/MicroBlaster/Qubot)!
 
 **Command Reference**
 + [[Combat|Qubot Combat Commands]]
