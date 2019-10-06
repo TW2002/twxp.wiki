@@ -1,7 +1,4 @@
-*Quantum entanglement presents...*
-**Qubot** Feel the power...
-
-
+![image](https://user-images.githubusercontent.com/3355654/66265195-a7c1ed80-e7d7-11e9-873a-c3f4ee0ec0c6.png)
 
 **Features**
 + Deaf client mode is used to [[Enhance Displays|Qubot Enhanced Displays]] and reduce scrolling.
