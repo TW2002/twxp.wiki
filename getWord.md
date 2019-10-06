@@ -1,3 +1,4 @@
+```
 Purpose: Copies a specific word out of a line of text.
 
 Syntax: getWord {line} var {index} {default}
