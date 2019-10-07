@@ -5,6 +5,7 @@
 + [[Notification Icons]] - Now you can now change the Icon for each database.
 + [[Update Checker]] - Checks for updates to make sure you are running the latest version.
 + [[RLogin Support]] - Connect to a TWGS that is listening for RLogin connections.
++ [[Remote Connections]] - Connect to you home TWGS from a remote location or utilize a VPS.
 
 <!-- # Library Commands
 
