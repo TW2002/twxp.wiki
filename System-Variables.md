@@ -110,3 +110,6 @@ The following system variables were added in 2.06 for QuickStats information. Th
 +   CURRENTQUICKSTATS - Returns a formatted string for use by Bots.
 +   CURRENTANSIQUICKSTATS - Returns a formatted string for use by Bots.
 
+Additional system variables added in 2.06
+
++   ACTIVEBOT  - returns the script name of the currently active bot.
