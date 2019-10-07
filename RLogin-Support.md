@@ -8,3 +8,6 @@ but in some cases the sysop may also leave a port open that connects directly to
 
 Click the RLogin checkbox, and you can connect to the TWGS directly and bypass the BBS.
 
+![image](https://user-images.githubusercontent.com/3355654/66291197-d8bd2380-e8a6-11e9-8028-b3d2c50e0402.png)
+
+
