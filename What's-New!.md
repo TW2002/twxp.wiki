@@ -28,10 +28,10 @@ your grid, library commands are your answer.
 
 +  [[clearGlobals]] - Clears all global variables from memory.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
++  [[loadGlobal]] - Loads a variable from a global array.
 +  [[saveGlobal]] - Saves a variable to a global array.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
-+  [[loadGlobal]] - Loads a variable from a global array.
 
 New [[System Variables]] to hold [[QuickStats|getQuickStats]] data.
 
