@@ -4,6 +4,7 @@
 + [[Bot Loader]] - Load your favorite bot cleanly, killing support scripts used by other bots.
 + [[Notification Icons]] - Now you can now change the Icon for each database.
 + [[Update Checker]] - Checks for updates to make sure you are running the latest version.
++ [[RLogin Support]] - Connect to a TWGS that is listening for RLogin connections.
 
 <!-- # Library Commands
 
