@@ -1,6 +1,8 @@
-# Notification Icons
+# New Features
 
-Now you can now change the Icon for each database:
++ [[Bot Loaded]] - Quickly load your favorite bot eight off the notification icon menu.
++ [[Notification Icons]] - Now you can now change the Icon for each database.
++ [[Update Checker]] - Checkess for updates to make sure you are running the latest version.
 
 ![image](https://user-images.githubusercontent.com/3355654/64917121-92b2eb00-d752-11e9-8317-1d24663fb87d.png)
 
