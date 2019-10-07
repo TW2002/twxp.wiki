@@ -22,7 +22,7 @@ your grid, library commands are your answer.
 +  [[getPrompt|Not Implimented]] - Not Implimented Yet :(
 +  [[getStatus|Not Implimented]] - Not Implimented Yet :(
 +  [[getQuickStats]] - Updates stats from the '/' command.
-+  [[gridKill|Not Implimented]] - You wish :) --!>
++  [[gridKill|Not Implimented]] - You wish :)  -->
 
 # Commands Added in 2.06
 
