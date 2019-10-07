@@ -5,7 +5,7 @@
 + [[Notification Icons]] - Now you can now change the Icon for each database.
 + [[Update Checker]] - Checks for updates to make sure you are running the latest version.
 
-# Library Commands
+<<--# Library Commands
 
 Need an efficient way to do common tasks without all that mucking around in #include files?
 
@@ -22,11 +22,12 @@ your grid, library commands are your answer.
 +  [[getPrompt|Not Implimented]] - Not Implimented Yet :(
 +  [[getStatus|Not Implimented]] - Not Implimented Yet :(
 +  [[getQuickStats]] - Updates stats from the '/' command.
-+  [[gridKill|Not Implimented]] - You wish :)
++  [[gridKill|Not Implimented]] - You wish :) -->
 
 # Commands Added in 2.06
 
 +  [[clearGlobals]] - Clears all global variables from memory.
++  [[getQuickStats]] - Updates stats from the '/' command.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[loadGlobal]] - Loads a variable from a global array.
 +  [[saveGlobal]] - Saves a variable to a global array.
