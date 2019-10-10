@@ -9,13 +9,13 @@ Available letters for custom colors:<BR>
 LowerCase t-z,  UpperCase L-Z,<BR>
 Any Special Character (i.e. !@#$%^&*)<BR>
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
+| Color    |  ANSI  |  TWX    |  TW2002 |
+|---|---|---|---|
+|   |   |   |   |
 
 **Standard ANSI colors**
 
-|Color  |ANSI |TWX   |TW2002|
+|||||
 |:------|:---:|:----:|:----:|
 |Black  |^[30m|ANSI_0|~a|
 |Red    |^[31m|ANSI_4|~b|
