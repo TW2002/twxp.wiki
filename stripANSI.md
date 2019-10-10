@@ -2,8 +2,7 @@ Purpose: Removes ANSI characters from a variable.
 
 Syntax: stripANSI textVar ansiVar
 
-textVar : A variable that will hold the resulting string.
-
+textVar : A variable that will hold the resulting string. <BR>
 ansiVar : An ANSI variable that will be stripped of ANSI codes.
 
 Notes:
