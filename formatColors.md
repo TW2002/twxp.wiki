@@ -60,10 +60,10 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 |White  |^[47m|~p|
 
 **Additional ANSI colors and combinations used in TW2002 menus**
+
 | TW2002 | Color | ANSI | 
 |---|---|---|
 |~0|Reset  |^[0m|
-
 |~1|Cyan on Black|^[0m^[1;36m|
 |~2|Yellow on Black|^[0m^[1;33m|
 |~3|Magenta on Black|^[0m^[35m|
@@ -78,5 +78,5 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 |~s|Black on Red|^[0m^[30;41m|
 |~I|Blue on White|^[0;34;47m|
 |~J|Red on White|^[31;47m|
-|~K|Yellow on Blue|[1;33;44m|
+|~K|Yellow on Blue|^[1;33;44m|
 
