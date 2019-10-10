@@ -1,11 +1,11 @@
 # New Features
 
 + [[Quick Script Loader]] - Quickly load your favorite sccripts off the notification icon menu.
-+ [[Bot Loader]] - Load your favorite bot cleanly, killing support scripts used by other bots.
++ [[Bot Loader]] - Load your favorite bot, killing support scripts used by other bots.
 + [[Notification Icons]] - Now you can now change the Icon for each database.
 + [[Update Checker]] - Checks for updates to make sure you are running the latest version.
 + [[RLogin Support]] - Connect to a TWGS that is listening for RLogin connections.
-+ [[Remote Connections]] - Connect to you home TWGS from a remote location or utilize a VPS.
++ [[Remote Connections]] - Connect to proxy from multiple remote locations.
 
 <!-- # Library Commands
 
@@ -29,7 +29,7 @@ your grid, library commands are your answer.
 # Commands Added in 2.06
 
 +  [[clearGlobals]] - Clears all global variables from memory.
-+  [[formatColors]] - Sets user defined colors for [[formatString]], [[echo]], and [[getInputt]].
++  [[formatColors]] - Sets user defined colors for [[formatString]], [[echo]], and [[getInput]].
 +  [[formatString]] - Formats a string for output with arguments and color codes.
 +  [[getQuickStats]] - Updates stats from the '/' command.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
