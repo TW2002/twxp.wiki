@@ -16,9 +16,8 @@ formatColors "~!^[0m^[1;36m~@^[0m^[32m|"
 Define as many user colors as you like.
 You can even re-define existing colors.
 
-Available letters for custom colors:<BR>
-LowerCase t-z,  UpperCase L-Z,<BR>
-Any Special Character (i.e. !@#$%^&*)<BR>
+Available letters for custom colors: LowerCase t-z,  UpperCase L-Z,<BR>
+Any Special Character (i.e. @#$%^&*) with the exception of !<BR>
 
 **Standard ANSI colors**
 
@@ -63,6 +62,7 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 
 | TW2002 | Color | ANSI | 
 |---|---|---|
+|~!|Clear Screen|^[2J^[H|
 |~0|Reset  |^[0m|
 |~1|Cyan on Black|^[0m^[1;36m|
 |~2|Yellow on Black|^[0m^[1;33m|
