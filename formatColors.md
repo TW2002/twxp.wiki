@@ -11,7 +11,7 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 
 **Standard ANSI colors**
 
-| Color    |  ANSI  |  TWX    |  TW2002 |
+| Color | ANSI | TWX | TW2002 |
 |---|---|---|---|
 |Black  |^[30m|ANSI_0|~a|
 |Red    |^[31m|ANSI_4|~b|
@@ -24,7 +24,7 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 
 **Bright ANSI colors**
 
-|Color|ANSI|TWX|TW2002|
+| Color | ANSI | TWX | TW2002 |
 |---|---|---|---|---|
 |Black  |^[1;30m|ANSI_8|~A|
 |Red    |^[1;31m|ANSI_12|~B|
@@ -36,7 +36,7 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 |White  |^[1;37m|ANSI_15|~H|
 
 **background ANSI colors**
-|Color|ANSI|TW2002|
+| Color | ANSI | TW2002 |
 |---|---|---|
 |Black  |^[40m|~i|
 |Red    |^[41m|~j|
