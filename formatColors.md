@@ -1,4 +1,4 @@
-Purpose: Sets user defined colors for use with [[formatString]], [[echo]], and [[getText]].
+Purpose: Sets user defined colors for use with [[formatString]], [[echo]], and [[getInput]].
 
 Syntax: formatColors string
 
@@ -8,12 +8,12 @@ Notes: Standard White is sometimes referred to as Grey, and Bright Black is some
 
 Example:
 ```
-formatColors "~!^[0m^[1;36m~@^[0m^[32m|"
+formatColors "~@=^[0m^[1;36m ~#^[0m^[32m|"
 ```
-~! = Cyan on Black
-~@ = Green on Black
+~@ = Cyan on Black
+~# = Green on Black
 
-Define as many user colors as you like.
+Define as many user colors as you like separated by spaces.
 You can even re-define existing colors.
 
 Available letters for custom colors: LowerCase t-z,  UpperCase L-Z,<BR>
