@@ -48,7 +48,7 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 **background ANSI colors**
 
 | Color | ANSI | TW2002 |
-|---|---|---|---|
+|---|---|---|
 |Black  |^[40m|~i|
 |Red    |^[41m|~j|
 |Green  |^[42m|~k|
@@ -60,7 +60,7 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 
 **Additional ANSI colors and combinations used in TW2002 menus**
 | TW2002 | Color | ANSI | 
-|---|---|---|---|
+|---|---|---|
 |~0|Reset  |^[0m|
 |~1|Cyan on Black|^[0m^[1;36m|
 |~2|Yellow on Black|^[0m^[1;33m|
