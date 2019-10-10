@@ -4,7 +4,17 @@ Syntax: formatColors string
 
 string: A list of user define colors.
 
-Notes:
+Notes: Standard White is sometimes referred to as Grey, and Bright Black is sometimes referred to as Dark Grey.
+
+Example:
+```
+formatColors "~!^[0m^[1;36m~@^[0m^[32m|"
+```
+~! = Cyan on Black
+~@ = Green on Black
+
+Define as many user colors as you like.
+You can even re-define existing colors.
 Available letters for custom colors:<BR>
 LowerCase t-z,  UpperCase L-Z,<BR>
 Any Special Character (i.e. !@#$%^&*)<BR>
@@ -25,7 +35,7 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 **Bright ANSI colors**
 
 | Color | ANSI | TWX | TW2002 |
-|---|---|---|---|---|
+|---|---|---|---|
 |Black  |^[1;30m|ANSI_8|~A|
 |Red    |^[1;31m|ANSI_12|~B|
 |Green  |^[1;32m|ANSI_10|~C|
@@ -36,8 +46,9 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 |White  |^[1;37m|ANSI_15|~H|
 
 **background ANSI colors**
+
 | Color | ANSI | TW2002 |
-|---|---|---|
+|---|---|---|---|
 |Black  |^[40m|~i|
 |Red    |^[41m|~j|
 |Green  |^[42m|~k|
@@ -48,8 +59,8 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 |White  |^[47m|~p|
 
 **Additional ANSI colors and combinations used in TW2002 menus**
-|TW2002|Color|ANSI|
-|---|---|---|
+| TW2002 | Color | ANSI | 
+|---|---|---|---|
 |~0|Reset  |^[0m|
 |~1|Cyan on Black|^[0m^[1;36m|
 |~2|Yellow on Black|^[0m^[1;33m|
@@ -67,14 +78,3 @@ Any Special Character (i.e. !@#$%^&*)<BR>
 |~J|Red on White|^[31;47m|
 |~K|Yellow on Blue|[1;33;44m|
 
-Note: Standard White is sometimes referred to as Grey, and Bright Black is sometimes referred to as Dark Grey.
-
-Example:
-```
-formatColors "~!^[0m^[1;36m~@^[0m^[32m|"
-```
-~! = Cyan on Black
-~@ = Green on Black
-
-Define as many user colors as you like.
-You can even re-define existing colors.
