@@ -1,4 +1,4 @@
-Purpose: 
+Purpose: Formats a string for output with formatted arguments and color codes.
 
 Syntax: formatString string {values...}
 
