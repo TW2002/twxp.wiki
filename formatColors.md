@@ -5,17 +5,18 @@ Syntax: formatColors string
 string: A list of user define colors.
 
 Notes:
-Available letters for custom colors:
-LowerCase t-z,  UpperCase L-Z,
-Any Special Character (i.e. !@#$%^&*)
+Available letters for custom colors:<BR>
+LowerCase t-z,  UpperCase L-Z,<BR>
+Any Special Character (i.e. !@#$%^&*)<BR>
 
 |   |   |   |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 
 **Standard ANSI colors**
-|Color|ANSI|TWX|TW2002|
-|:---|:---:|:---:|:---:|
+
+|Color  |ANSI |TWX   |TW2002|
+|:------|:---:|:----:|:----:|
 |Black  |^[30m|ANSI_0|~a|
 |Red    |^[31m|ANSI_4|~b|
 |Green  |^[32m|ANSI_2|~c|
@@ -26,6 +27,7 @@ Any Special Character (i.e. !@#$%^&*)
 |White  |^[37m|ANSI_7|~h|
 
 **Bright ANSI colors**
+
 |Color|ANSI|TWX|TW2002|
 |---|---|---|---|---|
 |Black  |^[1;30m|ANSI_8|~A|
