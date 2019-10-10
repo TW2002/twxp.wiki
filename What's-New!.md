@@ -1,6 +1,6 @@
 # New Features
 
-+ [[Quick Script Loader]] - Quickly load your favorite sccripts off the notification icon menu.
++ [[Quick Script Loader]] - Quickly load your favorite sccripts off the menu.
 + [[Bot Loader]] - Load your favorite bot, killing support scripts used by other bots.
 + [[Notification Icons]] - Now you can now change the Icon for each database.
 + [[Update Checker]] - Checks for updates to make sure you are running the latest version.
