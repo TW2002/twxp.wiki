@@ -88,6 +88,6 @@ Shouldn't ANSI_1 be RED?
 
 ![image](https://user-images.githubusercontent.com/3355654/66669618-87ea5980-ec1d-11e9-9c7d-a43d325dd9dd.png)
 
-Maybe you have seen this image before?
-
-Xide mapped the IBM/CGA color codes to ANSI. Maybe he should have used CGA_1 = BLUE?
+Maybe you have seen this image before? <BR>
+Xide mapped the IBM/CGA color codes to ANSI. <BR>
+Maybe he should have used CGA_1 = BLUE? <BR>
