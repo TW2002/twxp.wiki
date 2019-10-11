@@ -90,4 +90,4 @@ Shouldn't ANSI_1 be RED?
 
 Maybe you have seen this image before?
 
-Xide mapped the IBM/CGA color codes to ANSI. Maybe he should have used CGA_1 = RED?
+Xide mapped the IBM/CGA color codes to ANSI. Maybe he should have used CGA_1 = BLUE?
