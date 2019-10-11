@@ -3,12 +3,6 @@ The system values can be accessed from anywhere in a script simply by using thei
 +   ALPHACENTAURI - Returns the sector in which the Class 0 - Alpha Centauri was last sighted.
 +   ANSI_0 - Returns the ANSI code for the colour black.
 +   ANSI_1 - Returns the ANSI code for the colour dark blue.
-+   ANSI_10 - Returns the ANSI code for the colour light green.
-+   ANSI_11 - Returns the ANSI code for the colour light cyan.
-+   ANSI_12 - Returns the ANSI code for the colour light red.
-+   ANSI_13 - Returns the ANSI code for the colour light purple.
-+   ANSI_14 - Returns the ANSI code for the colour light yellow.
-+   ANSI_15 - Returns the ANSI code for the colour white.
 +   ANSI_2 - Returns the ANSI code for the colour dark green.
 +   ANSI_3 - Returns the ANSI code for the colour dark cyan.
 +   ANSI_4 - Returns the ANSI code for the colour dark red.
@@ -17,6 +11,12 @@ The system values can be accessed from anywhere in a script simply by using thei
 +   ANSI_7 - Returns the ANSI code for the colour grey.
 +   ANSI_8- Returns the ANSI code for the colour dark grey.
 +   ANSI_9 - Returns the ANSI code for the colour light blue.
++   ANSI_10 - Returns the ANSI code for the colour light green.
++   ANSI_11 - Returns the ANSI code for the colour light cyan.
++   ANSI_12 - Returns the ANSI code for the colour light red.
++   ANSI_13 - Returns the ANSI code for the colour light purple.
++   ANSI_14 - Returns the ANSI code for the colour light yellow.
++   ANSI_15 - Returns the ANSI code for the colour white.
 +   CONNECTED - Returns TRUE (1) if TWX Proxy is connected to the remote server.
 +   CURRENTANSILINE - Returns the current line that is processing, complete with ANSI codes.
 +   CURRENTLINE - Returns the current line that is processing, without ANSI codes.
