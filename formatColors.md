@@ -80,3 +80,14 @@ Any Special Character (i.e. @#$%^&*) with the exception of !<BR>
 |~J|Red on White|^[31;47m|
 |~K|Yellow on Blue|^[1;33;44m|
 
+**Trivia**
+
+Why are Xide's color codes in the wrong order?
+
+Shouldn't ANSI_1 be RED?
+
+![image](https://user-images.githubusercontent.com/3355654/66669618-87ea5980-ec1d-11e9-9c7d-a43d325dd9dd.png)
+
+Maybe you have seen this image before?
+
+Xide mapped the IBM/CGA color codes to ANSI. Maybe he should have used CGA_1 = RED?
