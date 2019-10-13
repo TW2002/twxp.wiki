@@ -1,18 +1,16 @@
 
 
-Purpose: Sets the deaf status on all clients.
+Purpose: Sorts a two dimensional array by selected column.
 
-Syntax: setDeafClients var
+Syntax: sortArray [$array] [$column] {$order}
 
-var: An optional variable that will wake clients if set to FALSE. By default the command will deafen all clients.
+$array: The array to be sorted.
+$column: Column to sort the array.
+$order: Optional parameter for sort direction A for Ascending or D for Descending. Default is Ascending.
 
 Notes:
 
 Example:
-
-setDeafClients
-  echo "Processing CIM Ports..."
-  send "^r"
-  waitfor ":"
-setDeafClients FALSE
-
+```Delphi
+sortArray $Ships 2 A
+```
