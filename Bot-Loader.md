@@ -5,14 +5,14 @@ Load your favorite bot, or switch bots using the new bot loader.
 Bot loader kills **ALL** scripts before loading your bot, including system scripts to make sure no conflicting daemons or support files are running. You can easily load or switch bots with a single click.
 
 Bots are defined in twxp.cfg:
-'''
+```
 [Bot:Mom]
 Name=Mind Over Matter Bot
 Script=Mombot\mombot.cts
 [Bot:Zed]
 Name=Zed Bot Unleashed
 Script=z-authorise.cts,z-bot.cts
-'''
+```
 
 If you have another bot, you can easly add it to the file:
 ```
