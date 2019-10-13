@@ -1,0 +1,20 @@
+Now you can check for updates.
+
+Just select "Check for Updates" under the "Help" option on the notification pop-up menu.
+![image](https://user-images.githubusercontent.com/3355654/66712254-6e512b00-ed5f-11e9-94e6-48c34bfc1872.png)
+
+If you are running the latest version, you will get the following message:
+![image](https://user-images.githubusercontent.com/3355654/66712249-5f6a7880-ed5f-11e9-8c58-920ccccbc5f2.png)
+
+If there is an update available, you will be asked if you would like to download it.
+![image](https://user-images.githubusercontent.com/3355654/66712341-fb48b400-ed60-11e9-8ad2-b37bd5627d46.png)
+
+Click Yes, and you will be taken to the download page.
+
+You can also jump to the download page by selecting "Update Now!"
+![image](https://user-images.githubusercontent.com/3355654/66712356-23d0ae00-ed61-11e9-87c2-f7caf90f09a4.png)
+
+TWX Proxy will also check for updates daily, but you won't get a pop-up. You client application will receive a broadcast message stating that there is an update avaialbe, and new clients connecting will receive the same message.
+
+
+TWX proxy will also check daily to make sure you are running the latest version.
