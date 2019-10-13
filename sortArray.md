@@ -9,7 +9,7 @@ $column: Column to sort the array.<BR>
 $order: Sort direction  - A for Ascending or D for Descending. <BR>
 $filename: Optional filename to load the array from.
 
-Notes: This command can be user to sort an array in memory, or it can load an array from a file like [[readToArray]]. 
+Notes: This command can be used to sort an array in memory, or it can load an array from a file like [[readToArray]]. 
  
 The array will be created, sorted and populated in one step. Any existing array with the same name will first be overwritten. Also, a variable with the same name as the array will be created, and its integer value will be the the element count of the array.
 
