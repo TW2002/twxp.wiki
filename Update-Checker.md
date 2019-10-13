@@ -14,7 +14,7 @@ Click Yes, and you will be taken to the download page.
 You can also jump to the download page by selecting "Update Now!"
 ![image](https://user-images.githubusercontent.com/3355654/66712356-23d0ae00-ed61-11e9-87c2-f7caf90f09a4.png)
 
-TWX Proxy will also check for updates daily, but you won't get a pop-up. You client application will receive a broadcast message stating that there is an update available, and new clients connecting will receive the same message.
+TWX Proxy will also check for updates daily, but you won't get a pop-up. Your client application will receive a broadcast message stating that there is an update available, and new clients connecting will receive the same message.
 
 
 TWX proxy will also check daily to make sure you are running the latest version.
