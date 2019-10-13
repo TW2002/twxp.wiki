@@ -36,6 +36,7 @@ your grid, library commands are your answer.
 +  [[loadGlobal]] - Loads a variable from a global array.
 +  [[saveGlobal]] - Saves a variable to a global array.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
++  [[sortArray]] - Sorts a two dimensional array by selected column.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
 
