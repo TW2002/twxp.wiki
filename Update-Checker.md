@@ -7,7 +7,8 @@ If you are running the latest version, you will get the following message:
 ![image](https://user-images.githubusercontent.com/3355654/66712249-5f6a7880-ed5f-11e9-8c58-920ccccbc5f2.png)
 
 If there is an update available, you will be asked if you would like to download it.
-![image](https://user-images.githubusercontent.com/3355654/66712341-fb48b400-ed60-11e9-8ad2-b37bd5627d46.png)
+![image](https://user-images.githubusercontent.com/3355654/66712412-ddc81a00-ed61-11e9-99bc-077679654f6e.png)
+
 
 Click Yes, and you will be taken to the download page.
 
