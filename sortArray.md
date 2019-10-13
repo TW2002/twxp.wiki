@@ -20,7 +20,7 @@ sortArray $Ships 2 A
 
 # Read a text file into a sorted array
 sortArray $Ships 2 A ships.txt
-# A variable $ShipArray also exists, and is equal to the element count
+
 echo "*Ships read:" $ShipArray 
 setVar $i 1
 while ($i <= $ShipArray)
