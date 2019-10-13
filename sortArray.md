@@ -14,7 +14,7 @@ Notes: This command can be used to sort an array in memory, or it can load an ar
 The array will be created, sorted and populated in one step. Any existing array with the same name will first be overwritten. Also, a variable with the same name as the array will be created, and its integer value will be the the element count of the array.
 
 Example:
-```Delphi
+```
 #Sort an array in memory
 sortArray $Ships 2 A
 
