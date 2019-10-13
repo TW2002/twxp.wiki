@@ -4,7 +4,8 @@ Just select "Check for Updates" under the "Help" option on the notification pop-
 ![image](https://user-images.githubusercontent.com/3355654/66712254-6e512b00-ed5f-11e9-94e6-48c34bfc1872.png)
 
 If you are running the latest version, you will get the following message:
-![image](https://user-images.githubusercontent.com/3355654/66712249-5f6a7880-ed5f-11e9-8c58-920ccccbc5f2.png)
+![image](https://user-images.githubusercontent.com/3355654/66712433-313a6800-ed62-11e9-83f4-37ad616001e6.png)
+
 
 If there is an update available, you will be asked if you would like to download it.
 ![image](https://user-images.githubusercontent.com/3355654/66712412-ddc81a00-ed61-11e9-99bc-077679654f6e.png)
