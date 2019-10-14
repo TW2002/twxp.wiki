@@ -29,8 +29,7 @@ your grid, library commands are your answer.
 # Commands Added in 2.06
 
 +  [[clearGlobals]] - Clears all global variables from memory.
-+  [[formatColors]] - Sets user defined colors for [[formatString]], [[echo]], and [[getInput]].
-+  [[formatString]] - Formats a string for output with arguments and color codes.
++  [[ansiColors]] - Sets user defined colors for [[echo]], and [[getInput]].
 +  [[getQuickStats]] - Updates stats from the '/' command.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[loadGlobal]] - Loads a variable from a global array.
