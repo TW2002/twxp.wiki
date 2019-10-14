@@ -8,7 +8,7 @@ Notes: Standard White is sometimes referred to as Grey, and Bright Black is some
 
 Example:
 ```
-ansiColors "~@=^[0m^[1;36m ~#^[0m^[32m|"
+ansiColors "~@=^[0m^[1;36m ~#=^[0m^[32m|"
 ```
 ~@ = Cyan on Black
 ~# = Green on Black
