@@ -4,9 +4,6 @@ Welcome to the TWX Proxy script reference. This document is designed specially f
 
 # Contents
 
-**[[Development|Integrated Development Envireonemt (IDE)]]** - Integrated Development Envireonemt (IDE) and key concepts.<BR>
-**[[Flow Control]]** - Keywords that are used to alter the flow of the program.<BR>
-**[[Operators]]** - Assignment, Mathematical, and logical operators.<BR>
-
-**[[Library Commands]]** - A common scripting library for use by multiple helpers. **COMING SOON**<BR>
-**[[Commands index]]** - An alphabetical list of script commands.<BR>
+**[[Commands Reference]]** - An alphabetical list of script commands.<BR>
+System Vars
+???
