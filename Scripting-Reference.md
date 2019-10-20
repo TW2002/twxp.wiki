@@ -4,6 +4,5 @@ Welcome to the TWX Proxy script reference. This document is designed specially f
 
 # Contents
 
-**[[Commands Reference]]** - An alphabetical list of script commands.<BR>
-System Vars
-???
+**[[Script Commands]]** - An alphabetical list of script commands.<BR>
+**[[System Variables]]** - system values can be accessed from anywhere in a script.<BR>
