@@ -2,7 +2,7 @@ Now you can quickly load any script right off then notification icon menu.
 
 ![image](https://user-images.githubusercontent.com/3355654/66711510-0399f280-ed53-11e9-9218-6e9f6f440d09.png)
 
-The quick loader will display all scripts in real subfolders, and "virtual" subfolders. The "virtual" folders are defined in twxp.cfg:
+The quick loader will display all scripts in real sub-folders, and "virtual" sub-folders. The "virtual" folders are defined in twxp.cfg:
 ```
 [QuickLoad]
 1_=Xide Pack1
