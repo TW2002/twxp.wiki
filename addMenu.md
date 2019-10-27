@@ -28,7 +28,7 @@ Every menu can have a near limitless number of options, and every option can lin
 Menus can be activated using the 'OpenMenu' command after they have been created.
 
 Example:
-
+```
 addMenu "" "BuyDown" "BuyDown Settings" "." "" "Main" FALSE
 addMenu "BuyDown" "GO" "GO!" "G" :Menu_Go "" TRUE
 addMenu "BuyDown" "Product" "Product" "P" :Menu_Product "" FALSE
