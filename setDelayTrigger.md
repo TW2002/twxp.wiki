@@ -13,7 +13,7 @@ The delay trigger will automatically jump to a label within the script and begin
 Note that no triggers will activate unless the script has been paused with a "pause", "waitFor" or "waitOn" command.
 
 **Example:**
-'''
+```
 :wait
 send "#"
 setDelayTrigger delay :wait 60000
