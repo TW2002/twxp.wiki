@@ -12,16 +12,15 @@ The event trigger will automatically jump to a label within the script and start
 
 Currently, TWX Proxy supports the following program events and their parameters:
 
-SCRIPT LOADED : Activates when a script is loaded. Its parameter is the name of the script loaded.<BR>
-SCRIPT STOPPED : Activates when a script is terminated. Its parameter is the name of the script terminated.<BR>
-CONNECTION ACCEPTED : Activates when TWX Proxy connects to the remote server (no parameters).<BR>
-CONNECTION LOST : Activates when TWX Proxy disconnects from the remote server (no parameters).<BR>
-CLIENT CONNECTED : Activates when a telnet client connects to TWX Proxy (no parameters).<BR>
-CLIENT DISCONNECTED : Activates when a telnet client disconnects from TWX Proxy (no parameters).<BR>
-TIME HIT : Activates when the click hits a certain time. Its parameter is the specified time in system format.<BR>
+SCRIPT LOADED : Activates when a script is loaded. Parameter = Script Name.<BR>
+SCRIPT STOPPED : Activates when a script is terminated. Parameter = Script Name.<BR>
+CONNECTION ACCEPTED : Server connection accepted. (no parameters).<BR>
+CONNECTION LOST : Server connection lost. (no parameters).<BR>
+CLIENT CONNECTED : Telnet client connected. (no parameters).<BR>
+CLIENT DISCONNECTED : Telnet client disconnected. (no parameters).<BR>
+TIME HIT : Activates when specified time is hit. Parameter = specified time.<BR>
 
-
-Note that no triggers will activate unless the script has been paused with a "pause", "waitFor" or "waitOn" command.
+Note that no triggers will activate unless the script has been paused with a "pause", "sleep", "waitFor" or "waitOn" command.
 
 **Example:**
 ```
