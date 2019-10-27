@@ -1,18 +1,13 @@
-Purpose: Creates a trigger that will activate on a certain program event.
+**Purpose:** Creates a trigger that will activate on a certain program event.
 
 Syntax: setEventTrigger {name} {label} {event} [{parameter}]
 
-{name}: The name of the trigger to create. This name is used for later references to the trigger.
+{name}: The name of the trigger to create. This name is used for later references to the trigger.<BR>
+{label}: A label within the script to jump to when the trigger is activated.<BR>
+{event}: The name of the program event to attach the trigger to (see below).<BR>
+[{parameter}]: Some (but not all) program events require parameters. These are specified here.<BR>
 
-{label}: A label within the script to jump to when the trigger is activated.
-
-{event}: The name of the program event to attach the trigger to (see below).
-
-[{parameter}]: Some (but not all) program events require parameters. These are specified here.
-
-
-
-Notes: Triggers mark the way in which TWX Scripts interact with their environment (Trade Wars).
+**Notes:** Triggers mark the way in which TWX Scripts interact with their environment (Trade Wars).
 
 The event trigger will automatically jump to a label within the script and start executing as soon as a program event occurs matching its specification.
 
@@ -35,4 +30,14 @@ TIME HIT : Activates when the click hits a certain time. Its parameter is the sp
 
 Note that no triggers will activate unless the script has been paused with a "pause", "waitFor" or "waitOn" command.
 
-Example:
+**Example:**
+```
+:DisConnect
+connect
+
+killAllTriggers
+setEventTrigger    T1 :DisConnect "CONNECTION LOST"
+setDelayTrigger    T2 :Timeout wait 60000
+setTextTrigger     T5 :Done   "Command [TL="
+pause
+
