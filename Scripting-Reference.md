@@ -6,3 +6,4 @@ Welcome to the TWX Proxy script reference. This document is designed specially f
 
 **[[Script Commands]]** - An alphabetical list of script commands.<BR>
 **[[System Variables]]** - system values can be accessed from anywhere in a script.<BR>
+**[[Script Macros]]** - Mostly used for flow control, but could actually do much more.<BR>
