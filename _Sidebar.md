@@ -12,7 +12,7 @@
 
 **[[Public Script Reference]]**
 
-**[[VSt Code Extension]]**
+**[[VS Code Extension]]**
 
 **[[Using Bots]]**
 
