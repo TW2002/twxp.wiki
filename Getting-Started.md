@@ -5,10 +5,10 @@ would.  Infact if you didn't refer to this file or had someone
 to help you I could almost guarantee you'd be very frustrated
 and confused.
 
-Step 1:  Install TWX Proxy.  If your reading this you've obviously
+Step 1:  [[Install TWX Proxy]].  If your reading this you've obviously
 done that, so we can skip this step.
 
-Step 2:  Load up your favourite terminal or telnet program.  You
+Step 2:  Load up your favorite [[terminal|Install Telnet Program]] or [[telnet program|Install Telnet Program]].  You
 will need this program to be able to view the text which is processed
 in the program.  I usually use TeraTerm, which is fast enough and 
 suits my needs.  Just about any telnet compatible program should 
@@ -17,12 +17,12 @@ should try using a different one.  Although I can't give any first
 hand information, I have friends who have tried TWAR with it and 
 found it to work as usual.
 
-Step 3:  Load up TWX Proxy.  If you've never done this before, you'll
+Step 3:  [[Load up TWX Proxy|Create a database]].  If you've never done this before, you'll
 get a message dialog advising you to refer to this file.  You'll also
 get another dialog informing you that you won't be able to connect
 to any game servers before you create a database.
 
-Step 4:  Create a database.  Before you can use TWX Proxy, you'll need
+Step 4:  [[Create a database]].  Before you can use TWX Proxy, you'll need
 to make yourself a defined game and sector database.  If you havn't
 loaded the program before (see above) you should already have a dialog
 infront of you with the 'Add' button selected.  If you don't have this
@@ -36,7 +36,7 @@ any of the login script info just yet, that will become more clear
 later when you are familiar with how the program handles its scripts.  
 Click 'OK' down the bottom of the setup dialog to exit it.
 
-Step 5:  Connect to TWX Proxy.  For those of you who aren't familiar
+Step 5:  [[Connect to TWX Proxy]].  For those of you who aren't familiar
 with the term, Proxy means a 'relay' program which acts as a go-between
 between a client and server (in this case, a telnet program and our
 game server).  This means before we can work with TWX Proxy properly,
@@ -48,7 +48,7 @@ Using your telnet program connect to this 'fake' server.  You should
 see a whole lot of text explaining the TWX Proxy version and a few
 other details.
 
-Step 6:  Connect to a server.  Now we've got our telnet program loaded
+Step 6:  [[Connect to a server]].  Now we've got our telnet program loaded
 and connected to TWX Proxy, we've got our database all built up and
 ready to go.  We now connect to a game server.  One way of doing this
 is by right clicking the TWX icon and clicking 'Connect'.  If you've
