@@ -17,7 +17,7 @@ Fill out the new database form:
 
 **WARNING** You can not change the number of sectors after the database is created, so make sure this is correct!
 
-**Use Login Script** - Check this if you are using a login script. Do not check this if you are using Mombot.<BR>
+**Use Login Script** - Check this if you are using a login script. Do not check this for Mombot.<BR>
 **Script** - the name of the login script.<BR>
 **Login Name** - the login name used to login to TWGS.<BR>
 **Password** - The player name used to login to the TWGS game.<BR>
