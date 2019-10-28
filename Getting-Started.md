@@ -19,7 +19,7 @@ should try using a different one.  Although I can't give any first
 hand information, I have friends who have tried TWAR with it and 
 found it to work as usual.
 
-NOTE: Since the Anniversary edition, **Swath** is the only helper that has been updated for TWGS 2.xx, or you can just use **Putty**.
+NOTE: Since the Anniversary edition, [Swath](http://swath.net/) is the only helper that has been updated for TWGS 2.xx, or you can just use [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
 
 Step 3:  [[Load up TWX Proxy|Create a database]].  If you've never done this before, you'll
 get a message dialog advising you to refer to this file.  You'll also
