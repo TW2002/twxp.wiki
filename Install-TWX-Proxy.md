@@ -28,9 +28,10 @@ Accept the license agreement and Click **Next**
 
 ![image](https://user-images.githubusercontent.com/3355654/67644444-6eb8fc80-f8ef-11e9-8c16-ead693f9d706.png)
 
-Everything except Legacy Mombot is installed by default. You can pick and choose what features you want to install.
+Everything except Legacy Mombot is installed by default. <BR>
+You can pick and choose what features you want to install.
 
-Click **Browse** if you want to change the install directory.
+Click **Browse** if you want to change the install directory.<BR>
 Otherwise Click **Next** to install into the default location.
 
 ![image](https://user-images.githubusercontent.com/3355654/67644850-f6ecd100-f8f2-11e9-9e6d-16d06fe6f45f.png)
