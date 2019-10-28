@@ -36,7 +36,9 @@ Otherwise Click **Next** to install into the default location.
 
 ![image](https://user-images.githubusercontent.com/3355654/67644850-f6ecd100-f8f2-11e9-9e6d-16d06fe6f45f.png)
 
-Since long file names were not commonly used when TWX Proxy was written, I would stick with 8 character directory names, no spaces, and no more than two or 3 directories deep (i.e. "c:\TW2002\TWX26"). Do not install to your "Desktop" or "Program Files (x86)" folder as this could cause file path problems.
+Since long file names were not commonly used when TWX Proxy was written, I would stick with directory names 8 characters or less, no spaces, and no more than two or 3 directories deep (i.e. "c:\TW2002\TWX26"). 
+
+Do not install to your "Desktop" or "Program Files (x86)" folder as this could cause file path problems.
 
 Click **OK**
 Click **Next**
