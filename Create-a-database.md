@@ -4,7 +4,7 @@ When you fire up TWX Proxy for the firs time you will see the following message,
 
 Simply click **OK** to proceed.
 
-![image](https://user-images.githubusercontent.com/3355654/67650084-84d3b680-f909-11e9-8947-f69ca15b65a1.png)
+![image](https://user-images.githubusercontent.com/3355654/67650675-ea28a700-f90b-11e9-9c2a-6aa4fff349f4.png)
 
 Fill out the new database form:
 
@@ -17,7 +17,7 @@ Sectors - The number of sectors in the universe.
 
 **WARNING** You can not change the number of sectors after the database is created, so make sure this is correct!
 
-User Login Script - Check this if you are using a login scritp. Do not check this if you are using Mombot.
+User Login Script - Check this if you are using a login script. Do not check this if you are using Mombot.
 Script - the name of the login script.
 Login Name - the login name used to login to TWGS.
 Password - The player name used to login to the TWGS game.
