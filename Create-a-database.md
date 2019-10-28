@@ -1,4 +1,4 @@
-When you fire up TWX Proxy for the firs time you will see the following message, 
+When you fire up TWX Proxy for the first time you will see the following message, 
 
 ![image](https://user-images.githubusercontent.com/3355654/67649923-f0695400-f908-11e9-837d-b1e4d88fc932.png)
 
