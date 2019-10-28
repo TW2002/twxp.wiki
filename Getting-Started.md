@@ -8,7 +8,7 @@ and confused.
 Step 1:  [[Install TWX Proxy]].  If your reading this you've obviously
 done that, so we can skip this step.
 
-If you are running Windows Vista, 7 8 or 10 you eill probably need to set your [[Folder Permissions]].
+If you are running Windows Vista, 7 8 or 10 you will probably need to set your [[Folder Permissions]].
 
 Step 2:  Load up your favorite [[terminal|Install Telnet Program]] or [[telnet program|Install Telnet Program]].  You
 will need this program to be able to view the text which is processed
