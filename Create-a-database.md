@@ -26,3 +26,6 @@ Fill out the new database form:
 
 Note: click on the icon to select a different image for each game.
 
+After completing the form, click *OK* on the database form, and then *OK* on the main form to save the database.
+
+
