@@ -4,7 +4,7 @@ When you fire up TWX Proxy for the firs time you will see the following message,
 
 Simply click **OK** to proceed.
 
-![image](https://user-images.githubusercontent.com/3355654/67650675-ea28a700-f90b-11e9-9c2a-6aa4fff349f4.png)
+![image](https://user-images.githubusercontent.com/3355654/67650720-2cea7f00-f90c-11e9-8b8d-b27615482302.png)
 
 Fill out the new database form:
 
