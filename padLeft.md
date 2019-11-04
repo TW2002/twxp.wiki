@@ -1,6 +1,6 @@
-Purpose:  Pads a string that left-aligns the characters by padding them with spaces on the right, for a specified total length.
+Purpose:  Pads a string that right-aligns the characters by padding them with spaces on the left, for a specified total length.
 
-Syntax: padRight var
+Syntax: padLeft var
 
 var: A variable containing the text to be padded.
 
