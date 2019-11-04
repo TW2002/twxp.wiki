@@ -24,12 +24,13 @@ Note that no triggers will activate unless the script has been paused with a "pa
 
 **Example:**
 ```
-:DisConnect
+:Disc
 connect
 
 killAllTriggers
-setEventTrigger    T1 :DisConnect "CONNECTION LOST"
-setDelayTrigger    T2 :Timeout wait 60000
-setTextTrigger     T5 :Done   "Command [TL="
+setDelayTrigger    T1 :Timeout wait 60000
+setEventTrigger    T2 :tick "TIME HIT" "10:30:00 PM"
+setEventTrigger    T3 :Disc "CONNECTION LOST"
+setTextTrigger     T4 :Done   "Command [TL="
 pause
 
