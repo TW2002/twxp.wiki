@@ -11,7 +11,7 @@ Notes: This command works the same way as a "goto" command, although it has the 
 It is good practice to always make sure that you match every "gosub" with a "return". Otherwise, you could get a large build-up of subroutine calls that will eventually cause a stack overflow.
 
 Example:
-
+```
 # gosub/return demo:
 
 echo "This is a gosub/return demo.  I'm going to branch to a subroutine."
