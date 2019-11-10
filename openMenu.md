@@ -14,7 +14,7 @@ Notes: This command will activate (or open) a script or TWX Terminal Menu option
 Menus can be created with the 'addMenu' command, and closed using the 'closeMenu' command.
 
 Example:
-
+```
 openMenu TWX_LISTACTIVE FALSE
 
 addMenu "" "BuyDown" "BuyDown Settings" "." "" "Main" FALSE
