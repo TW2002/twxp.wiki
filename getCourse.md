@@ -28,7 +28,7 @@ $course[3] = 10
 If the warp course could not be calculated, 'varspec' will be set to -1.
 
 Example:
-
+```
 # plot and display a warp course
 
 getInput $fromSector "Enter a sector to plot from"
