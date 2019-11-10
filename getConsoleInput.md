@@ -13,7 +13,7 @@ Notes: This command will pause the script until text is received from one of the
 Execution of the script will be paused while this command is active. Closing of the menu created by the command will terminate the script.
 
 Example:
-
+```
 # Get a product type using a menu
 
 :GetProduct
@@ -27,3 +27,4 @@ if ($Product <> 1) and ($Product <> 2) and ($Product <> 3)
   goto :GetProduct
 end
 
+```
