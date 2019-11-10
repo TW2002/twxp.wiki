@@ -13,7 +13,7 @@ Notes: "storageVar" will be set to TRUE (1) if "value" is a number, otherwise it
 It is often good practice to test values entered by the user if you expect them to be numeric.
 
 Example:
-
+```
 :PlanetsPerSector
 getInput $value "Enter number of planets per sector"
 isNumber $test $value
