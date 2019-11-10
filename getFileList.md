@@ -5,7 +5,7 @@ Syntax: getFileList {array} {Mask}
 Notes: This command allows a script to inventory the TWX folder or a subfolder for filenames that match the Mask's search criteria, using ? and * wildcards as needed. A variable matching the array name will be created with the number of files found.
 
 Example:
-
+```
 # Search the logs to find any Starports that have been initiated.
 getFileList $logs "logs\*" & GAMENAME & ".log"
 # if 20 files where found, the variable '$logs' now equals 20.
