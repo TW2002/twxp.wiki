@@ -17,7 +17,7 @@ Another way to perform division is like this:
 setVar $value ($value / 50)
 
 Example:
-
+```
 # calculate exactly how many trips we're making
 # and how much we're carrying on our last trip
 
@@ -32,3 +32,4 @@ if ($lastTrip = 0)
 else
   add $trips 1
 end
+```
