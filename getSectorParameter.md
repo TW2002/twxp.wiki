@@ -17,7 +17,7 @@ If the value is not found, nothing ("") is returned.
 For more information, refer to the SetSectorParameter command.
 
 Example:
-
+```
 # show all sectors that have been marked as enemy territory
 
 setVar $i 1
