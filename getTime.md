@@ -11,7 +11,7 @@ var: A variable to hold the formatted time or date.
 Notes: This is an extemely powerful date/time formatting command.
 
 Some components of the 'format' command are:
-
+```
 "d" : Displays the day of the month without a leading zero.
 "dd" : Displays the day of the month with a leading zero.
 "m": Displays the month without a leading zero.
