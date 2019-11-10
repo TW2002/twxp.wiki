@@ -11,7 +11,7 @@ var: The variable to hold the result of the file check. This variable will be se
 Notes: This command is useful for finding out if a file exists before attempting to read from it.
 
 Example:
-
+```
 # load bust list
 if ($BustFile <> "")
   fileExists $exists $BustFile
@@ -27,3 +27,4 @@ if ($BustFile <> "")
     end
   end
 end
+```
