@@ -1,4 +1,4 @@
-**Looking for and Integrated Development Environment(IDE)?**
+**Looking for an Integrated Development Environment(IDE)?**
 
 I have written a vs code extension that might just fit the bill. This free and open source project is available on GitHub [https://github.com/TW2002/tscript](https://github.com/TW2002/tscript)!
 
