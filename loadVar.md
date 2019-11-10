@@ -11,7 +11,7 @@ Notes: This command will load a variable from the .cfg file stored in parallel w
 If the variable is not saved, "var" will be set to "0".
 
 Example:
-
+```
 # get defaults
 loadVar $EvilSaved
 
