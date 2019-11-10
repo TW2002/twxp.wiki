@@ -9,7 +9,7 @@ Syntax: goto {label}
 Notes: This command will immediately jump execution of the script to a label anywhere within the script or its included routines.
 
 Example:
-
+```
 # Goto example:
 
 echo "About to jump to another part of my script"
