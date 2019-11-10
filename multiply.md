@@ -13,7 +13,7 @@ Notes: This command is used internally by the compiler to perform multiplication
 Another way to perform multiplication is like this:
 
 setVar $value ($value * 50)
-
+```
 Example:
 
 # calculate exactly how many trips we're making
