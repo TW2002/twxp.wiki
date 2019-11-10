@@ -11,7 +11,7 @@ Notes: This command can be used to terminate any sort of script trigger (TextTri
 If the specified trigger doesn't exist, the script ignores the command and continues as normal.
 
 Example:
-
+```
 # see if we have a planet scanner
 setVar $scanner 0
 send "i"
