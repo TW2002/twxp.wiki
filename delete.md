@@ -9,9 +9,9 @@ Syntax: delete {filename}
 Notes: This command will immediately delete the specified file. If the file does not exist, no error will be given.
 
 Example:
-
-# write dead-end list to a file
 ```
+# write dead-end list to a file
+
 clientMessage "Querying..."
 delete deadends.txt
 setVar $i 1
