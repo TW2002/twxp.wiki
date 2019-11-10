@@ -9,7 +9,7 @@ Syntax: getAllCourses {array} {sector}
 Notes: This is a useful command if you need multiple plots or distances from the same start sector. This command works comparably to getCourse. Be aware, the plots that are returned take into account any Avoids which may have been added to the internal Avoid list by the setAvoid command.
 
 If you used this command with StarDock specified as the start sector, the first few array elements would be as follows:
-
+```
 $array[1] = the distance from SD to sector 1
 $array[1][1] = the start sector (StarDock in this example)
 $array[1][2] = the first hop in the course from StarDock to sector1
@@ -37,3 +37,4 @@ while ($a <= SECTORS)
 	end
 	add $a 1
 end
+```
