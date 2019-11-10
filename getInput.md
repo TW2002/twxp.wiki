@@ -13,7 +13,7 @@ Notes: This command is similar to getConsoleInput, although it automatically dis
 Execution of the script will be paused while this command is active. Closing of the menu created by the command will terminate the script.
 
 Example:
-
+```
 # input parameters
 getInput $sectorNumber2 "Enter other sector to SSM from"
 getInput $holds "Enter max holds to steal"
