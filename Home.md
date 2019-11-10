@@ -5,3 +5,13 @@
 Originally written by Remco Mulder, [TWXProxy](https://github.com/MicroBlaster/TWXProxy) has been passed on to various developers over the years. Because it is written in an obsolete version of Pascal, it can only be compiled using Turbo Delphi 2006 Explorer which is no longer available. 
 
 Special thanks to *Steven Ruzicka (aka Mind Dagger)* for helping me get setup, I am now able to compile TWX Proxy
+
+## Mega Installer
+
+[http://microblaster.net/files/twxp/twxproxy26.msi](http://microblaster.net/files/twxp/twxproxy26.msi)
+
+ - TWX Proxy 2.06.04d - With new Quick Script Loader!
+ - Over 350+ public scripts just to get you started.
+ - Mombot 3.58p - An ALL new public mombot!
+ - Mombot 3.1045 - For those that don't like change!
+ - Zedbot 2.19+ Unleashed - With previously unreleased scripts.
