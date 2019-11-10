@@ -17,10 +17,11 @@ Notes: This command will copy a value out of a larger value. This is a very usef
 Example:
 
 # get the name of a planet being landed on
-
+```
 getWord CURRENTLINE $ID 2
 stripText $ID "#"
 getWord CURRENTLINE $Sector 5
 stripText $Sector ":"
 getWordPos CURRENTLINE $Pos ": "
+```
 cutText CURRENTLINE $Name ($Pos + 2) 999
