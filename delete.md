@@ -11,7 +11,7 @@ Notes: This command will immediately delete the specified file. If the file does
 Example:
 
 # write dead-end list to a file
-
+```
 clientMessage "Querying..."
 delete deadends.txt
 setVar $i 1
@@ -25,3 +25,4 @@ if ($i > SECTORS)
 end
 add $i 1
 goto :next
+```
