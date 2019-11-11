@@ -11,7 +11,7 @@ var: A variable containing a text value to have certain characters or sub-string
 Notes: This command will remove ALL text matching "value" from the specified variable. This is a useful way to filter out unnecessary characters if you are trying to extract data from text received from the remove server.
 
 Example:
-
+```
 # stripText example:
 
 setVar $value "This is my value"
