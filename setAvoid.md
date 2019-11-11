@@ -5,7 +5,7 @@ Syntax: setAvoid {sector}
 Notes: TWX's internal Avoid list is used by getCourse, getDistance, getNearestWarps, and getAllCourses. These Avoids are completely independant of the games Avoids.
 
 Example:
-
+```
 # One way of showing the backdoor to Stardock
 setVar $a 1
 while ($a <= SECTOR.WARPCOUNT[STARDOCK])
