@@ -13,7 +13,7 @@ storageVar: The variable to store the line in.
 Notes: This command attempts to read a line of text from a file. If the file does not exist, an error is raised. If the line is past the end of the file, 'EOF' is returned.
 
 Example:
-
+```
 # load bust list
 if ($BustFile <> "")
   fileExists $exists $BustFile
