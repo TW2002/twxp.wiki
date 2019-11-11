@@ -67,8 +67,6 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[mergeText]] - Concatenates two text values together to form one.
 +  [[multiply]] - Performs mathematical multiplication on a variable.
 +  [[openMenu]] - Activates an existing script menu or TWX Terminal Menu option.
-
-------------
 +  [[or]] - Performs a logical 'OR' on a variable.
 +  [[padLeft]] - Add spaces to the left of a variable.
 +  [[padRight]] - Add spaces to the right of a variable.
