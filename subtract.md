@@ -15,7 +15,7 @@ Since mathematical and logical operators were introduced in v2.00, it is also po
 setVar $value ($value - 1)
 
 Example:
-
+```
 # calculate exactly how many trips we're making
 # and how much we're carrying on our last trip
 
