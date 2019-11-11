@@ -17,7 +17,7 @@ Be extremely careful how many values you store against sectors. The method used 
 Values can be retrieved using the GetSectorParameter command.
 
 Example:
-
+```
 # set the current sector as being enemy territory
 setTextLineTrigger getSector :getSector "Sector  : "
 pause
