@@ -11,7 +11,7 @@ storageArray: The TWX Array to store the strings in.
 Notes: This command is especially useful when reading in large text files, especially those greater than 10K lines. The array will be created and populated in one step. Any existing array with the same name will first be overwritten. Also, a variable with the same name as the array will be created, and its integer value will be the the element count of the array.
 
 Example:
-
+```
 # Read a text file into an array
 readToArray figlist.txt $figArray
 # A variable $figArray also exists, and is equal to the element count
