@@ -21,7 +21,7 @@ Once a window has been created, its content can be modified with the 'setWindowC
 Note that if you use of the "*" character in the window contents will create a new line in the window.
 
 Example:
-
+```
 # Create ZTM progress window - as managed in 1_ZTM.ts
 window ztm 170 94 "ZTM" ONTOP
 setWindowContents ztm "Perc Done:*Est Time:*Speed:*Up to:"
