@@ -4,14 +4,14 @@ Syntax: pause
 
 Notes: There exist 3 ways to pause a script, these are:
 
-"pause"
-"waitFor"
-"waitOn"
+"pause"<BR>
+"waitFor"<BR>
+"waitOn"<BR>
 
 Pause is the most commonly used method. A script's triggers will not activate unless the script is paused and waiting. If a script becomes paused while no triggers are active, it will hang uselessly.
 
 Example:
-
+```
 # see if we have a planet scanner
 setVar $scanner 0
 send "i"
