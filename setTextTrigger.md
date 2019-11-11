@@ -19,7 +19,7 @@ Because the Text trigger can technically activate when only half a line of text 
 Note that no triggers will activate unless the script has been paused with a "pause", "waitFor" or "waitOn" command.
 
 Example:
-
+```
 # see if we have a planet scanner
 setVar $scanner 0
 send "i"
