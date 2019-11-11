@@ -14,6 +14,6 @@ TWX Proxy supports decimal precision of up to 20 significant digits from calcula
 Once the precision has been set, all math performed will take into account the new precision and try to round all resulting values towards it. There is no limit to the number of times the precision can be changed within a script - in some cases it can be useful to adjust it for specific scenarios or subroutines.
 
 Example:
-
+```
 # This will set precision to a max of 10 decimal places
 setPrecision 10
