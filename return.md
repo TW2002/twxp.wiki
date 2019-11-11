@@ -7,7 +7,7 @@ Notes: Use this command to return from a subroutine called by the "gosub" comman
 If this command is used from outside a "gosub" subroutine, an error will occur.
 
 Example:
-
+```
 # gosub/return demo:
 
 echo "This is a gosub/return demo.  I'm going to branch to a subroutine."
