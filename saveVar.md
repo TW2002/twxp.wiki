@@ -11,7 +11,7 @@ Notes: This command will save a variable to the .cfg file held in parallel with 
 To load a variable, use the "loadVar" command.
 
 Example:
-
+```
 # get defaults
 loadVar $EvilSaved
 
