@@ -13,7 +13,7 @@ Notes: This command will set the display value of a menu that has either been cr
 To get the display value of a menu, use the 'getMenu' command.
 
 Example:
-
+```
 :sub_SetMenu
   if ($evil_haggle)
     setMenuValue "Haggling" "ON"
