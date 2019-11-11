@@ -19,7 +19,7 @@ TextLine triggers differ from text triggers in that they will not activate unles
 Note that no triggers will activate unless the script has been paused with a "pause", "waitFor" or "waitOn" command.
 
 Example:
-
+```
 # see if we have a planet scanner
 setVar $scanner 0
 send "i"
