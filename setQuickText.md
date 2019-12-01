@@ -1,7 +1,6 @@
 Purpose: Sets user defined strings for use with [[formatString]] and [[echo]].
 
 Syntax: setQuickText string value
-        clearQuickText 
 
 string: A list of user define colors.
 
