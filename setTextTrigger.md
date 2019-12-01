@@ -1,6 +1,6 @@
-Purpose: Creates a trigger that will activate when a text containing a specific value has been received from the remote server.
+**Purpose:** Creates a trigger that will activate when a text containing a specific value has been received from the remote server.
 
-Syntax: setTextTrigger {name} {label} [{value}]
+**Syntax:** setTextTrigger {name} {label} [{value}]
 
 {name}: The name of the trigger to create. This name is used for later references to the trigger.
 
@@ -10,7 +10,7 @@ Syntax: setTextTrigger {name} {label} [{value}]
 
 
 
-Notes: Triggers mark the way in which TWX Scripts interact with their environment (Trade Wars).
+**Notes:** Triggers mark the way in which TWX Scripts interact with their environment (Trade Wars).
 
 The Text trigger will automatically jump to a label within the script and begin executing as soon as text is received from the remote server matching a certain requirement. Note that this text is case sensitive.
 
@@ -18,7 +18,7 @@ Because the Text trigger can technically activate when only half a line of text 
 
 Note that no triggers will activate unless the script has been paused with a "pause", "waitFor" or "waitOn" command.
 
-Example:
+**Example:**
 ```
 # see if we have a planet scanner
 setVar $scanner 0
