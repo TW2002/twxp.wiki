@@ -50,7 +50,7 @@ New [[System Variables]] to hold [[QuickStats|getQuickStats]] data.
 # Commands Added in 2.05
 
 +  [[cutLengths]] - Cuts the lengths of an array of strings.
-+  [[format]] - Formats a string for display.
++  [[format]] - Applies a specified format to a string.
 +  [[getDirList]] - Gets a list of files from a directory.
 +  [[getWordCount]] - Counts the words in a string.
 +  [[MakeDir]] - Creates a directory.
