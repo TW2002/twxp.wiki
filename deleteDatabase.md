@@ -5,7 +5,7 @@
 {name}: The name of the database to be created.<br>
 [DELETEALL]: If specified (in upper case), all script data files matching the database name will be deleted.<br>
 
-**Notes:** warning - this action cannot be undone.
+**Notes: WARNING - this action cannot be undone.**
 
 **Example:**
 ```
