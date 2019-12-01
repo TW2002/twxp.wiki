@@ -10,7 +10,7 @@ Syntax: setAutoTrigger {name} {value} {response} [repeat]
 
 {response}: The response to send when the trigger is activated.
 
-[repeat]: Optionally set the number of times to repeat this trigger. Use 0 for infinite. Default value is 1.
+[repeat]: Optionally set the number of times to repeat this trigger. Use 0 for infinite. The default value is 1.
 
 Notes: An AutoTrigger does not jump to a specified label when the trigger is activated.
 The auto trigger will automatically respond to an event instead of jumping to a label within the script
