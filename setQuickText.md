@@ -3,6 +3,7 @@ Purpose: Sets user defined strings for use with [[formatString]] and [[echo]].
 Syntax: setQuickText string value
 
 string: A string with the characters to be replaced.
+
 value: The value to replace the string.
 
 Example:
