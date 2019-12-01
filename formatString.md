@@ -14,7 +14,7 @@ https://docs.microsoft.com/en-us/dotnet/api/system.string.format?view=netcore-3.
 You can also format a string literal as an interpolated string identified with the special $ character:
 https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated
 
-The interpolated version literally compiles into a formatString command, but it is generally easier to read and understand since there is no need to sequentially arguments after the format string.
+The interpolated version literally compiles into a formatString command, but it is generally easier to read and understand since there is no need to sequentially list arguments after the format string.
 
 **Example:**
 ```
