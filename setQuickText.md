@@ -23,7 +23,7 @@ setQuickText "~$" "-=-=-=-=-=-"
 # echo using QuickText
 echo "~@~$~# Main Menu ~@~$~0"
 
-# The following string is actually sent to all calients
+# The following string is actually sent to all clients
 # "^[0m^[1;36m-=-=-=-=-=-^[0m^[32m^[46m  Main Menu ^[0m^[1;36m-=-=-=-=-=-^[0m"
 ```
 
