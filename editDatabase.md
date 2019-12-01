@@ -6,6 +6,7 @@ Syntax: editDatabase {option} {value}
 {value}: The value to be applied to the option.<br>
 
 Available Options
+
 ServerAddress: The server address.<br>
 ServerPort]: The server port.<br>
 ServerProtocol: The server protocol (default is Telnet).<br>
