@@ -28,9 +28,6 @@ your grid, library commands are your answer.
 
 # Commands Added in 2.06
 
-+  [[ansiColors]] - Sets user defined colors for [[echo]], and [[getInput]].
-
-
 +  [[clearGlobals]] - Clears all global variables from memory.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
 +  [[deleteDatabase]] - Deletes an existing database, configuration, and script data.
