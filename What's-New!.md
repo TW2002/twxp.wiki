@@ -39,6 +39,7 @@ your grid, library commands are your answer.
 +  [[loadGlobal]] - Loads a variable from a global array.
 +  [[saveGlobal]] - Saves a variable to a global array.
 +  [[selectDatabase]] - Selects and loads and existing database.
++  [[setAutoTrigger]] - Creates a trigger that will respond to the event instead of jumping to a label.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
 +  [[setQuickText]] - Sets text snippets for [[echo]] and [[formatString]].
 +  [[sortArray]] - Sorts a two dimensional array by selected column.
