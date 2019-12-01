@@ -19,8 +19,8 @@ Note that no triggers will activate unless the script has been paused with a "pa
 
 Example:
 ```
-SetAutoTrigger 10 "[Pause]" "a " 0
-SetAutoTrigger 11 "Please enter your" $"{PLAYER.LOGINNAME}*"
-SetAutoTrigger 12 "Show today's log?" "*"
+SetAutoTrigger PAUSE "[Pause]" "a " 0
+SetAutoTrigger LOGON "Please enter your" $"{PLAYER.LOGINNAME}*"
+SetAutoTrigger SHOWLOG "Show today's log?" "*"
 ```
 
