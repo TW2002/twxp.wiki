@@ -29,6 +29,7 @@ your grid, library commands are your answer.
 # Commands Added in 2.06
 
 +  [[clearGlobals]] - Clears all global variables from memory.
++  [[clearQuickText]] - Clears text snippets for [[echo]] and [[formatString]].
 +  [[copyDatabase]] - Copies an existing database with the specified name and loads it.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
 +  [[deleteDatabase]] - Deletes an existing database, configuration, and script data.
