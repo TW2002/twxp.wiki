@@ -12,7 +12,7 @@ Notes: Additional options can be configured with the [[editDatabase]] command.
 
 Example:
 ```
-createDatabase ClassicTW-1 twgs.classictw.com 2002
+createDatabase "ClassicTW-1" "twgs.classictw.com" 2002
 
 editDatabase "LoginName" "Micro"
 editDatabase "Password" "Meow"
