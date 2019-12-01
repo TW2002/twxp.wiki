@@ -19,11 +19,11 @@ The interpolated version literally compiles into a formatString command, but it 
 **Example:**
 ```
 # Format a string containing the server address adn then echo...
-stringFormat $var "Connecting to {0}..." SERVERNAME
+stringFormat $var "Connecting to {0} on port {1}..." SERVERNAME SERVERPORT
 echo $var
 
 # Echo an interpolated string using $
-echo $"Connecting to {SERVERNAME}..."
+echo $"Connecting to {SERVERNAME} on port {SERVERPORT}..."
 
 # you can also include system snippets or snippets created with setQuickText
 echo $"~5Connecting to ~1{SERVER}~5...~0*"
