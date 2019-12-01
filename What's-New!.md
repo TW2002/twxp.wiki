@@ -28,13 +28,22 @@ your grid, library commands are your answer.
 
 # Commands Added in 2.06
 
-+  [[clearGlobals]] - Clears all global variables from memory.
 +  [[ansiColors]] - Sets user defined colors for [[echo]], and [[getInput]].
+
+
++  [[clearGlobals]] - Clears all global variables from memory.
++  [[createDatabase]] - Creates a new database with the specified name and size.
++  [[deleteDatabase]] - Deletes an existing database, configuration, and script data.
++  [[editDatabase]] - Edits the details of an existing database.
++  [[formatString]] - Formats a string for display.
 +  [[getQuickStats]] - Updates stats from the '/' command.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
++  [[listDatabases]] - Retrieves a list of active databases.
 +  [[loadGlobal]] - Loads a variable from a global array.
 +  [[saveGlobal]] - Saves a variable to a global array.
++  [[selectDatabase]] - Selects and loads and existing database.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
++  [[setQuickText]] - Sets text snippets for [[echo]] and [[formatString]].
 +  [[sortArray]] - Sorts a two dimensional array by selected column.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
