@@ -6,7 +6,7 @@
 {format}: A string that is used to define how the final string will appear.<br>
 {values...}: A series of values that will be inserted into the resulting string.<br>
 
-**Notes:** A limited version of this command is introduced in v2.6, but formatting is limited. Any format specifiers (i.e. {0:C2}) will be ignored, because this type of formatting would be difficult to implement in Delphi.
+**Notes:** A limited version of this command is introduced in v2.6, but formatting is not supported. Any format specifiers (i.e. {0:C2}) will be ignored, because this type of formatting would be difficult to implement in Delphi.
 
 TWX3 will process this command by passing it directly to the .net string.format command:
 https://docs.microsoft.com/en-us/dotnet/api/system.string.format?view=netcore-3.0#Starting
