@@ -25,6 +25,10 @@ echo $var
 # Echo an interpolated string using $
 echo $"Connecting to {SERVERNAME} on port {SERVERPORT}..."
 
-# you can also include system snippets or snippets created with setQuickText
+# You can also include system snippets or snippets created with setQuickText
 echo $"~5Connecting to ~1{SERVER}~5...~0*"
+
+# Interpolated strings can be used as an argument for any command,
+# including the new SetAutoTrigger command
+SetAutoTrigger 11 "Please enter your" $"{PLAYER.LOGINNAME}*"
 ```
