@@ -2,7 +2,8 @@ Purpose: Sets user defined strings for use with [[formatString]] and [[echo]].
 
 Syntax: setQuickText string value
 
-string: A list of user define colors.
+string: A string with the characters to be replaced.
+value: The value to replace the string.
 
 Example:
 ```
