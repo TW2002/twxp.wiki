@@ -1,6 +1,6 @@
-Purpose: Creates a new database with the specified name and size.
+**Purpose:** Creates a new database with the specified name and size.
 
-Syntax: createDatabase {Name} {Sectors} [Address] [port] [protocol]
+**Syntax:** createDatabase {Name} {Sectors} [Address] [port] [protocol]
 
 {name}: The name of the database to be created.<br>
 {sectors}: The size of the universe in sectors (0-30000).<br>
@@ -8,9 +8,9 @@ Syntax: createDatabase {Name} {Sectors} [Address] [port] [protocol]
 [port]: Optionally specify the server port.<br>
 [protocol]: Optionally specify the server protocol (default is Telnet).<br>
 
-Notes: Additional options can be configured with the [[editDatabase]] command.
+**Notes:** Additional options can be configured with the [[editDatabase]] command.
 
-Example:
+**Example:**
 ```
 createDatabase "ClassicTW-1" "twgs.classictw.com" 2002
 
