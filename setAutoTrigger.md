@@ -4,8 +4,6 @@
 
 {name}: The name of the trigger to create. This name is used for later references to the trigger.
 
-{label}: A label within the script to jump to when the trigger is activated.
-
 {value}: A value that is required to be in the block of incoming text for the trigger to activate. 
 
 {response}: The response to send when the trigger is activated.
