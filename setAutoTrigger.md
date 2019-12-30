@@ -20,8 +20,8 @@ Note that no triggers will activate unless the script has been paused with a "pa
 # Respond to pause prompts until trigger is killed.
 SetAutoTrigger PAUSE "[Pause]" "a " 0
 
-# Respond with a formatted string containing a system variable.
-SetAutoTrigger LOGON "Please enter your" $"{PLAYER.LOGINNAME}*"
+# Respond with a system varable & <enter> to the login prompt.
+SetAutoTrigger LOGON "Please enter your" LOGINNAME & "*"
 
 # Send <enter> to a single prompt.
 SetAutoTrigger SHOWLOG "Show today's log?" "*"
