@@ -10,8 +10,7 @@
 
 [repeat]: Optionally set the number of times to repeat this trigger. Use 0 for infinite. The default value is 1.
 
-**Notes:** An AutoTrigger does not jump to a specified label when the trigger is activated.
-The auto trigger will automatically respond to an event instead of jumping to a label within the script
+**Notes:** The auto trigger will automatically respond to an event instead of jumping to a label within the script.
 
 Note that no triggers will activate unless the script has been paused with a "pause", "waitFor" or "waitOn" command.
 
