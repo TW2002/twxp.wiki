@@ -8,4 +8,4 @@ Example:
 clearQuickText 
 ```
 
-See [[setQuickText]] for more information.
+See [[addQuickText]] for more information.
