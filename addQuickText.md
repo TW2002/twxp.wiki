@@ -1,6 +1,6 @@
-Purpose: Sets user defined strings for use with [[formatString]] and [[echo]].
+Purpose: Adds user defined strings for use with [[echo]].
 
-Syntax: setQuickText string value
+Syntax: addQuickText string value
 
 string: A string with the characters to be replaced.
 
@@ -12,13 +12,13 @@ Example:
 clearQuickText 
 
 # Cyan on Black
-setQuickText "~@" "^[0m^[1;36m"
+addQuickText "~@" "^[0m^[1;36m"
 
 # Green on Cyan
-setQuickText "~#" "^[0m^[32m^[46m"
+addQuickText "~#" "^[0m^[32m^[46m"
 
 # String commonly used in menus
-setQuickText "~$" "-=-=-=-=-=-"
+addQuickText "~$" "-=-=-=-=-=-"
 
 # echo using QuickText
 echo "~@~$~# Main Menu ~@~$~0"
@@ -29,10 +29,10 @@ echo "~@~$~# Main Menu ~@~$~0"
 
 Notes: Standard White is sometimes referred to as Grey, and Bright Black is sometimes referred to as Dark Grey.
 
-Set as many QuickTexts as you like. User QuickTexts override builtin-in QuickTexts, so you can even re-define existing colors. Use [[clearQuickText]] to remove any esisting user quick texts.
+Add as many QuickTexts as you like. User QuickTexts override builtin-in QuickTexts, so you can even re-define existing colors. Use [[clearQuickText]] to remove any esisting user quick texts.
 
 Available letters for user texts: LowerCase t-z,  UpperCase L-Z,<BR>
-Any Special Character (i.e. @#$%^&*) with the exception of !<BR>
+Any Special Character (i.e. #$%^&*) with the exception of ! and @<BR>
 
 **Standard ANSI colors**
 
@@ -78,6 +78,7 @@ Any Special Character (i.e. @#$%^&*) with the exception of !<BR>
 | TW2002 | Color | ANSI | 
 |---|---|---|
 |~!|Clear Screen|^[2J^[H|
+|~@|Clear Current Line|\r^[0m^[1K|
 |~0|Reset  |^[0m|
 |~1|Cyan on Black|^[0m^[1;36m|
 |~2|Yellow on Black|^[0m^[1;33m|
