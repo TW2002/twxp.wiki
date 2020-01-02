@@ -35,7 +35,6 @@ your grid, library commands are your answer.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
 +  [[deleteDatabase]] - Deletes an existing database, configuration, and script data.
 +  [[editDatabase]] - Edits the details of an existing database.
-+  [[formatString]] - Formats a string for display.
 +  [[getQuickStats]] - Updates stats from the '/' command.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[listDatabases]] - Retrieves a list of active databases.
