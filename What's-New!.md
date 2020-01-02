@@ -28,6 +28,7 @@ your grid, library commands are your answer.
 
 # Commands Added in 2.06
 
++  [[addQuickText]] - Sets text snippets for [[echo]] and [[formatString]].
 +  [[clearGlobals]] - Clears all global variables from memory.
 +  [[clearQuickText]] - Clears text snippets for [[echo]] and [[formatString]].
 +  [[copyDatabase]] - Copies an existing database with the specified name and loads it.
@@ -43,7 +44,6 @@ your grid, library commands are your answer.
 +  [[selectDatabase]] - Selects and loads and existing database.
 +  [[setAutoTrigger]] - Creates a trigger that will respond to the event instead of jumping to a label.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
-+  [[setQuickText]] - Sets text snippets for [[echo]] and [[formatString]].
 +  [[sortArray]] - Sorts a two dimensional array by selected column.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
