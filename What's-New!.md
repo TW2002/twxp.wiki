@@ -34,11 +34,13 @@ your grid, library commands are your answer.
 +  [[copyDatabase]] - Copies an existing database with the specified name and loads it.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
 +  [[deleteDatabase]] - Deletes an existing database, configuration, and script data.
++  [[dirExists]] - Checks to see if a directory exists.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[getQuickStats]] - Updates stats from the '/' command.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[listDatabases]] - Retrieves a list of active databases.
 +  [[loadGlobal]] - Loads a variable from a global array.
++  [[reqVersion]] - Will halt script if the TWX version is to old.
 +  [[saveGlobal]] - Saves a variable to a global array.
 +  [[selectDatabase]] - Selects and loads and existing database.
 +  [[setAutoTrigger]] - Creates a trigger that will respond to the event instead of jumping to a label.
