@@ -40,7 +40,7 @@ your grid, library commands are your answer.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[listDatabases]] - Retrieves a list of active databases.
 +  [[loadGlobal]] - Loads a variable from a global array.
-+  [[reqVersion]] - Will halt script if the TWX version is to old.
++  [[reqversion]] - Will halt script if the TWX version is to old.
 +  [[saveGlobal]] - Saves a variable to a global array.
 +  [[selectDatabase]] - Selects and loads and existing database.
 +  [[setAutoTrigger]] - Creates a trigger that will respond to the event instead of jumping to a label.
