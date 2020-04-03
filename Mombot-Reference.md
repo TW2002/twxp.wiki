@@ -1,7 +1,8 @@
 **Mind ()ver Matter Bot**
 
-[Mombot source](https://github.com/RogerHuba/mombot-public) is now on GitHub!
+[Mombot source](https://github.com/tw20002/mombot4p) is now on GitHub!
 
++ [[What is New?]]
 + [[Using Hotkeys]]
 + [[Preferences]]
 + [[Help System]]
