@@ -1,6 +1,6 @@
 ## What is New?
 
-Mombot 4.01p
+### Mombot 4.01p
 
 This is primarily a release to fix a few bugs that were discovered during the Ice 2020 tournament. This release also includes  4 new commands:
 
@@ -9,7 +9,7 @@ This is primarily a release to fix a few bugs that were discovered during the Ic
 * [[Update]] - Checks deployment lists and sets sector parameters.
 * [[Deploy]] - Replaces old climp/plimp/mines/cmine/pmine commands.
 
-Mombot 4.00p (aka 3.58p)
+### Mombot 4.00p (aka 3.58p)
 
 Everything is new!
 
