@@ -6,8 +6,8 @@ This is primarily a release to fix a few bugs that were discovered during the Ic
 
 * [[Select]] - Searches TWX database for known info.
 * [[Beam]] - Beam Data to Corp Mate.
-* [[Update]] - 
-* [[Deploy]] - 
+* [[Update]] - Checks deployment lists and sets sector parameters.
+* [[Deploy]] - Command to replace old climp/plimp/mines/cmine/pmine commands.
 
 Mombot 4.00p (aka 3.58p)
 
