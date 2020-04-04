@@ -13,6 +13,6 @@ This is primarily a release to fix a few bugs that were discovered during the Ic
 
 Everything is new!
 
-This is a complete re-write of the bot by Mind Dagger and The Bounty Hunter.
+This is a complete re-write of the bot by Mind Dagger, The Bounty Hunter, and Hammer.
 
 While maintaining backwards comparability with older version, this new bot has a lot of powerful features including a built-in bot-able copy of ep-haggle.
