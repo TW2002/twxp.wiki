@@ -87,8 +87,7 @@ The QuickText string parameter does NOT have to begin with a Tilde (~) character
 |~@|Clear Current Line|\r^[0m^[1K|
 |~#|Save Current Cursor Position|^[s|
 |~$|Restore Saved Cursor Position|^[u|
-|~%|SGR Slow Blink On|^[5m|
-|~^|SGR Reset|^[0m|
+|~%|Blink On|^[5m|
 |~0|Reset  |^[0m|
 |~1|Cyan on Black|^[0m^[1;36m|
 |~2|Yellow on Black|^[0m^[1;33m|
