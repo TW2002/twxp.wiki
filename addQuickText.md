@@ -12,16 +12,16 @@ Example:
 clearQuickText 
 
 # Cyan on Black
-addQuickText "~@" "^[0m^[1;36m"
+addQuickText "~&" "^[0m^[1;36m"
 
 # Green on Cyan
-addQuickText "~#" "^[0m^[32m^[46m"
+addQuickText "~*" "^[0m^[32m^[46m"
 
 # String commonly used in menus
-addQuickText "~$" "-=-=-=-=-=-"
+addQuickText "~(" "-=-=-=-=-=-"
 
 # echo using QuickText
-echo "~@~$~# Main Menu ~@~$~0"
+echo "~&~(~* Main Menu ~&~(~0"
 
 # The following string is actually sent to all clients
 # "^[0m^[1;36m-=-=-=-=-=-^[0m^[32m^[46m  Main Menu ^[0m^[1;36m-=-=-=-=-=-^[0m"
