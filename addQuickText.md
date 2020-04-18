@@ -27,12 +27,16 @@ echo "~@~$~# Main Menu ~@~$~0"
 # "^[0m^[1;36m-=-=-=-=-=-^[0m^[32m^[46m  Main Menu ^[0m^[1;36m-=-=-=-=-=-^[0m"
 ```
 
-Notes: Standard White is sometimes referred to as Grey, and Bright Black is sometimes referred to as Dark Grey.
+Notes: You can not use QuickTexts outside of a string. TWX treats then a system variables and converts them to uppercase. Future versions of TWX may throw a compiler error if a QuickText is used outside of a string.
+
+Use Double Tilde (~~) if you need a literal Tilde (~) in your string.
+
+Standard White is sometimes referred to as Grey, and Bright Black is sometimes referred to as Dark Grey.
 
 Add as many QuickTexts as you like. User QuickTexts override builtin-in QuickTexts, so you can even re-define existing colors. Use [[clearQuickText]] to remove any esisting user quick texts.
 
 Available letters for user texts: LowerCase t-z,  UpperCase L-Z,<BR>
-Any Special Character (i.e. #$%^&*) with the exception of ! and @<BR>
+Any Special Character (i.e. &*{}[]<>) with the exception of !@#$% and ^<BR>
 
 **Standard ANSI colors**
 
@@ -79,6 +83,10 @@ Any Special Character (i.e. #$%^&*) with the exception of ! and @<BR>
 |---|---|---|
 |~!|Clear Screen|^[2J^[H|
 |~@|Clear Current Line|\r^[0m^[1K|
+|~#|Save Current Cursor Position|^[s|
+|~$|Restore Saved Cursor Position|^[u|
+|~%|SGR Slow Blink On|^[5m|
+|~^|SGR Reset|^[0m|
 |~0|Reset  |^[0m|
 |~1|Cyan on Black|^[0m^[1;36m|
 |~2|Yellow on Black|^[0m^[1;33m|
