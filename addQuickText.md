@@ -79,31 +79,39 @@ The QuickText string parameter does NOT have to begin with a Tilde (~) character
 |Cyan   |^[46m|~o|
 |White (Grey)|^[47m|~p|
 
+**Blinking ANSI colors**
+
+| Color | ANSI | TW2002 |
+|---|---|---|
+|Black  |^[5;40m|~I|
+|Red    |^[5;41m|~J|
+|Green  |^[5;42m|~K|
+|Yellow |^[5;43m|~L|
+|Blue   |^[5;44m|~M|
+|Magenta|^[5;45m|~N|
+|Cyan   |^[5;46m|~O|
+|White (Grey)|^[5;47m|~P|
+
+These also set the BACKGROUND color, so ~A~M would be Blinking Bright Red on Blue.
+
 **Additional ANSI colors and combinations used in TW2002 menus**
 
 | TW2002 | Color | ANSI | 
 |---|---|---|
 |~!|Clear Screen|^[2J^[H|
 |~@|Clear Current Line|\r^[0m^[1K|
-|~#|Save Current Cursor Position|^[s|
-|~$|Restore Saved Cursor Position|^[u|
-|~%|Blink On|^[5m|
+|~s|Save Current Cursor Position|^[s|
+|~u|Restore Saved Cursor Position|^[u|
 |~0|Reset  |^[0m|
 |~1|Cyan on Black|^[0m^[1;36m|
 |~2|Yellow on Black|^[0m^[1;33m|
 |~3|Magenta on Black|^[0m^[35m|
-|~4|Normal White (aka Grey) on Blue|^[0m^[44m|
+|~4|Bright White on Blue|^[0m^[1;37;44m|
 |~5|Green on Black|^[0m^[32m|
-|~6|Blinking Light Red|^[0m^[1;5;31m|
+|~6|Blinking Bright White|^[0m^[1;5;37m|
 |~7|White on Black|^[0m^[1;37m|
 |~8|Blinking Red|^[0m^[1;5;31m|
 |~9|Black on White|^[0m^[30;47m|
-|~q|Blinking Blue|^[0m^[5;34m|
-|~r|Blue on Black|^[0m^[34m|
-|~s|Black on Red|^[0m^[30;41m|
-|~I|Blue on White|^[0;34;47m|
-|~J|Red on White|^[31;47m|
-|~K|Yellow on Blue|^[1;33;44m|
 
 **Trivia**
 
