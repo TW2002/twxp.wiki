@@ -110,7 +110,7 @@ These also set the BACKGROUND color, so ~A~M would be Blinking Bright Red on Blu
 |~5|Green on Black|^[0m^[32m|
 |~6|Blinking Bright White|^[0m^[1;5;37m|
 |~7|White on Black|^[0m^[1;37m|
-|~8|Blinking Red|^[0m^[1;5;31m|
+|~8|Blinking Bright Red|^[0m^[1;5;31m|
 |~9|Black on White|^[0m^[30;47m|
 
 **Trivia**
