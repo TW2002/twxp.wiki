@@ -31,7 +31,7 @@ Notes: You can not use QuickTexts outside of a string. TWX treats then a system 
 
 Use Double Tilde (~~) if you need a literal Tilde (~) in your string.
 
-Standard White is sometimes referred to as Grey, and Bright Black is sometimes referred to as Dark Grey.
+Dark/Normal White is sometimes referred to as Grey, and Bright Black is sometimes referred to as Dark Grey.
 
 Add as many QuickTexts as you like. User QuickTexts override builtin-in QuickTexts, so you can even re-define existing colors. Use [[clearQuickText]] to remove any esisting user quick texts.
 
@@ -40,7 +40,7 @@ Any Special Character (i.e. &*{}[]<>) with the exception of !@#$% and *<BR>
 
 The QuickText string parameter does NOT have to begin with a Tilde (~) character. You could do 'addQuickText "Dog" "Cat"' and from then on, Echo "Dog" would actually echo "Cat" to all clients. Be careful though as these strings are global in nature and remain in effect even after your script ends. QuickTexts effect strings sent from any running scripts, TWX System/Menus/etc.. and even TWGS/TradeWars game output too. This is kind of an unintended side effect, but if you want "Captain Zyrain" to be "Admiral Zyrain", then you can do it with a QuickText.
 
-**Standard ANSI colors**
+**Dark/Normal ANSI colors**
 
 | Color | ANSI | TWX | TW2002 |
 |---|---|---|---|
@@ -51,20 +51,20 @@ The QuickText string parameter does NOT have to begin with a Tilde (~) character
 |Blue   |^[34m|ANSI_1|~e|
 |Magenta|^[35m|ANSI_5|~f|
 |Cyan   |^[36m|ANSI_3|~g|
-|White  |^[37m|ANSI_7|~h|
+|White (aka Light Grey)|^[37m|ANSI_7|~h|
 
 **Bright ANSI colors**
 
 | Color | ANSI | TWX | TW2002 |
 |---|---|---|---|
-|Black  |^[1;30m|ANSI_8|~A|
+|Black (aka Dark Grey)|^[1;30m|ANSI_8|~A|
 |Red    |^[1;31m|ANSI_12|~B|
 |Green  |^[1;32m|ANSI_10|~C|
 |Yellow |^[1;33m|ANSI_14|~D|
 |Blue   |^[1;34m|ANSI_9|~E|
 |Magenta|^[1;35m|ANSI_13|~F|
 |Cyan   |^[1;36m|ANSI_11|~G|
-|White  |^[1;37m|ANSI_15|~H|
+|White (not Grey)|^[1;37m|ANSI_15|~H|
 
 **background ANSI colors**
 
@@ -77,7 +77,7 @@ The QuickText string parameter does NOT have to begin with a Tilde (~) character
 |Blue   |^[44m|~m|
 |Magenta|^[45m|~n|
 |Cyan   |^[46m|~o|
-|White  |^[47m|~p|
+|White (Grey)|^[47m|~p|
 
 **Additional ANSI colors and combinations used in TW2002 menus**
 
@@ -92,11 +92,11 @@ The QuickText string parameter does NOT have to begin with a Tilde (~) character
 |~1|Cyan on Black|^[0m^[1;36m|
 |~2|Yellow on Black|^[0m^[1;33m|
 |~3|Magenta on Black|^[0m^[35m|
-|~4|White on Blue|^[0m^[44m|
+|~4|Normal White (aka Grey) on Blue|^[0m^[44m|
 |~5|Green on Black|^[0m^[32m|
 |~6|Blinking Light Red|^[0m^[1;5;31m|
 |~7|White on Black|^[0m^[1;37m|
-|~8|Blinking White|^[0m^[1;5;31m|
+|~8|Blinking Red|^[0m^[1;5;31m|
 |~9|Black on White|^[0m^[30;47m|
 |~q|Blinking Blue|^[0m^[5;34m|
 |~r|Blue on Black|^[0m^[34m|
