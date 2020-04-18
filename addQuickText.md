@@ -33,10 +33,10 @@ Use Double Tilde (~~) if you need a literal Tilde (~) in your string.
 
 Dark/Normal White is sometimes referred to as Grey, and Bright Black is sometimes referred to as Dark Grey.
 
-Add as many QuickTexts as you like. User QuickTexts override builtin-in QuickTexts, so you can even re-define existing colors. Use [[clearQuickText]] to remove any esisting user quick texts.
+Add as many QuickTexts as you like. User QuickTexts override builtin-in QuickTexts, so you can even re-define existing colors. Use [[clearQuickText]] to remove any esisting user quick texts. 
 
-Available letters for user texts: LowerCase t-z,  UpperCase L-Z,<BR>
-Any Special Character (i.e. &*{}[]<>) with the exception of !@#$% and *<BR>
+The following letters and symbols are available for QuickTexts without interfering with predefined values:
+qrtvwxyzQRSTUVWXYZ~`#$%^&()_-+={}|[]\:";'<>?,./
 
 The QuickText string parameter does NOT have to begin with a Tilde (~) character. You could do 'addQuickText "Dog" "Cat"' and from then on, Echo "Dog" would actually echo "Cat" to all clients. Be careful though as these strings are global in nature and remain in effect even after your script ends. QuickTexts effect strings sent from any running scripts, TWX System/Menus/etc.. and even TWGS/TradeWars game output too. This is kind of an unintended side effect, but if you want "Captain Zyrain" to be "Admiral Zyrain", then you can do it with a QuickText.
 
