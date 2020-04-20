@@ -9,7 +9,7 @@ Example:
 # Create a QuickText
 addQuickText "~Z" "^[0;31;44m"
 
-# remove a specific QuickText
+# Remove a specific QuickText
 clearQuickText "~Z"
 
 # Remove all existing texts
