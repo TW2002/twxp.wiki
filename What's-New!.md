@@ -48,7 +48,7 @@ your grid, library commands are your answer.
 +  [[selectDatabase]] - Selects and loads and existing database.
 +  [[setAutoTrigger]] - Creates a trigger that will respond to the event instead of jumping to a label.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
-+  [[sort]] - Sorts a two dimensional array by selected column.
++  [[sort]] - Sorts a one dimensional array of strings.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
 +  [[updateQuickStats]] - Updates stats from the '/' command.
