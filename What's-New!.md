@@ -39,7 +39,7 @@ your grid, library commands are your answer.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[getBotList]] - Retrieves a list of all available Bots.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
-+  [[getQuickStats]] - Updates stats from the '/' command.
++  [[updateQuickStats]] - Updates stats from the '/' command.
 +  [[listDatabases]] - Retrieves a list of active databases.
 +  [[loadGlobal]] - Loads a variable from a global array.
 +  [[modulus]] - Calculates the remainder of a division operation.
