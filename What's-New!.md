@@ -37,6 +37,7 @@ your grid, library commands are your answer.
 +  [[deleteDatabase]] - Deletes an existing database, configuration, and script data.
 +  [[dirExists]] - Checks to see if a directory exists.
 +  [[editDatabase]] - Edits the details of an existing database.
++  [[find]] - Finds the specified value in s sorted array.
 +  [[getBotList]] - Retrieves a list of all available Bots.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[listDatabases]] - Retrieves a list of active databases.
@@ -47,7 +48,7 @@ your grid, library commands are your answer.
 +  [[selectDatabase]] - Selects and loads and existing database.
 +  [[setAutoTrigger]] - Creates a trigger that will respond to the event instead of jumping to a label.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
-+  [[sortArray]] - Sorts a two dimensional array by selected column.
++  [[sort]] - Sorts a two dimensional array by selected column.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
 +  [[updateQuickStats]] - Updates stats from the '/' command.
