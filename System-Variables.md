@@ -109,7 +109,17 @@ The following system variables were added in 2.06 for QuickStats information. Th
 +   CURRENTSHIPCLASS - returns hte Class od the current ship.
 +   CURRENTQUICKSTATS - Returns a formatted string for use by Bots.
 +   CURRENTANSIQUICKSTATS - Returns a formatted string for use by Bots.
++   CURRENTQS - Returns an unformatted string for use by Bots.
++   CURRENTQSTAT - Returns an unformatted string for use by Bots.
 
 Additional system variables added in 2.06
 
-+   ACTIVEBOT  - returns the script name of the currently active bot.
++   BOTLIST- returns a list of available bots from twxp.cfg.
++   ACTIVEBOT  - returns the alias of the currently active bot.
++   ACTIVEBOTNAME - returns the name of the currently active bot.
++   ACTIVEBOTSCRIPT - returns the script name of the currently active bot.
++   VERSION - returns the version of TWX Proxy.
++   TWGSTYPE - returns 1 for classic TWGS, and 2 for the Anniversary edition.
++   TWGSVER - returns the version of TWGS (i.e. 2.20b).
++   TW2002VER - returns the version of TW2002 (i.e. 3.34).
++   SECTOR.DEADEND - returns TRUE if the sector has 1 warp and no backdoors.
