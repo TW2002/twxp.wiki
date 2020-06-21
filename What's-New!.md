@@ -52,7 +52,7 @@ your grid, library commands are your answer.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
 +  [[updateQuickStats]] - Updates stats from the '/' command.
 
-New [[System Variables]] to hold [[QuickStats|updateQuickStats]] data.
+New [[System Variables]] to hold [[QuickStats|updateQuickStats]] data and a few others.
 
 # Commands Added in 2.05
 
