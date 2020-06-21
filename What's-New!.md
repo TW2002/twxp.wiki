@@ -39,7 +39,6 @@ your grid, library commands are your answer.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[getBotList]] - Retrieves a list of all available Bots.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
-+  [[updateQuickStats]] - Updates stats from the '/' command.
 +  [[listDatabases]] - Retrieves a list of active databases.
 +  [[loadGlobal]] - Loads a variable from a global array.
 +  [[modulus]] - Calculates the remainder of a division operation.
@@ -51,6 +50,7 @@ your grid, library commands are your answer.
 +  [[sortArray]] - Sorts a two dimensional array by selected column.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
++  [[updateQuickStats]] - Updates stats from the '/' command.
 
 New [[System Variables]] to hold [[QuickStats|getQuickStats]] data.
 
