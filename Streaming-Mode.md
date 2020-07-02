@@ -1,4 +1,4 @@
-Streaming Mode de allows you to create a connection that you can stream without giving away you location:
+Streaming Mode allows you to create a connection that you can stream without giving away you location:
 
 ![image](https://user-images.githubusercontent.com/3355654/86335897-b6c5b700-bc14-11ea-9677-3163537a3798.png)
 
