@@ -2,28 +2,39 @@ Many of these commands exist only for internal use or backwards compatibility.
 
 +  [[add]] - Adds a value to a variable.
 +  [[addMenu]] - Adds a new TWX menu.
++  [[addQuickText]] - Sets text snippets for [[echo]].
 +  [[and]] - Performs a logical 'AND' on a variable.
 +  [[branch]] - Tests a value and performs a conditional jump to a script label.
 +  [[clearAllAvoids]] - Removes all sectors from TWX's internal Avoid list.
 +  [[clearAvoid]] - Removes a single sector from TWX's internal Avoid list.
-+  [[clearGlobals]] - Clears all global variables from memory.
++  [[clearGlobal]] - Clears all global variables from memory.
++  [[clearQuickText]] - Clears text snippets for [[echo]].
 +  [[clientMessage]] - Broadcast a block of formatted text to all connected telnet terminals.
++  [[closeDatabase]] - Closes an existing database.
 +  [[closeMenu]] - Closes the open TWX menu.
++  [[closeInstance]] - Closes a new instance of TWXP.
 +  [[connect]] - Connects TWX Proxy to a remote server.
++  [[copyDatabase]] - Copies an existing database with the specified name.
++  [[createDatabase]] - Creates a new database with the specified name and size.
 +  [[cutLengths]] - Cuts the lengths of an array of strings.
 +  [[cutText]] - Cuts a value out of a piece of text.
 +  [[delete]] - Deletes a file.
++  [[deleteDatabase]] - Deletes an existing database, configuration, and optionally script data.
++  [[dirExists]] - Checks to see if a directory exists.
 +  [[disconnect]] - Disconnects TWX Proxy from the remote server.
 +  [[divide]] - Performs mathematical division on a variable.
 +  [[echo]] - Prints text to all connected telnet terminals.
++  [[editDatabase]] - Edits the details of an existing database.
 +  [[fileExists]] - Checks to see if a file exists.
++  [[find]] - Finds the specified value in s sorted array.
 +  [[format]] - Formats a string for display.
 +  [[getAllCourses]] - Populates an array with coarse plots from a specified sector.
++  [[getBotList]] - Retrieves a list of all available Bots.
 +  [[getCharCode]] - Retrieves an ASCII character code from a single-character value.
 +  [[getConsoleInput]] - Get input from a connected terminal without sending it.
 +  [[getCourse]] - Internally calculates a warp course using warp data in the TWX Proxy database.
 +  [[getDate]] - Retrieves the date and stores it in a variable.
-+  [[getDeafClients]] - Rtreieves the status of any deaf clients.
++  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[getDirList]] - Gets a list of files from a directory.
 +  [[getDistance]] - Internally calculates the distance between two sectors.
 +  [[getFileList]] - Populates a specified array with any files that match a specified Mask (like *.ts).
@@ -55,8 +66,10 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[killAllTriggers]] - Terminates all triggers in the script and its included subroutines.
 +  [[killTrigger]] - Terminates a trigger.
 +  [[killWindow]] - Unloads a script window.
++  [[labelExists]] -  Checks to see if a label exists.
 +  [[listActiveScripts]] - Populates a user-specified array with a list of currently active scripts.
 +  [[listAvoids]] - Populates a user-specified array with the list of internal Avoided sectors.
++  [[listDatabases]] - Retrieves a list of available databases.
 +  [[listSectorParameters]] - Populates an array with the list of Sector Parameters for a sector.
 +  [[load]] -Loads a script from a file.
 +  [[loadGlobal]] - Loads a variable from a global array without all that mucking around in INI files.
@@ -65,7 +78,10 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[lowerCase]] - Converts all text within a variable to lower case.
 +  [[MakeDir]] - Creates a directory.
 +  [[mergeText]] - Concatenates two text values together to form one.
++  [[modulus]] - Calculates the remainder of a division operation.
 +  [[multiply]] - Performs mathematical multiplication on a variable.
++  [[openDatabases]] - opens an existing database for use.
++  [[openInstance]] - opens a new instance of TWXP.
 +  [[openMenu]] - Activates an existing script menu or TWX Terminal Menu option.
 +  [[or]] - Performs a logical 'OR' on a variable.
 +  [[padLeft]] - Add spaces to the left of a variable.
@@ -79,12 +95,15 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[rename]] - Renames a file.
 +  [[replaceText]] - Replaces a value, or set of values within a variable.
 +  [[reqRecording]] - Ensures that data recording is turned ON.
++  [[reqVersion]] - Will halt script if the TWX version is to old.
++  [[resetDatabase]] - Resets an existing database for a Re-Bang or Script Testing.
 +  [[return]] - Return from a subroutine.
 +  [[round]] - Rounds a variable to the specified precision.
 +  [[saveGlobal]] - Saves a variable to a global array without all that mucking around in INI files.
 +  [[saveVar]] - Saves a variable to a file associated with the currently selected Database.
 +  [[send]] -  Sends text to the remote server.
 +  [[setArray]] - Declares a static array.
++  [[setAutoTrigger]] - Creates a trigger that will respond to the event instead of jumping to a label.
 +  [[setAvoid]] - Adds an Avoid to TWX's internal Avoid list.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
 +  [[setDelayTrigger]] - Creates a trigger that will activate after a specified time period.
@@ -101,14 +120,21 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[setTextTrigger]] - Creates a text trigger activated when specific text is received.
 +  [[setVar]] - Sets the value of a variable.
 +  [[setWindowContents]] - Sets the display content of a script window.
++  [[sort]] - Sorts a one dimensional array of strings.
 +  [[sound]] - Plays a sound (.WAV) file.
 +  [[splitText]] - Splits a string into an array of words.
++  [[startTimer]] - Starts a performance timer.
 +  [[stop]] - Terminates an active script.
++  [[stopAll] - Stops all running scripts optionally including system scripts.
++  [[stopTimer]] - Stops a performance timer, and returns the time elapsed.
++  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[stripText]] - Removes a character or sub-string from a variable.
 +  [[subtract]] - Subtracts a value from a variable.
++  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
 +  [[systemScript]] - Sets the script as a "systemScript", allowing it to run in the background .
 +  [[trim]] - Removes leading and trailing spaces from a string.
 +  [[truncate]] - Calculates the integral part of a specified decimal number.
++  [[updateQuickStats]] - Updates stats from the '/' command.
 +  [[upperCase]] - Converts all text within a variable to upper case.
 +  [[waitFor]] - Pauses script execution, waiting for specified text from server connection.
 +  [[window]] - Creates a script window to display information while the script is running.
