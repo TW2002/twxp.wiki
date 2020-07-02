@@ -6,7 +6,7 @@
 + [[Update Checker]] - Make sure you are running the latest version.
 + [[RLogin Support]] - Connect to a TWGS that is listening for RLogin connections.
 + [[Remote Connections]] - Connect to proxy from multiple remote locations.
-+ [[Streaming Mode]] - Obscure sector numbers for live streaming.
++ [[Streaming Mode]] - Obfuscate sector numbers for live streaming.
 
 <!-- # Library Commands
 
