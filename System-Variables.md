@@ -116,6 +116,7 @@ Additional system variables added in 2.06
 
 +   BOTLIST- returns a list of available bots from twxp.cfg.
 +   ACTIVEBOT  - returns the alias of the currently active bot.
++   ACTIVEBOTDIR - returns the base directory of the currently active bot.
 +   ACTIVEBOTNAME - returns the name of the currently active bot.
 +   ACTIVEBOTSCRIPT - returns the script name of the currently active bot.
 +   VERSION - returns the version of TWX Proxy.
