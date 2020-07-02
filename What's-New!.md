@@ -32,23 +32,31 @@ your grid, library commands are your answer.
 +  [[addQuickText]] - Sets text snippets for [[echo]].
 +  [[clearGlobals]] - Clears all global variables from memory.
 +  [[clearQuickText]] - Clears text snippets for [[echo]].
-+  [[copyDatabase]] - Copies an existing database with the specified name and loads it.
++  [[closeDatabase]] - Closes an existing database.
++  [[closeInstance]] - Closes a new instance of TWXP.
++  [[copyDatabase]] - Copies an existing database with the specified name.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
-+  [[deleteDatabase]] - Deletes an existing database, configuration, and script data.
++  [[deleteDatabase]] - Deletes an existing database, configuration, and optionally script data.
 +  [[dirExists]] - Checks to see if a directory exists.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[find]] - Finds the specified value in s sorted array.
 +  [[getBotList]] - Retrieves a list of all available Bots.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
-+  [[listDatabases]] - Retrieves a list of active databases.
++  [[labelExists]] -  Checks to see if a label exists.
++  [[listDatabases]] - Retrieves a list of available databases.
 +  [[loadGlobal]] - Loads a variable from a global array.
 +  [[modulus]] - Calculates the remainder of a division operation.
++  [[openDatabases]] - opens an existing database for use.
++  [[openInstance]] - opens a new instance of TWXP.
++  [[resetDatabase]] - Resets an existing database for a Re-Bang or Script Testing.
 +  [[reqVersion]] - Will halt script if the TWX version is to old.
 +  [[saveGlobal]] - Saves a variable to a global array.
-+  [[selectDatabase]] - Selects and loads and existing database.
 +  [[setAutoTrigger]] - Creates a trigger that will respond to the event instead of jumping to a label.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
 +  [[sort]] - Sorts a one dimensional array of strings.
++  [[startTimer]] - Starts a performance timer.
++  [[stopAll] - Stops all running scripts optionally including system scripts.
++  [[stopTimer]] - Stops a performance timer, and returns the time elapsed.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
 +  [[updateQuickStats]] - Updates stats from the '/' command.
