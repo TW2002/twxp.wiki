@@ -46,7 +46,7 @@ your grid, library commands are your answer.
 +  [[listDatabases]] - Retrieves a list of available databases.
 +  [[loadGlobal]] - Loads a variable from a global array.
 +  [[modulus]] - Calculates the remainder of a division operation.
-+  [[openDatabases]] - opens an existing database for use.
++  [[openDatabase]] - opens an existing database for use.
 +  [[openInstance]] - opens a new instance of TWXP.
 +  [[resetDatabase]] - Resets an existing database for a Re-Bang or Script Testing.
 +  [[reqVersion]] - Will halt script if the TWX version is to old.
