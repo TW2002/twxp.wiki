@@ -12,11 +12,8 @@ The new database is automatically loaded and selected.
 ```
 copyDatabase "DefaultDB" "ClassicTW-1"
 
-editDatabase "ServerName" "twgs.classictw.com"
-editDatabase "ServerPort" 2002
-editDatabase "LoginName" "Micro"
-editDatabase "Password" "Meow"
-editDatabase "GameLetter" "A"
+editDatabase "ServerName=twgs.classictw.com" "ServerPort=2002"
+editDatabase "LoginName=Micro" "Password=Meow" "GameLetter=A"
 
 connect
 ```
