@@ -1,9 +1,9 @@
 **Purpose:** Deletes the specified database, configuration, and optionally script data.
 
-**Syntax:** deleteDatabase {Name} [DELETEALL]
+**Syntax:** deleteDatabase {Database} [ScriptData]
 
-{name}: The name of the database to be created.<br>
-[DELETEALL]: If specified (in upper case), all script data files matching the database name will be deleted.<br>
+{name}: The name of the database to be created.
+[ScriptData]: If specified, all script data files matching the database name will be deleted.
 
 **Notes: WARNING - this action cannot be undone.**
 
@@ -13,7 +13,7 @@
 listDatabases $db
 setVar $a 1
 while ($a <= $db)
-	deleteDatabase $db[$a] DELETEALL
+	deleteDatabase $db[$a] ScriptData
 	add $a 1
 end
 ```
