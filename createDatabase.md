@@ -12,19 +12,19 @@
 **Notes:** Additional options can be configured in the create command or with the [[editDatabase]] command.
            The database created is not automatically opened.
 
-Optional Parameter Names: 
+**Optional Parameter Names** 
 
-ServerAddress - The name of the destination server.
-ServerPort - The port of the destination server (default=2002).
-ServerProtocal - The protocol of the destitution server (i.e. RLOGIN / Default = TELNET).
-ListenPort - The port for clients to connect to (Default = 2300)
-ServerProtocal - The protocol for client connections (always TELNET)
-UseLoginScript - Boolean to enable login script (Default = False)
-LoginScript - Name of the login script
-LoginName - The name used to login to the TWGS.
-Password' - The password used to login to the TWGS.
-GameLetter - The gameletter to select from the main menu
-IconFile - The icon file Name:Index to be displayed in the tray.
+ServerAddress - The name of the destination server.<BR>
+ServerPort - The port of the destination server (default=2002).<BR>
+ServerProtocal - The protocol of the destitution server (i.e. RLOGIN / Default = TELNET).<BR>
+ListenPort - The port for clients to connect to (Default = 2300)<BR>
+ServerProtocal - The protocol for client connections (always TELNET)<BR>
+UseLoginScript - Boolean to enable login script (Default = False)<BR>
+LoginScript - Name of the login script<BR>
+LoginName - The name used to login to the TWGS.<BR>
+Password' - The password used to login to the TWGS.<BR>
+GameLetter - The gameletter to select from the main menu<BR>
+IconFile - The icon file Name:Index to be displayed in the tray.<BR>
 
 **Example:**
 ```
