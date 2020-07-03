@@ -32,7 +32,7 @@ your grid, library commands are your answer.
 +  [[addQuickText]] - Sets text snippets for [[echo]].
 +  [[clearGlobals]] - Clears all global variables from memory.
 +  [[clearQuickText]] - Clears text snippets for [[echo]].
-+  [[closeDatabase]] - Closes an existing database.
++  [[closeDatabase]] - Closes an the active database.
 +  [[closeInstance]] - Closes a new instance of TWXP.
 +  [[copyDatabase]] - Copies an existing database with the specified name.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
