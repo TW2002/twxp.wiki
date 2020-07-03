@@ -1,4 +1,4 @@
-**Purpose:** Closes the currently loaded or active database.
+**Purpose:** Closes the currently loaded database.
 
 **Syntax:** closeDatabase 
 
