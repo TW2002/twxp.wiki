@@ -11,8 +11,8 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[clearQuickText]] - Clears text snippets for [[echo]].
 +  [[clientMessage]] - Broadcast a block of formatted text to all connected telnet terminals.
 +  [[closeDatabase]] - Closes an existing database.
-+  [[closeMenu]] - Closes the open TWX menu.
 +  [[closeInstance]] - Closes a new instance of TWXP.
++  [[closeMenu]] - Closes the open TWX menu.
 +  [[connect]] - Connects TWX Proxy to a remote server.
 +  [[copyDatabase]] - Copies an existing database with the specified name.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
