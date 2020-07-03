@@ -1,11 +1,12 @@
 **Purpose:** Closes the specified instance .
 
-**Syntax:** closeInstabce <Instance|All>
+**Syntax:** closeInstabce [Instance|All]
  
-Instance (optional) - The name of the instance to close or specify "All" to close all other instances.
+Instance - The name of the instance to close or specify "All" to close all other instances.
 
-**Notes: This is a hard termination of the specified processes, so no data will be updated and 
-tray icons will not be deleted. Use "halt" to terminate the current instance.
+**Notes: This is a hard termination of the specified processes, so no data will be updated and tray 
+icons will not be deleted. Use "halt" to terminate the current instance as "closeInstabce  All" 
+will leave it running.
 
 **Example:**
 ```
