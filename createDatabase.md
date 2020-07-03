@@ -9,8 +9,7 @@
 [ListenPort]: Optionally specify the server protocol (default is Telnet).<br>
 <Option-Value>: Additional settings to be configured
 
-**Notes:** Additional options can be configured in the create command or with the [[editDatabase]] command.
-           The database created is not automatically opened.
+**Notes:** The database created is not automatically opened and changes to the current database will not take effect until the database is reloaded.
 
 **Optional Parameter Names** 
 
