@@ -1,35 +1,34 @@
-**Purpose:** Creates a new database with the specified name and size.
+**Purpose:** Modifies an existing database paramaters.
 
-**Syntax:** editDatabase {option} {value}
+**Syntax:** editDatabase {option=value} ...
 
 {Option}: The name of the option to be modified.<br>
 {value}: The value to be applied to the option.<br>
 
-**Available Options:**
 
-ServerAddress: The server address.<br>
-ServerPort]: The server port.<br>
-ServerProtocol: The server protocol (default is Telnet).<br>
-ClientPort: The server port.<br>
-ClientProtocol: The server protocol (default is Telnet).<br>
-GameLetter: The letter for the game this database is for.<br>
-TW Passwort: This option has not released in TW2002, but it is here just in case.<br>
-GamePassword: The game password is a global password the Gameop can set on a gmae.<br>
-LoginName: The name that will be used for login.<br>
-Alias: The name that will be given to your character.<br>
-password: The password required to enter the game.<br>
-UseLoginScript: Specifies if a login script should be used.<br>
-LoginScript: The name of the login script.<br>
+ServerAddress - The name of the destination server.<BR>
+ServerPort - The port of the destination server (default=2002).<BR>
+ServerProtocal - The protocol of the destitution server (i.e. RLOGIN / Default = TELNET).<BR>
+ListenPort - The port for clients to connect to (Default = 2300)<BR>
+ServerProtocal - The protocol for client connections (always TELNET)<BR>
+UseLoginScript - Boolean to enable login script (Default = False)<BR>
+LoginScript - Name of the login script<BR>
+LoginName - The name used to login to the TWGS.<BR>
+Password' - The password used to login to the TWGS.<BR>
+GameLetter - The gameletter to select from the main menu<BR>
+IconFile - The icon file Name:Index to be displayed in the tray.<BR>
 
 **Notes:** The name and sectors options can only be set by the [[createDatabase]] command.
 
 **Example:**
 ```
-createDatabase ClassicTW-1 5000 twgs.classictw.com 2002
+createDatabase "ClassicTW-GAmeA" 30000 "twgs.classictw.com" "LoginName=Micro" "Password=Meow" "GameLetter=A"
+openDatabase "ClassicTW-GameA"
+connect
 
-editDatabase "LoginName" "Micro"
-editDatabase "Password" "Meow"
-editDatabase "GameLetter" "A"
-
+createDatabase "ClassicTW-GameB" 30000
+editDatabase "ClassicTW-GameB" "ServerAddress=twgs.classictw.com" "ServerPort=2002"
+editDatabase "ClassicTW-GameB" "LoginName=Micro" "Password=Meow" "GameLetter=A"
+openDatabase "ClassicTW-GameB"
 connect
 ```
