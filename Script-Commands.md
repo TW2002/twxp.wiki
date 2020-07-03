@@ -7,7 +7,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[branch]] - Tests a value and performs a conditional jump to a script label.
 +  [[clearAllAvoids]] - Removes all sectors from TWX's internal Avoid list.
 +  [[clearAvoid]] - Removes a single sector from TWX's internal Avoid list.
-+  [[clearGlobal]] - Clears all global variables from memory.
++  [[clearGlobals]] - Clears all global variables from memory.
 +  [[clearQuickText]] - Clears text snippets for [[echo]].
 +  [[clientMessage]] - Broadcast a block of formatted text to all connected telnet terminals.
 +  [[closeDatabase]] - Closes an existing database.
