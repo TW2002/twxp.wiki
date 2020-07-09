@@ -1,30 +1,22 @@
-Purpose: Checks to see if a file exists.
+Purpose: Checks to see if a label exists.
 
-Syntax: fileExists var {filename}
+Syntax: labelExists var {labelname}
 
 var: The variable to hold the result of the file check. This variable will be set to TRUE (1) if the file exists, or FALSE (0) if it does not.
 
-{filename}: The name of the file to check.
+{labelname}: The name of the label to check.
 
 
-
-Notes: This command is useful for finding out if a file exists before attempting to read from it.
+Notes: This command is useful for finding out if a label exists before attempting to jump to it.
 
 Example:
 ```
-# load bust list
-if ($BustFile <> "")
-  fileExists $exists $BustFile
+$Label := ":Meow"
 
-  if ($exists)
-    setArray $BustList SECTORS
-    setVar $i 1
-    read $BustFile $bust $i
-    while ($bust <> EOF)
-      setVar $BustList[$bust] 1
-      add $i 1
-      read $BustFile $bust $i
-    end
-  end
+labelExists $exists $Label
+if $exists
+    goto $Label
 end
+
+:Meow
 ```
