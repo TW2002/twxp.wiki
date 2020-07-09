@@ -15,18 +15,22 @@ Since mathematical and logical operators were introduced in v2.00, it is also po
 setVar $value ($value % 1)
 
 Example:
-
-calculate exactly how many trips we're making
-and how much we're carrying on our last trip
-
 ```delphi
-# Old style - will echo "7 % 4 = 3"
-setVar $trips 7
-modulus $trips 4
-echo "7 % 4 = " $trips
+# Calculate seconds and ms from a counter
+$ElapsedTime := 12345
 
-# Since modulas is also an operator, it is not necessary to use "setVar"
-$trips := 7
-echo "7 % 4 = " ($trips % 4)
+# Old style - before operators were supported
+setVar $SS $ElapsedTime 
+divide $SS 1000
+setVar $MS $ElapsedTime 
+modulus $MS 1000
+echo "Esapsed tiem is " $SS " seconds and " $MS " MS.*"
 
+# You can use operators to make this look much cleaner and easier to read.
+$SS := $ElapsedTime / 1000
+$MS := $ElapsedTime % 1000
+echo "Esapsed tiem is " $SS " seconds and " $MS " MS.*"
+
+# Either method has the same results and echoes:
+# Esapsed tiem is 12 Seconds and 345 MS.
 ```
