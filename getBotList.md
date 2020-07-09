@@ -8,6 +8,7 @@ Notes: The result is a formatted list of strings. Use [[getWord]] or [[cutText]]
 
 Example:
 ```
+#Send the list of bots over SubSpace.
 if CONNECTED
     send "'*[General] {" ActiveBotName "} - ListBots*" BotList ""
     waitfor "Command ["
