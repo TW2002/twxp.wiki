@@ -10,9 +10,9 @@ script ... (optional) - Specify one or more scripts to be executed after creatin
 
 **Example:**
 ```
-# Open an existing database
+# Open an new instance with a dayabase and script specified.
 openInstabce "ClassicTW-GameA.xdb" "Logon.ts"
 
-# Close the active database
+# Close the specified database
 closeInstabce "ClassicTW-GameA"
 ```
