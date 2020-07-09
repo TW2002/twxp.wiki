@@ -10,7 +10,7 @@ Start: The index of the found item where the search will start.
 Notes: You can use find on a sorted or unsorted array of strings.
 
 Example: 
-'''
+```
 # Create an array.
 $Names[1] := "Fleet Admiral Clausewitz"
 $Names[2] := "Captain Zyrain"
@@ -36,4 +36,4 @@ end
 
 :Done
 echo "That's all Folks!*"
-'''
+```
