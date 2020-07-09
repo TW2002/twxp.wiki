@@ -1,6 +1,6 @@
 Purpose: Finds the specified value in an array of strings.
 
-Syntax: Find <Array> <Value> <Index> [Start]
+Syntax: Find (Array) (Value) (Index) [Start]
 
 array: The source array to be searched.<BR>
 value: The value to search for.<BR>
