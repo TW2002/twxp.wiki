@@ -5,7 +5,7 @@ Syntax: Find (Array) (Value) (Index) [Start]
 array: The source array to be searched.<BR>
 value: The value to search for.<BR>
 Index: A var to hold the index of the found item.<BR>
-Start: The index of the found item where the search will start.<BR>
+Start (Optional): The index of the found item where the search will start.<BR>
 
 Notes: You can use find on a sorted or unsorted array of strings.
 
