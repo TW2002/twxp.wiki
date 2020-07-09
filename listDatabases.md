@@ -1,8 +1,8 @@
-**Purpose:** Deletes the specified database, configuration, and optionally script data.
+**Purpose:** Returns a list of all databases.
 
-**Syntax:** listDatabases {DatabaseArray}
+**Syntax:** listDatabases {Array}
 
-{DatabaseArray}: The array to hold the list of databases.
+Array: The array to hold the list of databases.
 
 **Notes: A variable matching the name of the array will be created to hold the count and size of the array. So if you named the array $array, then $array will equal the number of active scripts, $array[1] will be the name of the first script, $array[2] the second, and so on.
 
@@ -12,7 +12,7 @@
 listDatabases $db
 setVar $a 1
 while ($a <= $db)
-	deleteDatabase $db[$a] DELETEALL
+	deleteDatabase $db[$a] ScriptData
 	add $a 1
 end
 ```
