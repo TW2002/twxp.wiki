@@ -1,13 +1,39 @@
-FIND - Search TWX-DBase for Fighter/Port data
+Purpose: Finds the specified value in an array of strings.
 
-     find [f/nf/fp/p/de/ufde] [type] {sector} [port type]
+Syntax: Find <Array> <Value> <Index> [Start]
 
-     - [type]   =  [de]ad-end or 
-                   [f]igged or 
-                   [nf] no-fig or 
-                   [fp] figged port or 
-                   [p]ort or 
-                   [ufde] un-figged dead end
-     - {sector}    sector number that you need finder data on, 
-                   default is current sector
-     - [port type] port type (s)ell , (b)uy, or (x) either
+array: The source array.
+value: The value to search for.
+Index: A var to hold the index of the found item.
+Start: The index of the found item where the search will start.
+
+Notes: You can use find on a sorted or unsorted array of strings.
+
+Example: 
+'''
+# Create an array.
+$Names[1] := "Fleet Admiral Clausewitz"
+$Names[2] := "Captain Zyrain"
+$Names[3] := "Captain Wilson"
+$Names[4] := "Admiral Nelson"
+
+# Search for the all occurances of "Captain".
+$Start := 1
+while True
+    find $Names "Captain" $Index $Start
+
+    if $Index = 0 
+        # Find will return 0 if no matches were found.
+        goto :Done
+    else
+        # Display the start index and matchine item.
+        echo $Start " : " $Names[$Index] " found.*"
+    end
+
+    # Increment the start index.
+    $Start++
+end
+
+:Done
+echo "That's all Folks!*"
+'''
