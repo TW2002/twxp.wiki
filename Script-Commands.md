@@ -81,7 +81,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[mergeText]] - Concatenates two text values together to form one.
 +  [[modulus]] - Calculates the remainder of a division operation.
 +  [[multiply]] - Performs mathematical multiplication on a variable.
-+  [[openDatabases]] - opens an existing database for use.
++  [[openDatabase]] - opens an existing database for use.
 +  [[openInstance]] - opens a new instance of TWXP.
 +  [[openMenu]] - Activates an existing script menu or TWX Terminal Menu option.
 +  [[or]] - Performs a logical 'OR' on a variable.
