@@ -22,7 +22,7 @@ findAll $Names $Found "Admiral"
 sort $Found $Sorted
 
 # Display the results.
-echo "Found " $Sorted " matchin items.*"
+echo "Found " $Sorted " matching items.*"
 $i := 1
 while $i <= $Sorted
     echo $Sorted[$i] "*"
