@@ -4,7 +4,9 @@ Syntax: getTimer var
 
 var: A variable to hold the tick count.
 
-Notes: The result of this command is a 64-bit Integer. To measure the duration of an event in seconds, you will need to know the CPU speed in Hz. To simply compare routines to see which is faster, there is no reason to do the conversion to seconds. Merely get the duration for the first routine, then for the second routine, and whichever has the smaller number of Ticks for the interval is the faster routine.
+Notes: Use [StartTimer] and [StopTimer] as an easier way to get performance measurements in MilliSeconds.
+
+The result of this command is a 64-bit Integer. To measure the duration of an event in seconds, you will need to know the CPU speed in Hz. To simply compare routines to see which is faster, there is no reason to do the conversion to seconds. Merely get the duration for the first routine, then for the second routine, and whichever has the smaller number of Ticks for the interval is the faster routine.
 ```
 Example:
 
