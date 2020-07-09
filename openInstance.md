@@ -1,6 +1,6 @@
 **Purpose:** Opens the specified instance and optionally runs one or more scripts..
 
-**Syntax:** openInstabce <Database> <script> ...
+**Syntax:** openInstabce [Database] [script] ...
  
 Database (optional) - The name of the database to open after creating instance.
 
