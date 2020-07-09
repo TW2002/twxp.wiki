@@ -4,7 +4,7 @@ Syntax: modulus var {value}
 
 var: The variable that will devide by the value.
 
-{value}: The amount the variable will be devided by (must be a number).
+{value}: The amount the variable will be devided by (must be a number <> 0).
 
 
 
