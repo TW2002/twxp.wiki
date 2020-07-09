@@ -1,6 +1,6 @@
 Purpose: Finds all occurrences of the specified value in an array of strings.
 
-Syntax: FindAll <SourceArray> <FoundArray>
+Syntax: FindAll [SourceArray] [FoundArray]
 
 SourceArray: The source array to be searched.<BR>
 FoundArray: An array to hold the resulting list of found items.<BR>
