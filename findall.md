@@ -1,4 +1,4 @@
-Purpose: Finds the specified value in an array of strings.
+Purpose: Finds all occurrences of the specified value in an array of strings.
 
 Syntax: FindAll <SourceArray> <FoundArray>
 
