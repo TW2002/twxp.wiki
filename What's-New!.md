@@ -39,7 +39,8 @@ your grid, library commands are your answer.
 +  [[deleteDatabase]] - Deletes an existing database, configuration, and optionally script data.
 +  [[dirExists]] - Checks to see if a directory exists.
 +  [[editDatabase]] - Edits the details of an existing database.
-+  [[find]] - Finds the specified value in s sorted array.
++  [[find]] - Finds the specified value in an array.
++  [[findall]] - Returns an array of all matching strings.
 +  [[getBotList]] - Retrieves a list of all available Bots.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[labelExists]] -  Checks to see if a label exists.
