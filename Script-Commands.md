@@ -26,7 +26,8 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[echo]] - Prints text to all connected telnet terminals.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[fileExists]] - Checks to see if a file exists.
-+  [[find]] - Finds the specified value in s sorted array.
++  [[find]] - Finds the specified value in an array.
++  [[findall]] - Returns an array of all matching strings.
 +  [[format]] - Formats a string for display.
 +  [[getAllCourses]] - Populates an array with coarse plots from a specified sector.
 +  [[getBotList]] - Retrieves a list of all available Bots.
