@@ -36,7 +36,7 @@ your grid, library commands are your answer.
 +  [[closeInstance]] - Closes a new instance of TWXP.
 +  [[copyDatabase]] - Copies an existing database with the specified name.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
-+  [[deleteDatabase]] - Deletes an existing database, configuration, and optionally script data.
++  [[deleteDatabase]] - Deletes an existing database.
 +  [[dirExists]] - Checks to see if a directory exists.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[find]] - Finds the specified value in an array.
@@ -52,7 +52,7 @@ your grid, library commands are your answer.
 +  [[resetDatabase]] - Resets an existing database for a Re-Bang or Script Testing.
 +  [[reqVersion]] - Will halt script if the TWX version is to old.
 +  [[saveGlobal]] - Saves a variable to a global array.
-+  [[setAutoTrigger]] - Creates a trigger that will respond to the event instead of jumping to a label.
++  [[setAutoTrigger]] - Creates a trigger that will respond to the event.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
 +  [[sort]] - Sorts a one dimensional array of strings.
 +  [[startTimer]] - Starts a performance timer.
