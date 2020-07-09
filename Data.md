@@ -9,7 +9,7 @@
 + [[DISP]] - Displays current sector
 + [[DSCAN]] - Displays Density scans
 + [[FIGS]] - Refreshes deployed Fighter List
-+ [[FIND]] - Search TWX-DBase for Fighter/Port data
++ [[FIND|Mombot-Find]] - Search TWX-DBase for Fighter/Port data
 + [[GETVAR]] - Reads Bots Local Vairables
 + [[HOLO]] - Displays Long Range scans
 + [[LIMPS]] - Refreshes Deployed Limpet List
