@@ -1,6 +1,6 @@
 **Purpose:** Stops a performance timer and returns the elapsed miliseconds.
 
-**Syntax:** startTimer Var
+**Syntax:** stopTimer Var
 
 Var: A variable that was started with [[startTimer]]. This var is also used to return the elapsed time in miliseconds.
 
