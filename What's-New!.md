@@ -56,7 +56,7 @@ your grid, library commands are your answer.
 +  [[setDeafClients]] - Sets the deaf status on all clients.
 +  [[sort]] - Sorts a one dimensional array of strings.
 +  [[startTimer]] - Starts a performance timer.
-+  [[stopAll] - Stops all running scripts optionally including system scripts.
++  [[stopAll]] - Stops all running scripts optionally including system scripts.
 +  [[stopTimer]] - Stops a performance timer, and returns the time elapsed.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
