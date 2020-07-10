@@ -126,7 +126,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[splitText]] - Splits a string into an array of words.
 +  [[startTimer]] - Starts a performance timer.
 +  [[stop]] - Terminates an active script.
-+  [[stopAll] - Stops all running scripts optionally including system scripts.
++  [[stopAll]] - Stops all running scripts optionally including system scripts.
 +  [[stopTimer]] - Stops a performance timer, and returns the time elapsed.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[stripText]] - Removes a character or sub-string from a variable.
