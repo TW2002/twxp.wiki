@@ -9,9 +9,9 @@ Notes:
 
 Example:
 ```delphi
-setVar $StringANSI  ANSI_1 & "This " & ANSI_2 & "is " & ANSI_3 & "an " & ANSI_4 & "ANSI " & ANSI_5 & "String " 
+setVar $StringANSI  "~BThis ~Cis ~Dan ~FANSI ~GString " 
 
 stripANSI $StringText $StringANSI  
 
-echo $StringANSI "*" ANSI_7
+echo $StringANSI "*~0"
 echo $StringText "*"
