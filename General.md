@@ -15,7 +15,7 @@
 + [[REBOOT]] - Reloads Mombot.
 + [[RELOG]] - Toggle On or Off Bot's Relog.
 + [[SUBSPACE]] - Sets the subspace channel.
-+ [[SWITCHBOT]] - Switch to the specified bot or the next bot in the config.
++ [[SWITCHBOT|Mombot SwitchBot]] - Switch to the specified bot or the next bot in the config.
 + [[TOPOFF]] - Fills a ship with fighters using the sector figs.
 + [[TOW]] - Locks a Tow onto target empty ship.
 + [[TWARP]] - Transwarps to target sector, will land on planet # if possible
