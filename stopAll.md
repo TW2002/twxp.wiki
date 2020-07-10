@@ -1,0 +1,1 @@
+Stops all running scripts optionally including system scripts.
