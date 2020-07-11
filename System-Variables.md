@@ -114,7 +114,7 @@ The following system variables were added in 2.06 for QuickStats information. Th
 
 Additional system variables added in 2.06
 
-+   GAMEDATA - returns the directory for game data (i.e. data\ClassicTW-GameA).
++   GAMEDATA - returns the directory for game data (i.e. \data\ClassicTW-GameA\).
 +   BOTLIST- returns a list of available bots from twxp.cfg.
 +   ACTIVEBOT  - returns the alias of the currently active bot.
 +   ACTIVEBOTDIR - returns the base directory of the currently active bot.
