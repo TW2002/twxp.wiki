@@ -7,6 +7,7 @@
 + [[RLogin Support]] - Connect to a TWGS that is listening for RLogin connections.
 + [[Remote Connections]] - Connect to proxy from multiple remote locations.
 + [[Streaming Mode]] - Obfuscate sector numbers for live streaming.
++ [[Text to CP437|Echo]] - Text to CP437 conversion to Echo for drawing menus.
 
 <!-- # Library Commands
 
