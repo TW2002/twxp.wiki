@@ -1,8 +1,11 @@
 Purpose: Prints text to all connected telnet terminals.
 
-Syntax: echo {values...}
+Syntax: echo {CP437} {[value] values...}
 
-{values...}: A series of values containing the text to be echoed.
+{CP437}: Will convert Text to CP437 if True.
+{[value] values...}: A series of values containing the text to be echoed.
+
+Note: CP437 will convert ascii menu boxes to CP437 drawing chars
 
 
 
