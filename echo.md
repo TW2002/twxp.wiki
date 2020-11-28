@@ -27,8 +27,7 @@ $msg &= "| <4> Run             |*"
 $msg &= "\=====================/**"
 #echo CP437 $msg
 ```
-
-![image](https://user-images.githubusercontent.com/74340253/100493580-c7b02100-30fd-11eb-9fe2-73b928385c33.png)
+![image](https://user-images.githubusercontent.com/74340253/100493635-82d8ba00-30fe-11eb-94a2-18fbd88f3cdd.png)
 
 Example:
 ```
