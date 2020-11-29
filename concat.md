@@ -1,7 +1,7 @@
 Purpose: Combines the text from multiple strings into a single string.
 This command is similar to [[MergeText]] which can combine two strings.
 
-Syntax: modulus var {value...} 
+Syntax: concat var {value...} 
 
 var: The variable to hold the resulting string.
 
