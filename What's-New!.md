@@ -35,6 +35,7 @@ your grid, library commands are your answer.
 +  [[clearQuickText]] - Clears text snippets for [[echo]].
 +  [[closeDatabase]] - Closes an the active database.
 +  [[closeInstance]] - Closes a new instance of TWXP.
++  [[concat]] - Combines the text from multiple strings into a single string.
 +  [[copyDatabase]] - Copies an existing database with the specified name.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
 +  [[deleteDatabase]] - Deletes an existing database.
