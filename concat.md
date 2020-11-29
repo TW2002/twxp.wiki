@@ -1,4 +1,5 @@
 Purpose: Combines the text from multiple strings into a single string.
+
 This command is similar to [[MergeText]] which can combine two strings.
 
 Syntax: concat var {value...} 
