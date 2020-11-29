@@ -13,6 +13,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[closeDatabase]] - Closes an existing database.
 +  [[closeInstance]] - Closes a new instance of TWXP.
 +  [[closeMenu]] - Closes the open TWX menu.
++  [[concat]] - Combines the text from multiple strings into a single string.
 +  [[connect]] - Connects TWX Proxy to a remote server.
 +  [[copyDatabase]] - Copies an existing database with the specified name.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
