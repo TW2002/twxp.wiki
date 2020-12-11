@@ -14,6 +14,11 @@ Notes: This command attempts to read a line of text from a file. If the file doe
 
 Example:
 ```
+```
+# Create a var to hold file name. The system var GAMEDATA points to 
+# the TWXP\DATA\MyGame folder which is created for each game.
+$BustFile := GAMEDATA & "busts.txt"
+
 # load bust list
 if ($BustFile <> "")
   fileExists $exists $BustFile
