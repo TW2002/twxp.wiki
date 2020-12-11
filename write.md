@@ -12,7 +12,8 @@ Notes: This command can be used to store a line of text at the end of a file. If
 
 Example:
 ```
-# Create a var to hold file name. The system var GAMEDATA points to the TWXP\DATA\MyGame folder which is created for each game.
+# Create a var to hold file name. The system var GAMEDATA points to 
+# the TWXP\DATA\MyGame folder which is created for each game.
 $file := GAMEDATA & "MyFile.txt"
 
 Write data to the file:
