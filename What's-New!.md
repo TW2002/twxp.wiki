@@ -47,6 +47,7 @@ your grid, library commands are your answer.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[labelExists]] -  Checks to see if a label exists.
 +  [[listDatabases]] - Retrieves a list of available databases.
++  [[listGlobals]] - Retrieves a list of global names and values.
 +  [[loadGlobal]] - Loads a variable from a global array.
 +  [[modulus]] - Calculates the remainder of a division operation.
 +  [[openDatabase]] - opens an existing database for use.
