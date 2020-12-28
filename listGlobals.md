@@ -2,7 +2,7 @@ Purpose: Retrieves a list of all available Bots.
 
 Syntax: listGlobals $names $values
 
-names  : A variable to hold the array of global names.
+names  : A variable to hold the array of global names. <br>
 values : A variable to hold the array of global values .
 
 Notes: 
