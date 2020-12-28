@@ -72,6 +72,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[listActiveScripts]] - Populates a user-specified array with a list of currently active scripts.
 +  [[listAvoids]] - Populates a user-specified array with the list of internal Avoided sectors.
 +  [[listDatabases]] - Retrieves a list of available databases.
++  [[listGlobals]] - Retrieves a list of global names and values.
 +  [[listSectorParameters]] - Populates an array with the list of Sector Parameters for a sector.
 +  [[load]] -Loads a script from a file.
 +  [[loadGlobal]] - Loads a variable from a global array without all that mucking around in INI files.
