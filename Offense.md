@@ -1,5 +1,6 @@
 **Commands**
 + [[CAP]] - Ship Capture Command
++ [[KAZI]] - Automates Planet Invasion
 + [[HKILL]] - Holo Kill 
 + [[KILL]] -  Current Sector Kill Command
 + [[PE]] - Photon, Enter
