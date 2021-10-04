@@ -1,4 +1,5 @@
 **Commands**
++ [[MAX]] - Upgrades a Port in sector to its maximum
 + [[MEGA]] - Attempts A Mega Rob
 + [[NEG]] - Planet Negotiate Trade Agrement
 + [[PPT]] - Paired Port Trade
