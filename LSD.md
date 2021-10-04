@@ -34,10 +34,10 @@ Dock_Shopper
      <3> Shields                    140:
       ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
 
- <G> Buy Ship(s): Must Run StandAlone Version
- <Y> Tow & Outfit Another Ship
- <Z> Max Out Ship On Everything!
- <V> Name Of Bot To Command : ant
+     <G> Buy Ship(s): Must Run StandAlone Version
+     <Y> Tow & Outfit Another Ship
+     <Z> Max Out Ship On Everything!
+     <V> Name Of Bot To Command : ant
           ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
            X - Execute    Q - Quit
 
