@@ -10,6 +10,7 @@
 + [[BBB]] - Buys minimum Ore/Org/Equip for experience.
 + [[FURB]] - Buys and delivers a Ship to a Corpy to attack
 + [[MERCH]] - Visits all ports in grid and sells organics
++ [[SALESMAN]] - Visits all ports in grid and trades
 + [[SDT]] - Steal Dump Transport
 + [[SST]] - Sell, Steal, Transport
 + [[TBUST]] - Bust planets for experience
