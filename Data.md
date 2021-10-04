@@ -26,6 +26,7 @@
 + [[STATUS]] - Reports information about bot
 + [[STORESHIP]] - Adds ship data to ship data file
 + [[TIME]] - Displays systems local time
++ [[UPDATE]] - checks deployment lists for figs, limps, armids & cim 10,000
 
 **Modes**
 + [[SENTINEL]] - does cim hunting and checks clv for changes
