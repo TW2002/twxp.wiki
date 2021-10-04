@@ -2,15 +2,15 @@ Salesman
 
         Visits all ports in grid and buys fuel.  It also sells & buys organics and equipment.  
 
-        salesman [min port product] ({neg}otiate OR {hold}byhold) {docim} {upgradefuel}"
+              salesman [min port product] ({neg}otiate OR {hold}byhold) {docim} {upgradefuel}"
 
-        Options:
+              Options:
 
-        {neg/hold}    Determines planet negotiate or hold selling"
-        {docim}       Does cim before starting route"
-        {upgradefuel} Upgrades fuel ports selling fuel"
-        {nohaggle}    Doesn't haggle when buying product"
-        {sellfuel}    Sells fuel during travels"
-        {grid}    Surround grid as you go"
-        {rob}    Rob ports after buying down"
-        {upgrade}    Slowly upgrade each port as it goes"
+              {neg/hold}    Determines planet negotiate or hold selling"
+              {docim}       Does cim before starting route"
+              {upgradefuel} Upgrades fuel ports selling fuel"
+              {nohaggle}    Doesn't haggle when buying product"
+              {sellfuel}    Sells fuel during travels"
+              {grid}    Surround grid as you go"
+              {rob}    Rob ports after buying down"
+              {upgrade}    Slowly upgrade each port as it goes"
