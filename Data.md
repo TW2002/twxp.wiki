@@ -24,6 +24,7 @@
 + [[SETVAR]] - Set Bots Local Variables
 + [[SLIST]] - Scans Active-Ships and sends output
 + [[STATUS]] - Reports information about bot
++ [[STORESHIP]] - Adds ship data to ship data file
 + [[TIME]] - Displays systems local time
 
 **Modes**
