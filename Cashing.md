@@ -1,4 +1,5 @@
 **Commands**
++ [[BUST]] - Busts planets for experience
 + [[CLEARBUSTS]] - Clears Busts
 + [[MAX]] - Upgrades a Port in sector to its maximum
 + [[MEGA]] - Attempts A Mega Rob
