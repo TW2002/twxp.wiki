@@ -1,59 +1,37 @@
-                 <<<< update >>>>
+Update
 
-   
+          update {figs} {limps} {armids} {cim}
 
-      update {figs} {limps} {armids} {cim}
+Checks deployment lists and sets sector parameters.  Shows differences since last update.
 
-        
-
-          Checks deployment lists and sets sector
-
-          parameters.  Shows differences since last
-
-          update
-
-          
-
-          {figs} - fighter refresh
+         {figs} - fighter refresh
 
          {limps} - limpet refresh, including active
 
-        {armids} - armid refresh
+         {armids} - armid refresh
 
-           {cim} - will refresh port and warp info
+         {cim} - will refresh port and warp info
 
-                  
 
          update {cim} {upgrade level} {warps}   
 
-                                  
+         Options:
 
-          Options:
+         {upgrade level} - Amount on port to be considered upgraded.  (default 10,000)
 
-                {upgrade level} - Amount on port to  
+         {warps}  - Perform warp data instead of port CIM
 
-                                  be considered upgraded
 
-                                  (default 10,000)
+         Examples:            
 
-                                                 
+         >update figs limps armids      
 
-                       {warps}  - Perform warp data  
+         >update                 
 
-                                  instead of port CIM
+         >update cim warps     
 
-                                  
+         >figs             
 
-          Examples:            
+         >limps            
 
-                 >update figs limps armids      
-
-                 >update                 
-
-                 >update cim warps     
-
-                 >figs             
-
-                 >limps            
-
-                 >cim 10000     
+         >cim 10000     
