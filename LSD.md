@@ -2,7 +2,8 @@ Dock_Shopper
 
       LoneStar's Dock Shopper (Back End) - MOMBot Version
 
-      The "LSD" command does not work in the MOMBot v4.7 but you can get to LoneStar's Dock Shopper from the command line:
+      The "LSD" command does not work in the MOMBot v4.7 but you can get to LoneStar's Dock Shopper from 
+      the command line:
 
             >_dock_shopper 
 
