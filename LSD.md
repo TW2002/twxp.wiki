@@ -33,6 +33,7 @@ Dock_Shopper
      <2> Figs                       209:
      <3> Shields                    140:
       ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
  <G> Buy Ship(s): Must Run StandAlone Version
  <Y> Tow & Outfit Another Ship
  <Z> Max Out Ship On Everything!
