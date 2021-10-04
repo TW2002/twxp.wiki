@@ -1,7 +1,7 @@
 **Commands**
 + [[MEGA]] - Attempts A Mega Rob
 + [[NEG]] - Planet Negotiate Trade Agrement
-+ [[PPT]] - Paired Port Trade
++ [[PPT]] - Prioritizes good ports
 + [[ROB]] - Attempts to Rob credits from port in Sector
 + [[TRADE]] - Will haggle at any port for equip buy or sell
 + [[TRICON]] - Will Play Tricon until Win or Rounds Hit
