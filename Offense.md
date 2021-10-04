@@ -3,6 +3,7 @@
 + [[KAZI]] - Automates Planet Invasion
 + [[HKILL]] - Holo Kill 
 + [[KILL]] -  Current Sector Kill Command
++ [[HTORP]] - Holo Photon
 + [[PE]] - Photon, Enter
 + [[PED]] - Photon, Enter, Defend 
 + [[PEL]] - Photon, Enter, Land
