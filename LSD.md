@@ -10,10 +10,10 @@ Dock_Shopper
                  Dock_Shopper
 
       ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
-          LoneStar's StarDock Shopper
-           Mind ()ver Matter Edition
-            Emporium Daily Specials
-                  Version 4.0
+         LoneStar's StarDock Shopper
+          Mind ()ver Matter Edition
+           Emporium Daily Specials
+                 Version 4.0
       ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
 
      <A> Atomic Detonators        15000:
