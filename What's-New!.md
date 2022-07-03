@@ -38,12 +38,14 @@ your grid, library commands are your answer.
 +  [[concat]] - Combines the text from multiple strings into a single string.
 +  [[copyDatabase]] - Copies an existing database with the specified name.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
++  [[dateTimeDiff]] - Gets the difference between two Unix/Julian Datetimes.
 +  [[deleteDatabase]] - Deletes an existing database.
 +  [[dirExists]] - Checks to see if a directory exists.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[find]] - Finds the specified value in an array.
 +  [[findall]] - Returns an array of all matching strings.
 +  [[getBotList]] - Retrieves a list of all available Bots.
++  [[getDateTime]] - Retrieves the current Unix/Julian Datetime.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[labelExists]] -  Checks to see if a label exists.
 +  [[listDatabases]] - Retrieves a list of available databases.
