@@ -7,7 +7,7 @@
 {EndDateTime}: The endinging Unix/Julian DateTime to be compared.
 [DatePart]: OPtionally specify which part of the date you want ("Days","Hours","Mins","Secs")
 
-Notes: You can obtain a Unix/Julian DateTime from Unix/Julian DateTime and Store it for later use.
+Notes: You can obtain a Unix/Julian DateTime from [[getDateTime]] and Store it for later use.
 
 **Example:**
 ```
