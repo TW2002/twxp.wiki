@@ -19,6 +19,8 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
 +  [[cutLengths]] - Cuts the lengths of an array of strings.
 +  [[cutText]] - Cuts a value out of a piece of text.
++  [[deleteDatabase]] - Deletes an existing database.
++  [[dateTimeDiff]] - Gets the difference between two Unix/Julian Datetimes.
 +  [[delete]] - Deletes a file.
 +  [[deleteDatabase]] - Deletes an existing database, configuration, and optionally script data.
 +  [[dirExists]] - Checks to see if a directory exists.
@@ -36,6 +38,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[getConsoleInput]] - Get input from a connected terminal without sending it.
 +  [[getCourse]] - Internally calculates a warp course using warp data in the TWX Proxy database.
 +  [[getDate]] - Retrieves the date and stores it in a variable.
++  [[getDateTime]] - Retrieves the current Unix/Julian Datetime.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[getDirList]] - Gets a list of files from a directory.
 +  [[getDistance]] - Internally calculates the distance between two sectors.
