@@ -19,7 +19,6 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
 +  [[cutLengths]] - Cuts the lengths of an array of strings.
 +  [[cutText]] - Cuts a value out of a piece of text.
-+  [[deleteDatabase]] - Deletes an existing database.
 +  [[dateTimeDiff]] - Gets the difference between two Unix/Julian Datetimes.
 +  [[delete]] - Deletes a file.
 +  [[deleteDatabase]] - Deletes an existing database, configuration, and optionally script data.
@@ -27,6 +26,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[disconnect]] - Disconnects TWX Proxy from the remote server.
 +  [[divide]] - Performs mathematical division on a variable.
 +  [[echo]] - Prints text to all connected telnet terminals.
++  [[echoEx]] - Ectended version of [[echo]]. Converts ASCII boxes to CP437.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[fileExists]] - Checks to see if a file exists.
 +  [[find]] - Finds the specified value in an array.
