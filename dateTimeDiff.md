@@ -22,15 +22,15 @@ getDateTime $End
 
 # Compare the two DateTimes, returns 'dd:hh:mm:ss'.
 dateTimeDiff $Diff $Start $End
-echo $Diff & "*"
+echo $Diff "*"
 
 # You can also specift the part of the date you want.
 dateTimeDiff $Diff $Start $End "Days"
-echo $Diff & "*"
+echo $Diff "*"
 dateTimeDiff $Diff $Start $End "Hours"
-echo $Diff & "*"
+echo $Diff "*"
 dateTimeDiff $Diff $Start $End "Mins"
-echo $Diff & "*"
+echo $Diff "*"
 dateTimeDiff $Diff $Start $End "Secs"
-echo $Diff & "*"
+echo $Diff "*"
 ```
