@@ -24,7 +24,7 @@ getDateTime $End
 dateTimeDiff $Diff $Start $End
 echo $Diff "*"
 
-# You can also specift the part of the date you want.
+# You can also specify the part of the date you want.
 dateTimeDiff $Diff $Start $End "Days"
 echo $Diff "*"
 dateTimeDiff $Diff $Start $End "Hours"
