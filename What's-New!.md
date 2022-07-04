@@ -7,7 +7,6 @@
 + [[RLogin Support]] - Connect to a TWGS that is listening for RLogin connections.
 + [[Remote Connections]] - Connect to proxy from multiple remote locations.
 + [[Streaming Mode]] - Obfuscate sector numbers for live streaming.
-+ [[Text to CP437|Echo]] - Text to CP437 conversion to Echo for drawing menus.
 
 <!-- # Library Commands
 
@@ -28,6 +27,12 @@ your grid, library commands are your answer.
 +  [[getQuickStats]] - Updates stats from the '/' command.
 +  [[gridKill|Not Implimented]] - You wish :)  -->
 
+# Commands Added in 2.07
+
++  [[dateTimeDiff]] - Gets the difference between two Unix/Julian Datetimes.
++  [[EchoEx]] - Extended version of [[echo]]. Converts ASCII boxes to CP437..
++  [[getDateTime]] - Retrieves the current Unix/Julian Datetime.
+
 # Commands Added in 2.06
 
 +  [[addQuickText]] - Sets text snippets for [[echo]].
@@ -38,14 +43,12 @@ your grid, library commands are your answer.
 +  [[concat]] - Combines the text from multiple strings into a single string.
 +  [[copyDatabase]] - Copies an existing database with the specified name.
 +  [[createDatabase]] - Creates a new database with the specified name and size.
-+  [[dateTimeDiff]] - Gets the difference between two Unix/Julian Datetimes.
 +  [[deleteDatabase]] - Deletes an existing database.
 +  [[dirExists]] - Checks to see if a directory exists.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[find]] - Finds the specified value in an array.
 +  [[findall]] - Returns an array of all matching strings.
 +  [[getBotList]] - Retrieves a list of all available Bots.
-+  [[getDateTime]] - Retrieves the current Unix/Julian Datetime.
 +  [[getDeafClients]] - Retrieves the status of any deaf clients.
 +  [[labelExists]] -  Checks to see if a label exists.
 +  [[listDatabases]] - Retrieves a list of available databases.
