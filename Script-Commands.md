@@ -26,7 +26,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[disconnect]] - Disconnects TWX Proxy from the remote server.
 +  [[divide]] - Performs mathematical division on a variable.
 +  [[echo]] - Prints text to all connected telnet terminals.
-+  [[echoEx]] - Ectended version of [[echo]]. Converts ASCII boxes to CP437.
++  [[echoEx]] - Extended version of [[echo]]. Converts ASCII boxes to CP437.
 +  [[editDatabase]] - Edits the details of an existing database.
 +  [[fileExists]] - Checks to see if a file exists.
 +  [[find]] - Finds the specified value in an array.
