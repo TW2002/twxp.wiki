@@ -1,33 +1,12 @@
 Purpose: Prints text to all connected telnet terminals.
 
-Syntax: echo {CP437} {[value] values...}
+Syntax: echo {[value] values...}
 
-{CP437}: Will convert Text to CP437 if present.
 {[value] values...}: A series of values containing the text to be echoed.
 
-Note: CP437 will convert ascii menu boxes to CP437 drawing chars.
+Note: If you would like to convert ascii menu boxes to CP437 drawing chars use [[echoEx]].
 
 Notes: This command is the primary way of displaying text in connected clients without sending it to the server. Using this command, you can output data from your script, create menus, etc.
-
-Example:
-```
-$msg := "*/---------------------\*"
-$msg &= "|  Single Line Menu   |*"
-$msg &= "| ------------------- |*"
-$msg &= "| <1> Meow            |*"
-$msg &= "| <2> Purr            |*"
-$msg &= "\---------------------/**"
-echo CP437 $msg
-
-$msg := "*/=====================\*"
-$msg &= "|  Double Line Menu   |*"
-$msg &= "| =================== |*"
-$msg &= "| <3> Hiss            |*"
-$msg &= "| <4> Run             |*"
-$msg &= "\=====================/**"
-#echo CP437 $msg
-```
-![image](https://user-images.githubusercontent.com/74340253/100493635-82d8ba00-30fe-11eb-94a2-18fbd88f3cdd.png)
 
 Example:
 ```
@@ -45,7 +24,7 @@ if ($Product <> 1) and ($Product <> 2) and ($Product <> 3)
 end
 ```
 
-Additional Notes (From Shadow):
+Additional Notes:
 
 A lot of people believe that the following two lines of code do the same thing in TWX (and would be forgiven for thinking that, since the reasons why they don't are not obvious):
 
