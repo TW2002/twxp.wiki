@@ -16,7 +16,7 @@ $msg &= "| ------------------- |*"
 $msg &= "| <1> Meow            |*"
 $msg &= "| <2> Purr            |*"
 $msg &= "\---------------------/**"
-echo CP437 $msg
+echoEx $msg
 
 $msg := "*/=====================\*"
 $msg &= "|  Double Line Menu   |*"
@@ -24,7 +24,7 @@ $msg &= "| =================== |*"
 $msg &= "| <3> Hiss            |*"
 $msg &= "| <4> Run             |*"
 $msg &= "\=====================/**"
-#echo CP437 $msg
+#echoEx $msg
 ```
 ![image](https://user-images.githubusercontent.com/74340253/100493635-82d8ba00-30fe-11eb-94a2-18fbd88f3cdd.png)
 
