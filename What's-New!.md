@@ -30,6 +30,7 @@ your grid, library commands are your answer.
 # Commands Added in 2.07
 
 +  [[dateTimeDiff]] - Gets the difference between two Unix/Julian Datetimes.
++  [[dateTimeToStr]] - Converts a Unix/Julian Datetimes to strring with an optional forrmat.
 +  [[EchoEx]] - Extended version of [[echo]]. Converts ASCII boxes to CP437..
 +  [[getDateTime]] - Retrieves the current Unix/Julian Datetime.
 
