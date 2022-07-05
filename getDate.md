@@ -1,7 +1,7 @@
 
 Purpose: Retrieves the date and stores it in a variable.
 
-Syntax: getDate var
+Syntax: getDate var [{format}]
 
 var: A variable that will contain the current date.
 
