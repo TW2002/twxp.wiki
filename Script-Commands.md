@@ -20,6 +20,7 @@ Many of these commands exist only for internal use or backwards compatibility.
 +  [[cutLengths]] - Cuts the lengths of an array of strings.
 +  [[cutText]] - Cuts a value out of a piece of text.
 +  [[dateTimeDiff]] - Gets the difference between two Unix/Julian Datetimes.
++  [[dateTimeToStr]] - Converts a Unix/Julian Datetimes to strring with an optional forrmat.
 +  [[delete]] - Deletes a file.
 +  [[deleteDatabase]] - Deletes an existing database, configuration, and optionally script data.
 +  [[dirExists]] - Checks to see if a directory exists.
