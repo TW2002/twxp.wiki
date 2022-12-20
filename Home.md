@@ -6,11 +6,11 @@ Originally written by Remco Mulder (Xide), [TWXProxy](https://github.com/MicroBl
 
 Special thanks to *Steven Ruzicka (aka Mind Dagger)* for helping me get setup, I am now able to compile TWX Proxy
 
-## Mega Installer
+## TWX Proxy 2.7 is Here!
 
-Installing TWX Proxy has never been easier, thanks to the TWX Proxy MEGA INSTALLER!!!
+Installing TWX Proxy has never been easier, thanks to the TWX Proxy installers!!!
 
-[http://microblaster.net/files/twxp/twxproxy26.msi](http://microblaster.net/files/twxp/twxproxy26.msi)
+- TWX Proxy 2.07.00a - With new Quick Script Loader! [TWXP27-Pre1.msi(https://github.com/TW2002/twxp/blob/master/msi/TWXP27-Pre1.msi)]
 
  - TWX Proxy 2.06.06a - With new Quick Script Loader!
  - Over 350+ public scripts just to get you started.
