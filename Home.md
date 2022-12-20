@@ -10,9 +10,9 @@ Special thanks to *Steven Ruzicka (aka Mind Dagger)* for helping me get setup, I
 
 Installing TWX Proxy has never been easier, thanks to the TWX Proxy installers!!!
 
-- TWX Proxy 2.07.00a - With new Quick Script Loader! [TWXP27-Pre1.msi(https://github.com/TW2002/twxp/blob/master/msi/TWXP27-Pre1.msi)]
+- TWX Proxy 2.07.00a - With new Quick Script Loader! [TWXP27-Pre1.msi](https://github.com/TW2002/twxp/blob/master/msi/TWXP27-Pre1.msi)
 
- - TWX Proxy 2.06.06a - With new Quick Script Loader!
+
  - Over 350+ public scripts just to get you started.
  - Mombot 4.02p - An ALL new public mombot!
  - Mombot 3.1045 - For those that don't like change!
