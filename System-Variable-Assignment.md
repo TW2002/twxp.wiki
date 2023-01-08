@@ -51,11 +51,12 @@ PORT.EQU[$Index] := 5000
 PORT.PERC_ORE[$Index] := 100
 PORT.PERC_ORG[$Index] := 100
 PORT.PERC_EQU[$Index] := 100
+# Note: Buy values are set by the port class. 
 #PORT.BUY_ORE[$Index] := TRUE
 #PORT.BUY_ORG[$Index] := YES
 #PORT.BUY_EQU[$Index] := 1
 PORT.UPDATED[$Index] := $Today & " " & $Now
 # Note: Port will not be displayed unless it has a Name, Class (1-8), and an Updated Date.
-#PORT.UPDATED[$Index] := "01/01/2023 08:00:00"
+PORT.UPDATED[$Index] := "01/01/2023 08:00:00"
 
 ~~~
