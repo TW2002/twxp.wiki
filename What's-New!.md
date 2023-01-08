@@ -8,7 +8,7 @@
 + [[Remote Connections]] - Connect to proxy from multiple remote locations.
 + [[Streaming Mode]] - Obfuscate sector numbers for live streaming.
 + [[Database Resizing]] - You can now resize a database.
-+ [[System Variable Assignment]] - You can now assign values to support System Variables.
++ [[System Variable Assignment]] - You can now assign values to supported System Variables.
 
 <!-- # Library Commands
 
