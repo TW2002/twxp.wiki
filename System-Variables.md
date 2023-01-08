@@ -29,18 +29,18 @@ The system values can be accessed from anywhere in a script simply by using thei
 +   LOGINNAME - Returns the login name as stored in the currently selected database.
 +   PASSWORD - Returns the user password as stored in the currently selected database.
 +   PORT.BUILDTIME - Returns the number of days remaining until port completion.
-+   PORT.BUYEQUIP[sector] - Returns TRUE (1) if the port in the specified sector buys equipment.
-+   PORT.BUYFUEL[sector] - Returns TRUE (1) if the port in the specified sector buys fuel ore.
-+   PORT.BUYORG[sector] - Returns TRUE (1) if the port in the specified sector buys organics.
++   PORT.BUY_EQU[sector] - Returns TRUE (1) if the port in the specified sector buys equipment.
++   PORT.BUY_ORE[sector] - Returns TRUE (1) if the port in the specified sector buys fuel ore.
++   PORT.BUY_ORG[sector] - Returns TRUE (1) if the port in the specified sector buys organics.
 +   PORT.CLASS[sector] - Returns the class of a port within a particular sector.
-+   PORT.EQUIP[sector] - Returns the amount of onhand equipment in a port in a specified sector.
++   PORT.EQU[sector] - Returns the amount of onhand equipment in a port in a specified sector.
 +   PORT.EXISTS[sector] - Returns TRUE (1) if a port exists in the specified sector.
-+   PORT.FUEL[sector] - Returns the amount of onhand fuel in a port in a specified sector
 +   PORT.NAME[sector] - Returns the name of the port in the specified sector.
++   PORT.ORE[sector] - Returns the amount of onhand fuel in a port in a specified sector
 +   PORT.ORG[sector] - Returns the amount of onhand organics in a port in a specified sector.
-+   PORT.PERCENTEQUIP[sector] - Returns the onhand percentage of the equipment on a port
-+   PORT.PERCENTFUEL[sector] - Returns the onhand percentage of the fuel on a port
-+   PORT.PERCENTORG[sector] - Returns the onhand percentage of the organics on a port
++   PORT.PERC_EQU[sector] - Returns the onhand percentage of the equipment on a port
++   PORT.PERC_ORE[sector] - Returns the onhand percentage of the fuel on a port
++   PORT.PERC_ORG[sector] - Returns the onhand percentage of the organics on a port
 +   PORT.UPDATED - Returns the date and timestamp that a port was last updated in the database.
 +   RAWPACKET - Returns the unaltered data received in the last transmission from the server.
 +   RYLOS - Returns the sector in which the Class 0 - Rylos was last sighted.
