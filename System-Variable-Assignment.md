@@ -5,7 +5,7 @@ You can now modify the TWX Proxy Database by assigning Values to supported Syste
 Note: The TWX Database is modified by the TWX Extractor, so changes you make will
       be overwritten the next time the TWX Extractor sees new information.
 
-Many System Variables remain Read Only, but you can modift the following:
+Many System Variables remain Read Only, but you can modify the following:
 
 ~~~
 StarDock := 2002
