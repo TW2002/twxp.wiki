@@ -19,7 +19,7 @@ GameLetter - The gameletter to select from the main menu<BR>
 IconFile - The icon file Name:Index to be displayed in the tray.<BR>
 
 **Notes:** The name and sectors options can only be set by the [[createDatabase]] command.
-This command doe snot open the database. If modifying the current databaase, changes will not take effect until the next time tje database is opened.
+This command does not open the database. If modifying the current databaase, changes will not take effect until the next time the database is opened.
 
 **Example:**
 ```
