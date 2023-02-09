@@ -1,6 +1,6 @@
 Purpose: Splits a string into an array of words.
 
-Syntax: splitText varArray {delims}
+Syntax: splitText text varArray {delims}
 
 text: A variable containing the text to be split.
 
