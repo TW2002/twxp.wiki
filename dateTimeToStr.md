@@ -8,7 +8,7 @@ Format: Optional Format:
 
 Notes: This command will return the date in the current system format. Note that this date will vary depending upon your regional settings. 
 
-The optional format string will specify the appearance of the resilt. 
+The optional format string will specify the appearance of the result. 
 
 Some components of the 'format' command are:
 
