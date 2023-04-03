@@ -9,6 +9,7 @@
 + [[Streaming Mode]] - Obfuscate sector numbers for live streaming.
 + [[Database Resizing]] - You can now resize a database.
 + [[Default CurrentLine]] - Commands that get/cut text default tp currentline.
++ [[Color Windows]] - You can now use color codes in status windows.
 
 <!-- # Library Commands
 
@@ -31,15 +32,22 @@ your grid, library commands are your answer.
 
 # Commands Added in 2.07
 
++  [[appendWindow]] - Appends text to the contents of a status window.
 +  [[center]] - Adds spaces to each side of a string so the text is in the middle.
++  [[clearWindow]] - Clears the contents of a status window..
 +  [[dateTimeAdd]] - Increments the Unix/Julian Datetimes by specified amount.
 +  [[dateTimeDiff]] - Gets the difference between two Unix/Julian Datetimes.
 +  [[dateTimeToStr]] - Converts a Unix/Julian Datetimes to strring with an optional forrmat.
++  [[defaultStyle]] - Sets the default appearance of status windows.
 +  [[EchoEx]] - Extended version of [[echo]]. Converts ASCII boxes to CP437..
 +  [[getDateTime]] - Retrieves the current Unix/Julian Datetime.
 +  [[getDateOnly]] - Retrieves the current Unix/Julian Date Only.
 +  [[repeat]] - Repeats a string the requested number of times.
 +  [[setSystemVar]] - Sets the value of a System Varable.
++  [[sync]] - Sends an invisible char and waits for it to echo.
++  [[sleep]] - Wait specified time before executing next command.
++  [[textVar]] - Creates a varName from a string.
++  [[windowStyle]] - Sets the current appearance of a status window.
 
 # Commands Added in 2.06
 
@@ -76,7 +84,7 @@ your grid, library commands are your answer.
 +  [[stopTimer]] - Stops a performance timer, and returns the time elapsed.
 +  [[stripANSI]] - Removes ANSI characters from a variable.
 +  [[switchBot]] - Kills previous bot, and loads the specified or next bot.
-+  [[updateQuickStats]] - Updates stats from the '/' command.
++  [[updateQS]] - Updates stats from the '/' command.
 
 New [[System Variables]] to hold [[QuickStats|updateQuickStats]] data and a few others.
 
