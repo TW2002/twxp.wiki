@@ -42,6 +42,7 @@ your grid, library commands are your answer.
 +  [[EchoEx]] - Extended version of [[echo]]. Converts ASCII boxes to CP437..
 +  [[getDateTime]] - Retrieves the current Unix/Julian Datetime.
 +  [[getDateOnly]] - Retrieves the current Unix/Julian Date Only.
++  [[getWords]] - Cut multiple words from the current line.
 +  [[repeat]] - Repeats a string the requested number of times.
 +  [[setSystemVar]] - Sets the value of a System Varable.
 +  [[sync]] - Sends an invisible char and waits for it to echo.
