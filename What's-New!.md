@@ -8,7 +8,7 @@
 + [[Remote Connections]] - Connect to proxy from multiple remote locations.
 + [[Streaming Mode]] - Obfuscate sector numbers for live streaming.
 + [[Database Resizing]] - You can now resize a database.
-+ [[Default CurrentLine]] - Commands that get/cut text default tp currentline.
++ [[Default CurrentLine]] - Commands that get/cut text default to currentline.
 + [[Color Windows]] - You can now use color codes in status windows.
 
 <!-- # Library Commands
