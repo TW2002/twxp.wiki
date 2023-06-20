@@ -49,6 +49,7 @@ your grid, library commands are your answer.
 +  [[sleep]] - Wait specified time before executing next command.
 +  [[textVar]] - Creates a varName from a string.
 +  [[windowStyle]] - Sets the current appearance of a status window.
++  [[WriteEx]] - Extended version of [[write]]. Converts ASCII boxes to CP437..
 
 # Commands Added in 2.06
 
