@@ -39,7 +39,7 @@ your grid, library commands are your answer.
 +  [[dateTimeDiff]] - Gets the difference between two Unix/Julian Datetimes.
 +  [[dateTimeToStr]] - Converts a Unix/Julian Datetimes to strring with an optional forrmat.
 +  [[defaultStyle]] - Sets the default appearance of status windows.
-+  [[EchoEx]] - Extended version of [[echo]]. Converts ASCII boxes to CP437..
++  [[echoEx]] - Extended version of [[echo]]. Converts ASCII boxes to CP437..
 +  [[getDateTime]] - Retrieves the current Unix/Julian Datetime.
 +  [[getDateOnly]] - Retrieves the current Unix/Julian Date Only.
 +  [[getWords]] - Cut multiple words from the current line.
@@ -49,7 +49,7 @@ your grid, library commands are your answer.
 +  [[sleep]] - Wait specified time before executing next command.
 +  [[textVar]] - Creates a varName from a string.
 +  [[windowStyle]] - Sets the current appearance of a status window.
-+  [[WriteEx]] - Extended version of [[write]]. Converts ASCII boxes to CP437..
++  [[writeEx]] - Extended version of [[write]]. Converts ASCII boxes to CP437..
 
 # Commands Added in 2.06
 
