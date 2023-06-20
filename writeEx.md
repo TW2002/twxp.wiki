@@ -1,12 +1,11 @@
-Purpose: Prints text to all connected telnet terminals.
+Purpose: Appends a line of text to a text file.
+Syntax: writeEx {file} {[value] values...}
 
-Syntax: writeEx {[value] values...}
-
+{file}: The name of a text file to append a line to.
 {[value] values...}: A series of values containing the text to be written.
 
-Notes: The [[write]] command is the primary way of displaying text in connected clients without sending it to the server. Using this command, you can output data from your script, create menus, etc.
-
-writeEx will convert ascii menu boxes to CP437 drawing chars.
+Notes: This command can be used to store a line of text at the end of a file. If the file does not exist, it is created.
+WriteEx will convert ascii menu boxes to CP437 drawing chars.
 
 Example:
 ```
