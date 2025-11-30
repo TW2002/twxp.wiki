@@ -6,13 +6,6 @@ Special thanks to *Steven Ruzicka (aka Mind Dagger)* for helping me get setup, I
 
 ## we need your help!
 
-I would love to continue working on this application, but I need your help. 
-I am currently legally blind and I need your support to continue.
-Since the current bots are abandoned I would love to start working on a new bot.
-Any donation you can make is greatly appreciated!
-
-[Buy me a Coffee](https://www.buymeacoffee.com/TheTavern)
-
 ## TWX Proxy 2.7 is Here!
 
 Installing TWX Proxy has never been easier, thanks to the TWX Proxy installers!!!
