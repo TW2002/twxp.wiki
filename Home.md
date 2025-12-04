@@ -4,8 +4,6 @@ Originally written by Remco Mulder (Xide), [TWXProxy](https://github.com/MicroBl
 
 Special thanks to *Steven Ruzicka (aka Mind Dagger)* for helping me get setup, I am now able to compile TWX Proxy
 
-## we need your help!
-
 ## TWX Proxy 2.7 is Here!
 
 Installing TWX Proxy has never been easier, thanks to the TWX Proxy installers!!!
